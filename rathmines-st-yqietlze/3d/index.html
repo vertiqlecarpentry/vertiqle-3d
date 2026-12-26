@@ -1,4 +1,118 @@
 <!DOCTYPE html>
-<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex, nofollow, noarchive"><meta name="referrer" content="same-origin">
-<title>Vertiqle Carpentry plans</title><meta name="description" content="These plans open with your own code."><meta property="og:site_name" content="Vertiqle Carpentry"><meta property="og:title" content="Vertiqle Carpentry plans"><meta property="og:description" content="These plans open with your own code."><meta property="og:image" content="https://3d.vertiqlecarpentry.com/app/icon-512.png"><link rel="icon" href="/app/icon-192.png">
-</head><body><noscript>These plans need JavaScript. Vertiqle Carpentry, 0450 780 364.</noscript><script class="vqsite" src="/assets/lock.js" data-vqlock="../"></script></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>253 Rathmines St live 3D</title>
+<meta name="robots" content="noindex, nofollow">
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden;font:16px/1.35 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#14202e;background:#eef1f5}
+canvas{position:fixed;inset:0;display:block;touch-action:none}
+header{position:fixed;top:0;left:0;right:0;z-index:5;background:#1f3a5f;color:#fff;padding:8px 12px;display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap}
+h1{font-size:17px;margin:0}header small{font-size:14px;opacity:.9}header .r{margin-left:auto;display:flex;gap:6px}
+button,a.b{min-height:44px;padding:0 14px;font:600 16px/1 Inter,system-ui,Arial,sans-serif;border:1px solid #c5cfdb;border-radius:8px;background:#fff;color:#14202e;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+button.on{background:#ffb300;border-color:#ffb300}button:focus-visible,a.b:focus-visible,input:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+#ly{position:fixed;top:68px;right:10px;z-index:4;background:#fffffff2;border:1px solid #c5cfdb;border-radius:10px;padding:8px 12px;max-height:calc(100% - 160px);overflow:auto}#ly[hidden]{display:none}
+#ly label{display:flex;gap:10px;align-items:center;min-height:40px;cursor:pointer}#ly input{width:20px;height:20px;accent-color:#1f3a5f}
+#bt button{white-space:nowrap}#bt{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:4;display:flex;gap:8px}
+#tip{position:fixed;left:50%;bottom:70px;transform:translateX(-50%);z-index:4;background:#14202e;color:#fff;border-radius:8px;padding:9px 14px;max-width:92%;text-align:center}#tip[hidden]{display:none}
+#msg{position:fixed;inset:0;display:grid;place-items:center;color:#4a5868;pointer-events:none}#msg[hidden]{display:none}
+#pb{position:fixed;left:50%;bottom:70px;transform:translateX(-50%);z-index:5;display:flex;gap:6px;align-items:center;background:#fff;border:1px solid #c5cfdb;border-radius:12px;padding:6px;box-shadow:0 6px 24px rgba(20,32,46,.18)}#pb[hidden],#dw[hidden]{display:none}#pb b{min-width:92px;text-align:center;font-size:18px;line-height:1.15}#pb b small{display:block;font-size:13px;font-weight:400}
+#pb:not([hidden])~#tip,.pan #tip{bottom:136px}
+#dw{position:fixed;inset:0;z-index:9;background:#fff;display:flex;flex-direction:column}.dh{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 10px;border-bottom:3px solid #1f3a5f}.dh h2{font-size:18px;margin:0 6px;flex:1 1 160px}.dh span{display:flex;gap:6px}
+#db{flex:1;min-height:0;overflow:auto;padding:10px}#db svg{display:block;width:100%;height:auto;max-height:64vh}#db table{border-collapse:collapse;margin:12px auto;min-width:min(560px,100%)}#db th{background:#1f3a5f;color:#fff;text-align:left;padding:7px 10px}#db td{padding:6px 10px;border-bottom:1px solid #d6dde6}#db .n{text-align:right;font-variant-numeric:tabular-nums}
+@media print{body>*:not(#dw){display:none!important}#dw{position:static}.dh button{display:none}#db svg{max-height:none}html,body{overflow:visible;height:auto}}
+@media(max-width:760px){.dh h2{order:9;flex-basis:100%}}
+@media(max-width:760px){header small{flex:1 1 100%;font-size:13px}header .r{width:100%;margin:0}header .r>*{flex:1;justify-content:center;padding:0 6px;font-size:15px}#ly{top:112px}}
+</style>
+<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script></head><body>
+<header><h1><a href="https://3d.vertiqlecarpentry.com/website/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">Vertiqle Carpentry</a></h1><small>253 Rathmines Street, Fairfield. Live 3D<br>Updated 26 Dec 2026, 10:00 pm</small><a class="vqsite" href="https://3d.vertiqlecarpentry.com/website/" target="_blank" rel="noopener" style="color:inherit;font:600 14px/1.2 inherit;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:7px 0;white-space:nowrap">Our website</a><div class="r"><button id="tl" aria-expanded="false" aria-controls="ly">Layers</button><a class="b" href="https://3d.vertiqlecarpentry.com/rathmines-st-yqietlze/pdf/" target="_blank" rel="noopener">2D plans</a></div></header>
+<div id="ly" hidden></div><div id="msg">Loading the frame</div><div id="tip" hidden role="status"></div>
+<div id="pb" hidden><button id="pp" aria-label="Panel before">&#9664;</button><b id="pn"></b><button id="px" aria-label="Next panel">&#9654;</button><button id="pd">Drawing</button><button id="pc" aria-label="Close the panels">&#215;</button></div>
+<section id="dw" hidden role="dialog" aria-label="Panel drawing"><div class="dh"><button id="dp" aria-label="Panel before">&#9664;</button><button id="dn" aria-label="Next panel">&#9654;</button><h2 id="dt"></h2><span><button id="ds">Show in 3D</button><button id="dq">Print</button><button id="dx" aria-label="Close the drawing">&#215;</button></span></div><div id="db"></div></section>
+<div id="bt"><button id="pk" aria-pressed="false">Panels</button><button id="so" aria-pressed="false">Steel only</button><button id="rs">Reset frame</button></div>
+<script type="module">
+import * as T from 'three';
+import {OrbitControls} from './OrbitControls.js';
+const $=i=>document.getElementById(i);
+const COL={wall:0xDDBE90,plate:0xB88A55,ribbon:0x2E9E4F,f17:0xD3122B,steel:0x1F6FB2,beam:0xA8743F,slab:0xE4E0D8,low:0xAFC0CF,rebate:0x9C968A,step:0xFF8C00,floor:0xE3D2AC,stair:0xC9B79C,fire:0x8C6F5A,brick:0xEFEAE0,foam:0xF6F4F0,bad:0xD3122B,roof:0x8FA6B2,gutter:0x4C9BD6,ply:0xC9A66B,yellow:0xFFD600,water:0x0B5FC4,pink:0xE0218A,fascia:0x5C7480,nog:0xE8D3AE,ply9:0xD9705E,ply12:0x8E6BB8,brace:0x2358C9,galv:0xA9B0B5,con:0xB9BCBE,dark:0x6A6D70,white:0xF1EFEA,orange:0xC96A12,glass:0x8FCBEE,door:0x3A3E42,h3:0x9BE7DF,wood2:0xC79A5C};
+const NAMES=['Ground floor framing','Ground floor beams','Steel','First floor framing','First floor','Ground floor bracing','First floor bracing','Windows'],FIRST=['Ground floor framing','Ground floor beams','Steel'],KEY='rathmines253-3d-layers';
+// #all = everyone: every layer on each time, nothing remembered. Anything else = this device's own layers, as they were left
+const ALL=location.hash==='#all';let on;if(ALL)on=[...NAMES];else{try{on=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(!Array.isArray(on))on=[...FIRST]}addEventListener('hashchange',()=>location.reload());
+let PAN=[],TXT=[];const PG=new T.Group();PG.visible=false;
+const sc=new T.Scene(),rd=new T.WebGLRenderer({antialias:true});rd.setPixelRatio(Math.min(devicePixelRatio,2));rd.setClearColor(0xeef1f5);document.body.prepend(rd.domElement);
+const cam=new T.PerspectiveCamera(35,1,100,300000),ct=new OrbitControls(cam,rd.domElement);
+sc.add(new T.HemisphereLight(0xffffff,0xb4b0a8,2.2));const dl=new T.DirectionalLight(0xffffff,1.7);dl.position.set(-14000,26000,-22000);sc.add(dl);const d2=new T.DirectionalLight(0xffffff,.7);d2.position.set(20000,12000,24000);sc.add(d2);
+const G={'':new T.Group()};sc.add(G['']);for(const n of NAMES){G[n]=new T.Group();sc.add(G[n])}
+const M={};const mat=c=>M[c]??=new T.MeshLambertMaterial({color:COL[c]});
+const edge=new T.LineBasicMaterial({color:0x3d3527,transparent:true,opacity:.45}),unit=new T.BoxGeometry(1,1,1);
+let need=true;const draw=()=>{need=true};
+// plan x (to the street), plan y (DOWN the sheet) and height -> scene x, height, y. Never -y: that mirrors the house
+try{
+const D=await(await fetch('./house.json?v=4de059cb')).json();D.box=D.box.map(b=>{const[c,l]=D.txt[b[6]].split('|');const pn=b.length>8?D.pan[b[8]].n:'';return[...b.slice(0,6),c,l,(pn?pn+'  ·  ':'')+D.txt[b[7]]]});
+{// boxes, one instanced mesh per layer and colour, so the phone keeps up
+ const g={};for(const b of D.box)(g[b[7]+'|'+b[6]]??=[]).push(b);const m4=new T.Matrix4();
+ for(const[k,L]of Object.entries(g)){const[l,c]=k.split('|'),me=new T.InstancedMesh(unit,mat(c),L.length),v=[];
+  L.forEach((b,i)=>{const[x0,x1,y0,y1,z0,z1]=b;m4.makeScale(x1-x0,z1-z0,y1-y0).setPosition((x0+x1)/2,(z0+z1)/2,(y0+y1)/2);me.setMatrixAt(i,m4);
+   if(c!=='brick'&&c!=='foam'){const p=[[x0,z0,y0],[x1,z0,y0],[x1,z0,y1],[x0,z0,y1],[x0,z1,y0],[x1,z1,y0],[x1,z1,y1],[x0,z1,y1]];for(const[a,q]of[[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]])v.push(...p[a],...p[q])}});
+  me.userData.d=L.map(b=>b[8]);G[l].add(me);
+  if(v.length){const e=new T.BufferGeometry();e.setAttribute('position',new T.Float32BufferAttribute(v,3));G[l].add(new T.LineSegments(e,edge))}}}
+for(const[x0,y0,x1,y1,z0,z1,l]of D.step){const L=Math.hypot(x1-x0,y1-y0),m=new T.Mesh(new T.BoxGeometry(L,z1-z0+4,18),mat('step'));m.position.set((x0+x1)/2,(z0+z1)/2+1,(y0+y1)/2);m.rotation.y=-Math.atan2(y1-y0,x1-x0);m.userData.d=`Step down ${z1-z0}`;G[l||''].add(m)}
+const card=(lines,w,bg,flat)=>{const c=document.createElement('canvas'),q=c.getContext('2d'),f=54,P=22,F='700 '+f+'px Arial,sans-serif';q.font=F;c.width=Math.ceil(Math.max(...lines.map(t=>q.measureText(t[0]).width))+P*2);c.height=lines.length*f*1.22+P*2-10;q.fillStyle=bg;q.fillRect(0,0,c.width,c.height);q.font=F;q.textBaseline='top';q.textAlign='center';lines.forEach((t,i)=>{q.fillStyle=t[1];q.fillText(t[0],c.width/2,P+i*f*1.22)});
+ const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return new T.Mesh(new T.PlaneGeometry(w,w*c.height/c.width),new T.MeshBasicMaterial({map:t,side:flat?T.DoubleSide:T.FrontSide,polygonOffset:true,polygonOffsetFactor:-4}))};
+for(const[t,x,y,z,a,w,l,bg]of D.lab){const m=card([[t,bg?'#fff':'#111']],w,bg||'#FF8C00',1);m.rotation.order='YXZ';m.rotation.y=a*Math.PI/180;m.rotation.x=-Math.PI/2;m.position.set(x,z+4,y);m.userData.d=t;G[l||''].add(m)}
+{// roofs, gutters and water arrows: flat pieces on any slope, see-through with a dark line round each
+ const pm={},ol=new T.LineBasicMaterial({color:0x2b3a44}),wl=new T.LineBasicMaterial({color:0x0b2f66});
+ for(const p of D.poly){const V=p.p.map(q=>new T.Vector3(q[0],q[2],q[1])),n=new T.Vector3();for(let i=0;i<V.length;i++){const a=V[i],b=V[(i+1)%V.length];n.x+=(a.y-b.y)*(a.z+b.z);n.y+=(a.z-b.z)*(a.x+b.x);n.z+=(a.x-b.x)*(a.y+b.y)}
+  const up=Math.abs(n.y)>=Math.max(Math.abs(n.x),Math.abs(n.z)),sx=!up&&Math.abs(n.x)>=Math.abs(n.z),f=T.ShapeUtils.triangulateShape(V.map(v=>up?new T.Vector2(v.x,v.z):sx?new T.Vector2(v.y,v.z):new T.Vector2(v.x,v.y)),[]),g=new T.BufferGeometry().setFromPoints(V);g.setIndex(f.flat());g.computeVertexNormals();
+  const m=new T.Mesh(g,pm[p.c+p.o]??=new (p.o<1?T.MeshLambertMaterial:T.MeshBasicMaterial)({color:COL[p.c],side:T.DoubleSide,transparent:p.o<1,opacity:p.o,depthWrite:p.o===1}));m.userData.d=p.d;m.userData.see=p.o<1;m.renderOrder=p.o<1?2:1;G[p.l].add(m);if(p.c!=='water'&&p.c!=='pink')G[p.l].add(new T.LineLoop(new T.BufferGeometry().setFromPoints(V),p.c==='roof'?ol:wl))}
+ for(const[t,x,y,z,bg,l]of D.spr){const m=card([[t,'#fff']],100,bg),q=new T.Sprite(new T.SpriteMaterial({map:m.material.map})),k=m.geometry.parameters;q.scale.set(k.width/k.height*700,700,1);q.position.set(x,z,y);q.renderOrder=5;G[l].add(q)}}
+for(const[x0,x1,y0,y1,z0,z1,c,o,l,d]of D.con){const g=new T.BoxGeometry(x1-x0,z1-z0,y1-y0),m=new T.Mesh(g,M[c+o]??=new T.MeshLambertMaterial({color:COL[c],transparent:true,opacity:o,depthWrite:false}));m.position.set((x0+x1)/2,(z0+z1)/2,(y0+y1)/2);m.userData.d=d;m.userData.see=true;m.renderOrder=2;G[l].add(m);const e=new T.LineSegments(new T.EdgesGeometry(g),edge);e.position.copy(m.position);G[l].add(e)}
+PAN=D.pan;TXT=D.txt;sc.add(PG);for(const p of D.pan){const m=card([[p.n,'#1f3a5f']],100,'#ffffff'),q=new T.Sprite(new T.SpriteMaterial({map:m.material.map})),k=m.geometry.parameters;q.scale.set(k.width/k.height*230,230,1);q.position.set(p.at[0],p.at[2],p.at[1]);PG.add(q);q.userData.f=p.f}
+const gl=new T.MeshPhongMaterial({color:0x8FCBEE,specular:0xffffff,shininess:140,transparent:true,opacity:.35,depthWrite:false});
+for(const[n,x0,x1,y0,y1,z0,z1,w,h,f]of D.win){const m=new T.Mesh(new T.BoxGeometry(x1-x0,z1-z0,y1-y0),gl);m.position.set((x0+x1)/2,(z0+z1)/2,(y0+y1)/2);const b=f==='F'?D.ffl:0;m.userData.d=`${n} stud opening ${w} x ${h}, from ${z0-b} to ${z1-b} off the ${b?'first floor':'slab'}`;G.Windows.add(m)}
+$('msg').hidden=true;
+}catch(e){console.error(e);$('msg').textContent='The 3D did not load. Open the page again.'}
+window.nums=()=>{for(const q of PG.children)q.visible=on.includes(q.userData.f==='F'?'First floor framing':'Ground floor framing')};
+let solo=null;const set=()=>{$('so').classList.toggle('on',!!solo);$('so').setAttribute('aria-pressed',!!solo);for(const n of NAMES)G[n].visible=on.includes(n);for(const c of document.querySelectorAll('#ly input'))c.checked=on.includes(c.value);if(!ALL&&!solo)try{localStorage.setItem(KEY,JSON.stringify(on))}catch(e){}if(window.nums)nums();draw()};
+const flip=(n,v)=>{on=on.filter(x=>x!==n);if(v)on.push(n);set()};
+for(const n of NAMES){const l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.value=n;c.onchange=()=>flip(n,c.checked);l.append(c,n);$('ly').append(l)}
+$('tl').onclick=()=>{const h=!$('ly').hidden;$('ly').hidden=h;$('tl').setAttribute('aria-expanded',!h)};$('so').onclick=()=>{if(solo){on=solo;solo=null}else{solo=[...on];on=['Steel']}set()};
+const fit=()=>{const up=on.includes('First floor framing')||on.includes('First floor'),M0=new T.Vector3(15000,up?3000:1300,9300),a=innerWidth/innerHeight,b=45000,d=a<1.3?b*1.3/a:b;ct.target.copy(M0);cam.position.set(M0.x-d*.73,M0.y+d*.45,M0.z+d*.5);ct.update();draw()};
+ct.maxPolarAngle=Math.PI*.62;ct.minDistance=900;ct.maxDistance=200000;ct.enableDamping=true;ct.dampingFactor=.12;ct.addEventListener('change',()=>{ct.target.clamp(new T.Vector3(-2000,-800,-2000),new T.Vector3(33000,9000,20600));draw()});
+const size=()=>{rd.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();draw()};addEventListener('resize',size);size();set();fit();$('rs').onclick=fit;
+const ry=new T.Raycaster();let dn=null;rd.domElement.addEventListener('pointerdown',e=>{dn=[e.clientX,e.clientY]});
+rd.domElement.addEventListener('pointerup',e=>{if(!dn||Math.hypot(e.clientX-dn[0],e.clientY-dn[1])>7)return;ry.setFromCamera(new T.Vector2(e.clientX/innerWidth*2-1,1-e.clientY/innerHeight*2),cam);
+ const H=ry.intersectObjects(Object.values(G).filter(g=>g.visible),true).filter(h=>h.object.isMesh);for(const h of[...H.filter(h=>!h.object.userData.see),...H]){const d=h.object.userData.d,t=Array.isArray(d)?d[h.instanceId]:d;if(t){$('tip').textContent=t;$('tip').hidden=false;if(pi>=0||PG.visible){const n=t.split('  ·  ')[0],i=PAN.findIndex(p=>p.n===n);if(i>=0)pick(i,false)}return}}$('tip').hidden=true});
+// ---- wall panels: number, step through, drawing with the stud set-out and the cut list
+let pi=-1;const hb=new T.Mesh(new T.BoxGeometry(1,1,1),new T.MeshBasicMaterial({color:0xffb300,transparent:true,opacity:.32,depthTest:false}));hb.visible=false;hb.renderOrder=6;sc.add(hb);
+const layer=p=>p.f==='F'?'First floor framing':'Ground floor framing';
+const pick=(i,go)=>{pi=(i+PAN.length)%PAN.length;const p=PAN[pi];$('pb').hidden=false;document.body.classList.add('pan');$('pn').innerHTML=`${p.n}<small>${p.L} long</small>`;const[x,y,z]=p.at;hb.position.set(x,z,y);hb.scale.set(p.o==='V'?130:p.o==='C'?420:p.L,p.H,p.o==='H'?130:p.o==='C'?420:p.L);hb.visible=true;if(!on.includes(layer(p)))flip(layer(p),true);
+ if(go){const d=Math.max(p.L*1.5,4200),s=p.o==='V'?[-1,.3]:[.3,1];ct.target.set(x,z,y);cam.position.set(x+s[0]*d,z+d*.42,y+s[1]*d);ct.update()}if(!$('dw').hidden)sheet();draw()};
+const shut=()=>{pi=-1;hb.visible=false;$('pb').hidden=true;document.body.classList.remove('pan');PG.visible=false;$('pk').classList.remove('on');$('pk').setAttribute('aria-pressed',false);draw()};
+$('pk').onclick=()=>{if(PG.visible||pi>=0){shut();return}PG.visible=true;$('pk').classList.add('on');$('pk').setAttribute('aria-pressed',true);nums();pick(0,false)};
+$('pp').onclick=$('dp').onclick=()=>pick(pi-1,true);$('px').onclick=$('dn').onclick=()=>pick(pi+1,true);$('pc').onclick=shut;$('pd').onclick=()=>{$('dw').hidden=false;sheet()};$('dx').onclick=()=>{$('dw').hidden=true};$('ds').onclick=()=>{$('dw').hidden=true;pick(pi,true)};$('dq').onclick=()=>print();
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('dw').hidden)$('dw').hidden=true;if(pi>=0&&e.key==='ArrowRight')pick(pi+1,true);if(pi>=0&&e.key==='ArrowLeft')pick(pi-1,true)});
+const FC={w:'#DDBE90',p:'#C59A66',r:'#2E9E4F',n:'#EFE0C4',b:'#B07F4C',f:'#D3122B'},ES=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const sheet=()=>{const p=PAN[pi],top=p.H+(p.r?35:0);$('dt').textContent=`${p.n}  ·  ${p.L} long x ${top} high${p.r?' with the ribbon':''}`;
+ const lo=Math.min(0,...p.m.map(m=>m[0])),hi=Math.max(p.L,...p.m.map(m=>m[1])),z0=Math.min(0,...p.m.map(m=>m[2])),W=hi-lo,fs=Math.max(70,Math.min(110,W/40)),Y=z=>top-z,o=[],TT=(x,y,s,z,c,a='middle',b=700,r='')=>o.push(`<text stroke="#fff" stroke-width="${z*.25}" paint-order="stroke" transform="translate(${x} ${y})${r}" font-size="${z}" font-weight="${b}" text-anchor="${a}" fill="${c}">${ES(s)}</text>`);
+ for(const k of'npbrwf')for(const m of p.m)if(m[4]===k)o.push(`<rect x="${m[0]}" y="${Y(m[3])}" width="${m[1]-m[0]}" height="${m[3]-m[2]}" fill="${FC[k]}" stroke="#4a3a22" stroke-width="5"/>`);
+ const PS=new Map();for(const y of p.y){const k=y[0]+'|'+y[1];PS.set(k,[...(PS.get(k)||[]),y])}
+ for(const V of PS.values()){const[a,e,n,wd,sd,os]=V[0],c=n.startsWith('900')?'#D3122B':'#7B3F98',t=[`PLY ${n}${V[1]?V[1][2]!==n?' + '+V[1][2]:' x 2':''}`,`${wd} wide`,V[1]?'both sides':sd,...(os?['on site']:[])];o.push(`<rect x="${a+6}" y="${Y(p.H-8)}" width="${e-a-12}" height="${p.H-16}" fill="${c}" fill-opacity=".13" stroke="${c}" stroke-width="12"/>`);
+  if(e-a>fs*(V[1]?11:6))t.forEach((s,i)=>TT((a+e)/2,Y(p.H*.8)+i*fs*1.15,s,fs,c));else TT((a+e)/2+fs*.3,Y(p.H/2),t.join('  '),fs*.9,c,'middle',700,' rotate(-90)')}
+ for(const[a,za,e,ze,ln,os]of p.x){const an=Math.atan2(Y(ze)-Y(za),e-a)*180/Math.PI;o.push(`<line x1="${a}" y1="${Y(za)}" x2="${e}" y2="${Y(ze)}" stroke="#1457C4" stroke-width="18"/><text transform="translate(${a+(e-a)*p.bt} ${Y(za+(ze-za)*p.bt)}) rotate(${an})" y="${-fs*.4}" font-size="${fs}" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="${fs*.3}" paint-order="stroke">${ln?`BRACE ${ln}${os?'  on site':''}`:''}</text>`)}
+ for(const[n,a,e,z,y]of p.w){const t=[n,`${e-a} x ${y-z}`,`${z?`sill ${z}, `:''}head ${y}`],m=(a+e)/2,c=Y((Math.max(z,0)+y)/2);t.forEach((s,i)=>TT(m,c+(i-(t.length-1)/2)*fs*1.2,s,i?fs:fs*1.2,'#1f3a5f','middle',i?400:700))}
+ for(const[u,z,s,r,q]of p.tl)o.push(`<text transform="translate(${u} ${Y(z)})${r?' rotate(-90)':''}" y="${q*.36}" font-size="${q}" font-weight="700" text-anchor="middle" fill="#111">${s}</text>`);
+ for(const[a,e,z,s]of p.jd){o.push(`<path d="M${a} ${Y(z)}H${e}M${a-14} ${Y(z)+14}l28 -28M${e-14} ${Y(z)+14}l28 -28" stroke="#1565C0" stroke-width="5" fill="none"/>`);TT((a+e)/2,Y(z)-18,s,Math.min(fs,60),'#1565C0','middle',400)}
+ const S=[...new Set(p.m.filter(m=>'wf'.includes(m[4])&&m[2]<=46&&!/jack/i.test(TXT[m[5]])).map(m=>m[0]))].sort((a,b)=>a-b).filter((u,i,A)=>!A.includes(u-45)),yb=Y(z0)+fs*.5,Q=[...S],g=fs*1.02;
+ for(let k=0;k<200;k++){let mv=0;for(let i=0;i<Q.length-1;i++){const d=g-(Q[i+1]-Q[i]);if(d>.5){Q[i]-=d/2;Q[i+1]+=d/2;mv=1}}if(!mv)break}
+ S.forEach((u,i)=>{o.push(`<path d="M${u} ${Y(z0)}V${yb}L${Q[i]} ${yb+fs*.6}" stroke="#333" stroke-width="5" fill="none"/>`);TT(Q[i]+fs*.35,yb+fs*.8,u,fs,'#14202e','end',400,' rotate(-90)')});
+ const yl=yb+fs*4.9;o.push(`<path d="M0 ${yl}H${p.L}M0 ${yl-fs*.5}v${fs}M${p.L} ${yl-fs*.5}v${fs}" stroke="#D3122B" stroke-width="7" fill="none"/>`);TT(p.L/2,yl-fs*.35,p.L,fs*1.2,'#D3122B');
+ o.push(`<path d="M${lo-fs} ${Y(0)}V0M${lo-fs*1.5} ${Y(0)}h${fs}M${lo-fs*1.5} 0h${fs}" stroke="#1f3a5f" stroke-width="7" fill="none"/>`);TT(lo-fs*1.4,Y(top/2),top,fs*1.2,'#1f3a5f','middle',700,' rotate(-90)');
+ if(p.e[0])TT(0,-fs*.5,'◀ '+p.e[0],fs*1.1,'#0B4F86','start');if(p.e[1])TT(p.L,-fs*.5,p.e[1]+' ▶',fs*1.1,'#0B4F86','end');
+ $('db').innerHTML=`${p.h?`<p style="text-align:center;margin:0 0 6px;color:#D3122B;font-weight:700">${ES(p.h)}</p>`:''}<svg viewBox="${lo-fs*3} ${-fs*2} ${W+fs*5} ${Y(z0)+fs*9}" role="img" aria-label="${p.n} elevation">${o.join('')}</svg><p style="text-align:center;margin:4px 0">${ES(p.v)}. Set out from the left end, to the left side of each stud.</p><table><tr><th>Piece</th><th class="n">Length</th><th class="n">How many</th></tr>${p.c.map(r=>`<tr><td>${ES(r[0])}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td></tr>`).join('')}</table>`};
+window.view=(x,y,z,tx,ty,tz)=>{cam.position.set(x,z,y);ct.target.set(tx,tz,ty);ct.update();draw()};
+const loop=()=>{requestAnimationFrame(loop);ct.update();if(need){need=false;rd.render(sc,cam)}};loop();window.where=(x,y,z)=>{const v=new T.Vector3(x,z,y).project(cam);return[v.x,v.y]};window.extra=L=>{for(const[x0,x1,y0,y1,z0,z1,c]of L){const m=new T.Mesh(new T.BoxGeometry(x1-x0,z1-z0,y1-y0),new T.MeshLambertMaterial({color:c}));m.position.set((x0+x1)/2,(z0+z1)/2,(y0+y1)/2);sc.add(m)}draw()};
+const STAMP='1798288165',SK=KEY+'-spot';try{const o=JSON.parse(sessionStorage.getItem(SK));sessionStorage.removeItem(SK);if(o){cam.position.fromArray(o.c);ct.target.fromArray(o.t);ct.update();draw()}}catch(e){}
+let held=false;addEventListener('pointerdown',()=>held=true,true);for(const t of['pointerup','pointercancel'])addEventListener(t,()=>held=false,true);
+const fresh=async()=>{if(document.hidden||held||!$('dw').hidden||!/vertiqlecarpentry|^127/.test(location.hostname))return;try{const s=(await(await fetch('v.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();if(!/^\d+$/.test(s)||s===STAMP)return;const h=await(await fetch(location.pathname,{cache:'reload'})).text();if(!h.includes("STAMP='"+s+"'")||held)return;sessionStorage.setItem(SK,JSON.stringify({c:cam.position.toArray(),t:ct.target.toArray()}));location.reload()}catch(e){}};
+setInterval(fresh,20000);addEventListener('visibilitychange',fresh);addEventListener('focus',fresh);
+window.ready=true;
+</script></body></html>

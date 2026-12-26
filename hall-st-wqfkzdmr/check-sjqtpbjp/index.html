@@ -1,4 +1,160 @@
 <!DOCTYPE html>
-<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex, nofollow, noarchive"><meta name="referrer" content="same-origin">
-<title>Vertiqle Carpentry plans</title><meta name="description" content="These plans open with your own code."><meta property="og:site_name" content="Vertiqle Carpentry"><meta property="og:title" content="Vertiqle Carpentry plans"><meta property="og:description" content="These plans open with your own code."><meta property="og:image" content="https://3d.vertiqlecarpentry.com/app/icon-512.png"><link rel="icon" href="/app/icon-192.png">
-</head><body><noscript>These plans need JavaScript. Vertiqle Carpentry, 0450 780 364.</noscript><script class="vqsite" src="/assets/lock.js" data-vqlock="../"></script></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>29 Hall St brick check · Vertiqle Carpentry</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden;font:16px/1.35 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#14202e;background:#e8edf4}
+body{display:flex;flex-direction:column}header{background:#1f3a5f;color:#fff;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+h1{font-size:17px;margin:0}header small{opacity:.9;font-size:14px}nav{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+button,select{min-height:44px;padding:0 14px;font:600 16px/1 Inter,system-ui,Arial,sans-serif;border:1px solid #c5cfdb;border-radius:8px;background:#fff;color:#14202e;cursor:pointer}
+.lk{min-height:44px;padding:0 14px;font:600 16px/1 Inter,system-ui,Arial,sans-serif;border:1px solid #c5cfdb;border-radius:8px;background:#fff;color:#14202e;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}.lk:focus-visible{outline:3px solid #ffb300;outline-offset:2px}button.on{background:#ffb300;border-color:#ffb300}button:focus-visible,select:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+main{flex:1;min-height:0;position:relative;background:#fff;touch-action:none;cursor:grab}
+main svg{position:absolute;inset:0;width:100%;height:100%;background:#fff}#msg{position:absolute;inset:0;display:grid;place-items:center;color:#566270;pointer-events:none}#msg[hidden]{display:none}
+@media(max-width:760px){nav{margin:0;width:100%}#pick{flex:1 1 100%}button,.lk{flex:1;padding:0 6px;font-size:15px}header small{display:none}}
+#bar{border-top:3px solid #1f3a5f;background:#fff;padding:8px 12px 10px;display:grid;gap:8px}#bar[hidden]{display:none}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.row>button{flex:1 1 0}.row>.mv{min-width:58px;max-width:120px}#who{flex:4 1 200px;text-align:center;font-weight:700;font-size:18px;line-height:1.25}#who span{display:block;font-weight:400;font-size:15px;color:#4a5868}
+#sides{display:grid;grid-template-columns:1fr 1fr;gap:6px}#sides div{border-radius:8px;padding:6px 10px;font-size:16px;font-weight:600;border:1px solid #c5cfdb}#sides .ok{background:#e3f4e6;border-color:#1d7a35;color:#14572a}#sides .cut{background:#fde6e9;border-color:#d3122b;color:#9c0d20}#sides small{display:block;font-weight:400;font-size:14px}
+#bar button:disabled{opacity:.45;cursor:default}#both{background:#ffb300;border-color:#ffb300}#note{margin:0;font-size:15px;color:#4a5868;min-height:20px}
+@media(min-width:1000px){#bar{grid-template-columns:1fr 1fr;gap:8px 14px}#note{grid-column:1/-1}}
+@media(max-width:760px){#bar{padding:6px 8px 8px;gap:6px}#bar .full button{font-size:14px;padding:0 4px}}
+</style></head><body>
+<header><h1><a href="https://3d.vertiqlecarpentry.com/website/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">Vertiqle Carpentry</a></h1><small>29 Hall Street, Epping</small><a class="vqsite" href="https://3d.vertiqlecarpentry.com/website/" target="_blank" rel="noopener" style="color:inherit;font:600 14px/1.2 inherit;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:7px 0;white-space:nowrap">Our website</a>
+<nav><select id="pick" aria-label="Sheet"></select><button id="prev" aria-label="Previous sheet">&#9664;</button><button id="next" aria-label="Next sheet">&#9654;</button><button id="fit">Fit</button><a class="lk" href="3d/#mine" target="_blank" rel="noopener">3D</a></nav></header>
+<main id="v"><div id="msg">Loading the sheet</div></main>
+<section id="bar" hidden aria-label="Slide a window"><div class="row"><button id="wp" style="flex:0 0 52px" aria-label="Window before">&#9664;</button><div id="who" aria-live="polite"></div><button id="wn" style="flex:0 0 52px" aria-label="Next window">&#9654;</button></div>
+<div id="sides"></div>
+<div class="row" id="mvs"><button class="mv" data-d="-10"></button><button class="mv" data-d="-1"></button><button class="mv" data-d="1"></button><button class="mv" data-d="10"></button><button id="plan" style="flex:1.4 1 0">Back to plan</button></div>
+<div class="row full"><button id="fl"></button><button id="both"></button><button id="fr"></button></div><p id="note" role="status"></p></section>
+<script>
+{
+const VER={"bricks": "e1d99a76", "brick-heights": "3135d3a7", "elev-1": "e6c87386", "elev-2": "a482513d", "json": "76077222"},SHEETS=[["bricks", "Bricks: slide the windows"], ["brick-heights", "Brick heights"], ["elev-1", "Elevations: street + back"], ["elev-2", "Elevations: sides"]],BASE={"W05": -16, "W06": -15, "W07": 50, "W08": 24, "W10": 13, "W12": 41, "W13": -51, "W14": -44, "W15": 44, "W16": -32, "W17": 229, "GD": -33, "GAR": -30};
+const $=i=>document.getElementById(i),v=$('v'),W=1190.55,H=841.89,cache={};
+let B=null,sel=0,cur=null,sv=null,box={x:0,y:0,w:W,h:H};
+$('pick').innerHTML=SHEETS.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
+const put=()=>sv&&sv.setAttribute('viewBox',[box.x,box.y,box.w,box.h].join(' '));
+const fit=()=>{box={x:0,y:0,w:W,h:H};put()};
+const show=async k=>{
+ if(k===cur)return;cur=k;$('pick').value=k;if(location.hash!=='#'+k)history.replaceState(null,'','#'+k);
+ $('bar').hidden=true;if(sv){sv.remove();sv=null}$('msg').textContent='Loading the sheet';$('msg').hidden=false;
+ try{
+  const t=cache[k]??=await(await fetch(k+'.svg?v='+VER[k])).text();if(k==='bricks')B??=await(await fetch('bricks.json?v='+VER.json)).json();if(cur!==k)return;
+  const s=document.importNode(new DOMParser().parseFromString(t,'image/svg+xml').documentElement,true);
+  s.removeAttribute('width');s.removeAttribute('height');s.setAttribute('preserveAspectRatio','xMidYMid meet');
+  sv=s;v.append(s);$('msg').hidden=true;fit();if(k==='bricks'){$('bar').hidden=false;lay();panel()}
+ }catch(e){delete cache[k];$('msg').textContent='The sheet did not load. Pick it again.';cur=null}
+};
+const step=n=>show(SHEETS[(SHEETS.findIndex(s=>s[0]===cur)+n+SHEETS.length)%SHEETS.length][0]);
+$('pick').onchange=e=>show(e.target.value);$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('fit').onclick=fit;
+const at=(x,y)=>{const r=v.getBoundingClientRect(),k=Math.min(r.width/box.w,r.height/box.h);return[box.x+box.w/2+(x-r.left-r.width/2)/k,box.y+box.h/2+(y-r.top-r.height/2)/k,k]};
+const zoom=(f,x,y)=>{const p=at(x,y),w=Math.max(30,Math.min(W*1.6,box.w*f));f=w/box.w;box.x=p[0]-(p[0]-box.x)*f;box.y=p[1]-(p[1]-box.y)*f;box.w=w;box.h*=f;put()};
+const P=new Map();let tap=null;
+v.addEventListener('pointerdown',e=>{
+ if(!sv)return;v.setPointerCapture(e.pointerId);P.set(e.pointerId,[e.clientX,e.clientY]);tap=P.size===1?[e.clientX,e.clientY]:null
+});
+v.addEventListener('pointermove',e=>{
+ if(!P.has(e.pointerId)||!sv)return;const o=P.get(e.pointerId);if(tap&&Math.hypot(e.clientX-tap[0],e.clientY-tap[1])>8)tap=null;
+ if(P.size===1){
+  {const k=at(0,0)[2];box.x-=(e.clientX-o[0])/k;box.y-=(e.clientY-o[1])/k;put()}
+  P.set(e.pointerId,[e.clientX,e.clientY]);return
+ }
+ const q=()=>{const a=[...P.values()];return[Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]),(a[0][0]+a[1][0])/2,(a[0][1]+a[1][1])/2]};
+ const a=q();P.set(e.pointerId,[e.clientX,e.clientY]);const b=q(),k=at(0,0)[2];box.x-=(b[1]-a[1])/k;box.y-=(b[2]-a[2])/k;zoom(a[0]/b[0],b[1],b[2])
+});
+for(const t of['pointerup','pointercancel'])v.addEventListener(t,e=>{P.delete(e.pointerId);if(t==='pointerup'&&tap&&cur==='bricks'&&B&&sv)pickAt(tap[0],tap[1]);tap=null});
+v.addEventListener('wheel',e=>{e.preventDefault();if(sv)zoom(Math.exp(e.deltaY*.0015),e.clientX,e.clientY)},{passive:false});
+// ---------------- bricks: 230 x 110 x 76, 10 joints
+const mm={...BASE},half=k=>(k>1?Math.floor(k/2):'')+(k%2?'\u00bd':'');
+const now=w=>[w.a+(mm[w.n]||0),w.b+(mm[w.n]||0)];
+const inRun=i=>[...B.win,...B.oth].filter(w=>w.r===i).map(w=>({w,e:now(w)})).sort((p,q)=>p.e[0]-q.e[0]);
+// one pier: visible width, end types (o = window). k = how many 120s, d = what is left over, shared by the joints
+const pier=(w,l,r)=>{
+ const s=10*((l==='i')+(r==='i')),n=w-s+10,k=Math.round(n/120),d=n-120*k,j=Math.max(1,Math.floor(k/2)+k%2-1+(l==='i')+(r==='i'));
+ if(w<75)return{none:true,w};
+ if(k>0&&Math.abs(d)<=Math.max(3,2.5*j))return{ok:true,w,k,j:10+d/j};
+ const f=Math.floor(n/240),c=n-240*f-10;return{ok:false,w,f,c:Math.max(0,Math.round(c))}
+};
+const piersOf=i=>{const[o,c,a,b,s,e0,e1]=B.run[i],W=inRun(i),L=[];let x=a,t=e0;for(const q of W){L.push({a:x,b:q.e[0],l:t,r:'o'});x=q.e[1];t='o'}if(e1!=='n')L.push({a:x,b,l:t,r:e1});return L.map(p=>p.l==='o'&&p.r==='c'?{...p,curve:true,ok:true,w:p.b-p.a}:{...p,...pier(p.b-p.a,p.l,p.r==='c'?'o':p.r)})};
+// bricks of one pier from x0 to x1, cut or half brick kept away from the outside corner
+const course=(x0,x1,left,ok)=>{
+ const w=x1-x0,n=w+10,k=Math.round(n/120),d=n-120*k,p=Math.floor(k/2)+k%2-1,L=[];let j=10,sz=[];
+ if(ok&&k>0){if(p>0)j=10+d/p;sz=Array(Math.floor(k/2)).fill([230,0]);if(k%2)sz.push([110,0]);if(!p)sz=[[w,0]]}
+ else{const f=Math.floor(n/240),c=n-240*f-10;sz=Array(f).fill([230,0]);if(c>4)sz.push([c,1])}
+ if(left)sz.reverse();let x=x0;for(const[z,c]of sz){L.push([x,x+z,c]);x+=z+j}return L
+};
+const over=p=>p.f?`${p.f} brick${p.f>1?'s':''} + ${p.c}`:'cut '+p.c;
+const X=u=>B.x0+u/B.K,Y=u=>B.y0+u/B.K,f2=n=>n.toFixed(2);
+const rc=(o,c,s,a,b,cls)=>{const t=s>0?c:c-110,q=o==='H'?[a,t,b-a,110]:[t,a,110,b-a];return`<rect x="${f2(X(q[0]))}" y="${f2(Y(q[1]))}" width="${f2(q[2]/B.K)}" height="${f2(q[3]/B.K)}" ${cls}/>`};
+const FULL='fill="#E9E2D3" stroke="#6b6253" stroke-width=".2"',CUT='fill="#D3122B" stroke="#7a0a18" stroke-width=".18"';
+const tx=(x,y,t,z,c,an='middle',b=1)=>`<text x="${f2(X(x))}" y="${f2(Y(y)+z*.35)}" font-size="${z}" fill="${c}" text-anchor="${an}"${b?' font-weight="700"':''}>${t}</text>`;
+const lab=(o,c,s,m,off,L,inn)=>{const h=L.length;if(inn)return L.map(([t,z,q],i)=>o==='H'?tx(m,c+s*inn+(i-(h-1)/2)*z*1.2*B.K,t,z,q):tx(c+s*inn,m+(i-(h-1)/2)*z*1.2*B.K,t,z,q,s>0?'start':'end')).join('');return o==='H'?L.map(([t,z,q],i)=>tx(m,c-s*off+(i-(h-1)/2)*z*1.2*B.K,t,z,q)).join(''):L.map(([t,z,q],i)=>tx(c-s*off,m+(i-(h-1)/2)*z*1.2*B.K,t,z,q,s>0?'end':'start')).join('')};
+const lay=()=>{
+ const g=sv&&sv.querySelector('#bk');if(!g||!B)return;let h='',t='';
+ B.run.forEach((R,i)=>{const[o,c,,,s]=R;
+  for(const p of piersOf(i)){
+   if(p.none&&!(o==='V'&&(p.l==='i'||p.r==='i')))continue;
+   let a=p.a,b=p.b;
+   if(o==='V'){if(p.l==='x')a+=120;if(p.r==='x')b-=120;if(p.l==='i')a-=110;if(p.r==='i')b+=110}else{if(p.l==='i')a+=10;if(p.r==='i')b-=10}
+   if(p.none)h+=rc(o,c,s,a,b,FULL);else for(const[u,v2,k]of course(a,b,p.l!=='x'&&p.r==='x',p.ok))h+=rc(o,c,s,u,v2,k?CUT:FULL);
+   if(!p.none&&(p.l==='o'||p.r==='o'))t+=lab(o,c,s,(p.a+p.b)/2,o==='H'?210:80,[[f2(p.w).replace(/\.00$/,''),4.2,p.ok?'#1d7a35':'#D3122B'],[p.curve?'to the curve':p.ok?half(p.k)+(p.k<3?' brick':' bricks'):over(p),4.2,p.ok?'#1d7a35':'#D3122B']],p.w<200&&!p.ok?(o==='H'?430:330):i===1&&p.r==='i'?950:i===13?330:p.w<200&&o==='H'&&p.r==='i'?430:0)
+  }});
+ for(const[x,y]of B.pier)for(const q of[[x,y,230,110],[x+240,y,110,230],[x+120,y+240,230,110],[x,y+120,110,230]])h+=`<rect x="${f2(X(q[0]))}" y="${f2(Y(q[1]))}" width="${f2(q[2]/B.K)}" height="${f2(q[3]/B.K)}" ${FULL}/>`;
+ {const[cx,cy,r0,r1]=B.curve,p=(r,a)=>`${f2(X(cx+r*Math.cos(a)))} ${f2(Y(cy+r*Math.sin(a)))}`,n=4,st=Math.PI/2/n,j=5/r0;for(let k=0;k<n;k++){const a=k*st+j,b=(k+1)*st-j;h+=`<path d="M${p(r0,a)}L${p(r1,a)}L${p(r1,b)}L${p(r0,b)}Z" ${FULL}/>`}}
+ B.win.forEach((w,i)=>{const[a,b]=now(w),z=w.o==='H'?[a,w.c,b-a,90]:[w.c,a,90,b-a],R=B.run[w.r],m=mm[w.n]||0,on=i===sel;
+  h+=`<rect x="${f2(X(z[0]))}" y="${f2(Y(z[1]))}" width="${f2(z[2]/B.K)}" height="${f2(z[3]/B.K)}" fill="${on?'#FFB300':'#5FAEDB'}" stroke="#1d4e6b" stroke-width=".3"/>`;
+  t+=lab(w.o,R[1],R[4],w.n==='W17'?a+130:(a+b)/2,w.o==='H'?230:80,[[nm(w),nm(w).length>3?4.6:6,on?'#8a4b00':'#0B5B9B'],...(m?[[Math.abs(m)+' '+way(w,m),4.6,'#C2185B']]:w.fix?[['fixed',4.2,'#566270']]:[])])});
+ for(const w of[...B.win.filter(q=>!q.na),...B.oth.filter(q=>q.m)]){const[a,b]=now(w),t0=w.c+(B.run[w.r][4]>0?-43:31),z=w.o==='H'?[a+10,t0,b-a-20,102]:[t0,a+10,102,b-a-20];h+=`<rect x="${f2(X(z[0]))}" y="${f2(Y(z[1]))}" width="${f2(z[2]/B.K)}" height="${f2(z[3]/B.K)}" fill="#fff" fill-opacity=".55" stroke="#323233" stroke-width=".3"/>`}
+ for(const g of B.gap)for(const[u,v2]of gaps(g)){const e=45,H=g.o==='H',P=(a,b)=>H?`${f2(X(a))} ${f2(Y(b))}`:`${f2(X(b))} ${f2(Y(a))}`;if(v2-u<4)continue;t+=`<path d="M${P(u,g.at)}L${P(v2,g.at)}M${P(u,g.at-e)}L${P(u,g.at+e)}M${P(v2,g.at-e)}L${P(v2,g.at+e)}" stroke="#14202e" stroke-width=".35" fill="none"/>`+(H?tx((u+v2)/2,g.at+130,Math.round(v2-u),4.4,'#14202e'):tx(g.at+60,(u+v2)/2,Math.round(v2-u),4.4,'#14202e','start'))}
+ for(const w of B.oth){const R=B.run[w.r];t+=lab(w.o,R[1],R[4],(w.a+w.b)/2,80,[[w.t,4.6,'#0B5B9B']])}
+ g.innerHTML=h+t;
+ const L=B.win.filter(w=>mm[w.n]).map(w=>`${nm(w)} ${Math.abs(mm[w.n])} ${way(w,mm[w.n])}`);
+ sv.querySelector('#slid').textContent=L.length?'Slid off the plan:  '+L.join('  \u00b7  '):'All windows as on the plan'
+};
+const nm=w=>({GD:'Garage side door',GAR:'Garage door'})[w.n]||w.n;
+// clear distances inside: between fixed things and windows, never the window itself
+const ends=n=>{if(n==='D01')return[7050,8610];return now(B.win.find(w=>w.n===n))};
+const gaps=g=>{const L=[];for(let i=0;i<g.p.length-1;i++){const p=g.p[i],q=g.p[i+1],s1=typeof p==='string',s2=typeof q==='string';if(!s1&&!s2)continue;L.push([s1?ends(p)[1]:p[0],s2?ends(q)[0]:q[0]])}return L};
+const inside=w=>{const g=B.gap.find(q=>q.p.includes(w.n));if(!g)return'';const i=g.p.indexOf(w.n),[a,b]=now(w),f=(q,l)=>{if(!q)return'';const z=typeof q==='string';return`${Math.round(l?a-(z?ends(q)[1]:q[0]):(z?ends(q)[0]:q[0])-b)} to ${z?q:'the '+q[1]}`};return'Inside: '+[f(g.p[i-1],1),f(g.p[i+1],0)].filter(Boolean).join(', ')+'.'};
+const way=(w,m)=>w.o==='H'?(m<0?'left':'right'):(m<0?'up':'down');
+const ar=(w,m)=>w.o==='H'?(m<0?'\u25c0':'\u25b6'):(m<0?'\u25b2':'\u25bc');
+const sides=(w,m)=>{const old=mm[w.n];mm[w.n]=m;const L=piersOf(w.r),[a,b]=now(w);mm[w.n]=old;return[L.find(p=>p.b===a),L.find(p=>p.a===b)]};
+const room=w=>{let lo=w.lo-w.a,hi=w.hi-w.b,lw=w.lw,hw=w.hw;const W=inRun(w.r),i=W.findIndex(q=>q.w===w),p=W[i-1],n=W[i+1];
+ if(p&&p.e[1]+180-w.a>lo){lo=p.e[1]+180-w.a;lw=p.w.n}if(n&&n.e[0]-180-w.b<hi){hi=n.e[0]-180-w.b;hw=n.w.n}const m=mm[w.n]||0;return{lo:Math.min(lo,m),hi:Math.max(hi,m),lw,hw}};
+const good=p=>!p||p.none||p.ok;
+const find=(w,f)=>{const r=room(w);for(let d=0;d<=240;d++)for(const m of d?[-d,d]:[0])if(m>=r.lo&&m<=r.hi&&f(sides(w,m)))return m;return null};
+// the smallest slides that put a whole wall on full and half bricks, all its windows worked out together
+let sug=null;const suggest=()=>{
+ sug={};B.run.forEach((R,i)=>{const L=[...B.win,...B.oth].filter(w=>w.r===i).sort((p,q)=>p.a-q.a);if(!L.length)return;
+  const opt=w=>{const o=[];if(w.sg!==undefined)return[w.sg];if(w.lo===undefined||w.fix||w.wet)return[0];for(let m=-120;m<=120;m++)if(w.a+m>=w.lo&&w.b+m<=w.hi)o.push(m);return o};
+  const C=(w,l,q)=>{const p=q==='c'?{ok:true}:pier(w,l,q);return!good(p)?1e5:p.j?8*Math.abs(p.j-10):0};let P=opt(L[0]).map(m=>({m:[m],c:C(L[0].a+m-R[2],R[5],'o')+Math.abs(m)}));
+  for(let k=1;k<L.length;k++)P=opt(L[k]).map(m=>{let b=null;for(const q of P){const g=L[k].a+m-L[k-1].b-q.m[k-1];if(g<180)continue;const c=q.c+C(g,'o','o')+Math.abs(m);if(!b||c<b.c)b={m:[...q.m,m],c}}return b}).filter(Boolean);
+  const z=L[L.length-1];let b=null;for(const q of P){const c=q.c+(R[6]==='n'?0:C(R[3]-z.b-q.m[L.length-1],'o',R[6]));if(!b||c<b.c)b={m:q.m,c}}
+  L.forEach((w,k)=>sug[w.n]=w.sg??b.m[k])})
+};
+const panel=()=>{
+ if(!B)return;const w=B.win[sel],m=mm[w.n]||0,r=room(w),[l,q]=sides(w,m),H=w.o==='H',A=H?'Left':'Top',Z=H?'Right':'Bottom';
+ $('who').innerHTML=`${nm(w)}<span>${w.room&&w.n!=='GD'?w.room+', ':''}${w.na?'':`made ${w.b-w.a-20}, `}brick opening ${w.b-w.a}, ${sel+1} of ${B.win.length}</span>`;
+ const s=(p,t)=>!p||p.none?`<div>${t}<small>no brick this side</small></div>`:`<div class="${p.ok?'ok':'cut'}">${t}: ${p.curve?'runs into the curve':p.ok?half(p.k)+(p.k<3?' brick':' bricks'):over(p)+(p.f?' cut':'')}<small>pier ${p.w}${p.ok&&!p.curve&&Math.abs(p.j-10)>.05?', joints '+p.j.toFixed(1):''}</small></div>`;
+ $('sides').innerHTML=s(l,A)+s(q,Z);
+ for(const b of document.querySelectorAll('.mv')){const d=+b.dataset.d;b.textContent=d<0?ar(w,d)+' '+-d:d+' '+ar(w,d);b.setAttribute('aria-label',`Slide ${-d>0?-d:d} ${way(w,d)}`);b.disabled=!!w.fix||(d<0?m<=r.lo:m>=r.hi)}
+ $('plan').disabled=!m;
+ const go=(b,t,x)=>{b.dataset.m=x??'';b.disabled=x===null||x===m||!!w.fix;b.textContent=w.fix?t:x===null?t+': no room':x===m?t+': full':`${t}: ${Math.abs(x-m)} ${ar(w,x-m)}`};
+ const none=p=>!p||p.none;
+ go($('fl'),A,none(l)?m:find(w,p=>good(p[0])&&!none(p[0])));go($('fr'),Z,none(q)?m:find(w,p=>good(p[1])&&!none(p[1])));if(!sug)suggest();go($('both'),'Suggested',sug[w.n]);if(!w.fix&&sug[w.n]===m)$('both').textContent=m?'Suggested: done':'Suggested: stay';
+ if(none(l)){$('fl').textContent=A+': no brick';$('fl').disabled=true}if(none(q)){$('fr').textContent=Z+': no brick';$('fr').disabled=true}
+ const e=m<=r.lo&&!w.fix?`Stops here: ${r.lw}.`:m>=r.hi&&!w.fix?`Stops here: ${r.hw}.`:'';
+ $('note').textContent=[w.fix?'Does not slide: '+w.fix+'.':m?`${Math.abs(m)} ${way(w,m)} of the plan.`:'As on the plan.',inside(w),w.wet?'Wet area, stays where it is drawn unless you slide it.':'',e,state].filter(Boolean).join(' ')
+};
+const look=()=>{const w=B.win[sel],[a,b]=now(w),c=(a+b)/2,x=X(w.o==='H'?c:w.c),y=Y(w.o==='H'?w.c:c),r=v.getBoundingClientRect(),z=Math.max(5200,b-a+2600)/B.K,wd=w.o==='H'||r.width<r.height?z:z*r.width/r.height;box={w:wd,h:wd*H/W,x:x-wd/2,y:y-wd*H/W/2};put()};
+const pickW=i=>{sel=(i+B.win.length)%B.win.length;lay();panel();look()};
+const pickAt=(cx,cy)=>{const p=at(cx,cy),x=(p[0]-B.x0)*B.K,y=(p[1]-B.y0)*B.K;let best=[900,-1];B.win.forEach((w,i)=>{const[a,b]=now(w),u=w.o==='H'?x:y,z=w.o==='H'?y:x,d=Math.hypot(Math.max(a-u,0,u-b),z-w.c-45);if(d<best[0])best=[d,i]});if(best[1]>=0){sel=best[1];lay();panel()}};
+const move=m=>{const w=B.win[sel],r=room(w);if(w.fix)return;mm[w.n]=Math.max(r.lo,Math.min(r.hi,Math.round(m)));lay();save(w.n);panel()};
+$('wp').onclick=()=>pickW(sel-1);$('wn').onclick=()=>pickW(sel+1);$('plan').onclick=()=>move(0);
+for(const b of document.querySelectorAll('.mv'))b.onclick=()=>move((mm[B.win[sel].n]||0)+ +b.dataset.d);
+for(const i of['fl','fr','both'])$(i).onclick=e=>e.currentTarget.dataset.m!==''&&move(+e.currentTarget.dataset.m);
+// ---------------- keep the slides
+let state='';
+const KS='hall29-slides';state='Slides stay on this device. Send a screenshot of the red Slid line.';try{Object.assign(mm,JSON.parse(localStorage.getItem(KS)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KS,JSON.stringify(mm))}catch(e){}};
+const fromHash=()=>{const k=location.hash.slice(1);show(SHEETS.some(s=>s[0]===k)?k:SHEETS[0][0])};
+addEventListener('hashchange',fromHash);fromHash();
+}
+</script></body></html>

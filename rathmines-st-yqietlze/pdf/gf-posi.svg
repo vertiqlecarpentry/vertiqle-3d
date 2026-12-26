@@ -1,0 +1,791 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1190.55" height="841.89" viewBox="0 0 1190.55 841.89" font-family="Helvetica,Arial,'Liberation Sans',sans-serif"><rect width="1190.55" height="841.89" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3L0 6Z" fill="context-stroke"/></marker></defs>
+<g data-l="base"><rect x="132.00" y="719.84" width="34.02" height="2.55" fill="#DCDCDC" />
+<rect x="168.57" y="719.84" width="105.45" height="2.55" fill="#DCDCDC" />
+<rect x="302.65" y="719.84" width="2.55" height="2.55" fill="#DCDCDC" />
+<rect x="274.02" y="719.84" width="28.63" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="364.72" y="699.43" width="54.71" height="2.55" fill="#DCDCDC" />
+<rect x="471.87" y="699.43" width="2.55" height="2.55" fill="#DCDCDC" />
+<rect x="525.73" y="699.43" width="198.94" height="2.55" fill="#DCDCDC" />
+<rect x="727.22" y="699.43" width="178.36" height="2.55" fill="#DCDCDC" />
+<rect x="419.43" y="699.43" width="52.44" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="474.43" y="699.43" width="51.31" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="576.76" y="648.13" width="19.84" height="2.55" fill="#DCDCDC" />
+<rect x="494.27" y="630.27" width="31.46" height="2.55" fill="#DCDCDC" />
+<rect x="307.75" y="616.66" width="2.55" height="2.55" fill="#DCDCDC" />
+<rect x="337.23" y="616.66" width="24.94" height="2.55" fill="#DCDCDC" />
+<rect x="310.30" y="616.66" width="26.93" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="474.43" y="602.20" width="51.31" height="2.55" fill="#DCDCDC" />
+<rect x="440.69" y="592.57" width="2.13" height="2.55" fill="#DCDCDC" />
+<rect x="469.75" y="592.57" width="2.13" height="2.55" fill="#DCDCDC" />
+<rect x="442.82" y="592.57" width="26.93" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="364.72" y="575.56" width="73.42" height="2.55" fill="#DCDCDC" />
+<rect x="134.55" y="561.10" width="31.46" height="2.55" fill="#DCDCDC" />
+<rect x="168.57" y="561.10" width="136.63" height="2.55" fill="#DCDCDC" />
+<rect x="134.55" y="558.55" width="173.20" height="2.55" fill="#DCDCDC" />
+<rect x="474.43" y="558.55" width="122.17" height="2.55" fill="#DCDCDC" />
+<rect x="307.75" y="520.28" width="1.28" height="2.55" fill="#DCDCDC" />
+<rect x="396.05" y="520.28" width="1.28" height="2.55" fill="#DCDCDC" />
+<rect x="309.02" y="520.28" width="87.02" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="431.62" y="510.36" width="134.65" height="2.55" fill="#DCDCDC" />
+<rect x="168.57" y="479.46" width="136.63" height="2.55" fill="#DCDCDC" />
+<rect x="399.87" y="479.46" width="166.39" height="2.55" fill="#DCDCDC" />
+<rect x="168.57" y="440.06" width="136.63" height="2.55" fill="#DCDCDC" />
+<rect x="362.17" y="440.06" width="269.86" height="2.55" fill="#DCDCDC" />
+<rect x="634.58" y="440.06" width="125.57" height="2.55" fill="#DCDCDC" />
+<rect x="762.71" y="440.06" width="111.12" height="2.55" fill="#DCDCDC" />
+<rect x="876.38" y="440.06" width="29.20" height="2.55" fill="#DCDCDC" />
+<rect x="307.75" y="409.17" width="1.28" height="2.55" fill="#DCDCDC" />
+<rect x="358.77" y="409.17" width="5.95" height="2.55" fill="#DCDCDC" />
+<rect x="309.02" y="409.17" width="49.75" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="393.07" y="409.17" width="137.48" height="2.55" fill="#DCDCDC" />
+<rect x="342.33" y="374.87" width="102.33" height="2.55" fill="#DCDCDC" />
+<rect x="476.98" y="374.87" width="51.02" height="2.55" fill="#DCDCDC" />
+<rect x="168.57" y="359.28" width="136.63" height="2.55" fill="#DCDCDC" />
+<rect x="132.00" y="355.02" width="173.20" height="2.55" fill="#DCDCDC" />
+<rect x="364.72" y="332.06" width="81.35" height="2.55" fill="#DCDCDC" />
+<rect x="473.01" y="332.06" width="1.42" height="2.55" fill="#DCDCDC" />
+<rect x="446.08" y="332.06" width="26.93" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="307.75" y="322.99" width="2.55" height="2.55" fill="#DCDCDC" />
+<rect x="337.23" y="322.99" width="24.94" height="2.55" fill="#DCDCDC" />
+<rect x="310.30" y="322.99" width="26.93" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="476.98" y="284.72" width="1.28" height="2.55" fill="#DCDCDC" />
+<rect x="528.00" y="284.72" width="2.55" height="2.55" fill="#DCDCDC" />
+<rect x="606.94" y="284.72" width="1.28" height="2.55" fill="#DCDCDC" />
+<rect x="478.25" y="284.72" width="49.75" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="530.55" y="284.72" width="76.39" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="307.75" y="226.90" width="3.40" height="2.55" fill="#DCDCDC" />
+<rect x="339.78" y="226.90" width="134.65" height="2.55" fill="#DCDCDC" />
+<rect x="311.15" y="226.90" width="28.63" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="608.22" y="226.90" width="154.49" height="2.55" fill="#DCDCDC" />
+<rect x="132.00" y="196.00" width="175.75" height="2.55" fill="#DCDCDC" />
+<rect x="568.82" y="520.28" width="22.82" height="2.55" fill="#DCDCDC" />
+<rect x="594.19" y="520.28" width="1.28" height="2.55" fill="#DCDCDC" />
+<rect x="747.12" y="520.28" width="1.28" height="2.55" fill="#DCDCDC" />
+<rect x="750.94" y="520.28" width="1.28" height="2.55" fill="#DCDCDC" />
+<rect x="901.75" y="520.28" width="1.28" height="2.55" fill="#DCDCDC" />
+<rect x="595.46" y="520.28" width="151.65" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="752.22" y="520.28" width="149.53" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="646.20" y="284.72" width="113.95" height="2.55" fill="#DCDCDC" />
+<rect x="305.20" y="664.57" width="2.55" height="55.28" fill="#DCDCDC" />
+<rect x="305.20" y="614.11" width="2.55" height="47.91" fill="#DCDCDC" />
+<rect x="305.20" y="561.10" width="2.55" height="26.08" fill="#DCDCDC" />
+<rect x="305.20" y="587.18" width="2.55" height="26.93" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="305.20" y="519.01" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="305.20" y="482.02" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="305.20" y="483.29" width="2.55" height="35.72" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="305.20" y="438.79" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="305.20" y="411.72" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="305.20" y="412.99" width="2.55" height="25.80" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="305.20" y="353.75" width="2.55" height="8.08" fill="#DCDCDC" />
+<rect x="305.20" y="243.34" width="2.55" height="83.48" fill="#DCDCDC" />
+<rect x="305.20" y="226.90" width="2.55" height="13.89" fill="#DCDCDC" />
+<rect x="305.20" y="326.82" width="2.55" height="26.93" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="362.17" y="699.43" width="2.55" height="20.41" fill="#DCDCDC" />
+<rect x="362.17" y="411.72" width="2.55" height="28.35" fill="#DCDCDC" />
+<rect x="362.17" y="229.45" width="2.55" height="145.42" fill="#DCDCDC" />
+<rect x="397.32" y="519.01" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="397.32" y="482.02" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="397.32" y="483.29" width="2.55" height="35.72" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="438.14" y="558.55" width="2.55" height="36.57" fill="#DCDCDC" />
+<rect x="442.11" y="373.59" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="442.11" y="334.61" width="2.55" height="12.05" fill="#DCDCDC" />
+<rect x="442.11" y="346.66" width="2.55" height="26.93" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="471.87" y="686.39" width="2.55" height="13.04" fill="#DCDCDC" />
+<rect x="471.87" y="590.30" width="2.55" height="45.07" fill="#DCDCDC" />
+<rect x="471.87" y="558.55" width="2.55" height="4.82" fill="#DCDCDC" />
+<rect x="471.87" y="563.37" width="2.55" height="26.93" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="471.87" y="635.37" width="2.55" height="51.02" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="474.43" y="316.76" width="2.55" height="60.66" fill="#DCDCDC" />
+<rect x="474.43" y="287.28" width="2.55" height="2.55" fill="#DCDCDC" />
+<rect x="474.43" y="289.83" width="2.55" height="26.93" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="525.73" y="561.10" width="2.55" height="138.33" fill="#DCDCDC" />
+<rect x="528.00" y="411.72" width="2.55" height="28.35" fill="#DCDCDC" />
+<rect x="528.00" y="287.28" width="2.55" height="90.14" fill="#DCDCDC" />
+<rect x="566.27" y="482.02" width="2.55" height="38.27" fill="#DCDCDC" />
+<rect x="574.20" y="629.42" width="2.55" height="21.26" fill="#DCDCDC" />
+<rect x="574.20" y="561.10" width="2.55" height="65.76" fill="#DCDCDC" />
+<rect x="608.22" y="283.45" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="608.22" y="229.45" width="2.55" height="19.84" fill="#DCDCDC" />
+<rect x="608.22" y="249.29" width="2.55" height="34.16" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="760.16" y="281.32" width="2.55" height="3.40" fill="#DCDCDC" />
+<rect x="760.16" y="229.45" width="2.55" height="23.24" fill="#DCDCDC" />
+<rect x="760.16" y="252.69" width="2.55" height="28.63" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="132.00" y="717.15" width="2.55" height="2.69" fill="#DCDCDC" />
+<rect x="132.00" y="713.32" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="132.00" y="561.10" width="2.55" height="9.07" fill="#DCDCDC" />
+<rect x="132.00" y="570.17" width="2.55" height="143.15" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="132.00" y="352.05" width="2.55" height="2.98" fill="#DCDCDC" />
+<rect x="132.00" y="348.22" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="132.00" y="203.80" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="132.00" y="198.55" width="2.55" height="2.69" fill="#DCDCDC" />
+<rect x="132.00" y="205.07" width="2.55" height="143.15" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="903.02" y="681.86" width="2.55" height="17.57" fill="#DCDCDC" />
+<rect x="903.02" y="678.03" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="903.02" y="522.83" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="903.02" y="524.11" width="2.55" height="153.92" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="903.02" y="422.77" width="2.55" height="17.29" fill="#DCDCDC" />
+<rect x="903.02" y="418.94" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="903.02" y="287.28" width="2.55" height="2.55" fill="#DCDCDC" />
+<rect x="903.02" y="289.83" width="2.55" height="129.12" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="166.02" y="482.02" width="2.55" height="76.54" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="166.02" y="360.13" width="2.55" height="1.70" fill="#DCDCDC" />
+<rect x="166.02" y="361.83" width="2.55" height="78.24" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="305.20" y="719.84" width="5.10" height="2.55" fill="#DCDCDC" />
+<rect x="338.93" y="719.84" width="25.80" height="2.55" fill="#DCDCDC" />
+<rect x="310.30" y="719.84" width="28.63" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="362.17" y="558.55" width="2.55" height="140.88" fill="#DCDCDC" />
+<rect x="762.71" y="284.72" width="3.40" height="2.55" fill="#DCDCDC" />
+<rect x="900.47" y="284.72" width="2.55" height="2.55" fill="#DCDCDC" />
+<rect x="766.11" y="284.72" width="134.36" height="2.55" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="305.20" y="223.78" width="2.55" height="3.12" fill="#DCDCDC" />
+<rect x="305.20" y="198.55" width="2.55" height="2.55" fill="#DCDCDC" />
+<rect x="305.20" y="201.10" width="2.55" height="22.68" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="474.43" y="283.45" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="474.43" y="229.45" width="2.55" height="1.28" fill="#DCDCDC" />
+<rect x="474.43" y="230.72" width="2.55" height="52.72" fill="#F4F6F8" stroke="#D0D4D8" stroke-width="0.25" />
+<rect x="132.00" y="201.24" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="132.00" y="349.50" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="166.02" y="357.57" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="166.02" y="440.06" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="305.20" y="440.06" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="305.20" y="409.17" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="632.03" y="440.06" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="760.16" y="440.06" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="873.83" y="440.06" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="903.02" y="420.22" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="903.02" y="284.72" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="760.16" y="284.72" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="608.22" y="284.72" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="643.65" y="284.72" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="474.43" y="284.72" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="474.43" y="226.90" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="305.20" y="240.79" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="132.00" y="558.55" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="132.00" y="714.60" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="166.02" y="719.84" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="166.02" y="561.10" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="305.20" y="662.02" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="574.20" y="626.87" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="724.67" y="699.43" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="903.02" y="679.31" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="903.02" y="520.28" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="748.39" y="520.28" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="591.64" y="520.28" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="566.27" y="520.28" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="566.27" y="479.46" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="397.32" y="479.46" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="397.32" y="520.28" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="305.20" y="520.28" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="305.20" y="479.46" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="166.02" y="479.46" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="1005.07" y="506.68" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="1005.07" y="699.43" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" /></g>
+<g data-l="over"><rect x="132.00" y="201.24" width="2.55" height="150.80" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="132.00" y="240.79" width="175.75" height="2.55" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="307.75" y="240.79" width="166.68" height="3.83" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="474.43" y="284.72" width="133.80" height="2.55" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="474.43" y="226.90" width="2.55" height="57.83" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="608.22" y="284.72" width="37.98" height="2.55" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="608.22" y="246.74" width="1.28" height="37.98" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="762.71" y="284.72" width="142.87" height="2.55" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="873.83" y="284.72" width="2.55" height="157.89" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="903.45" y="287.28" width="2.13" height="135.50" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="760.16" y="287.28" width="2.55" height="155.34" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="632.03" y="287.28" width="2.55" height="155.34" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="528.00" y="374.87" width="2.55" height="36.85" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="499.37" y="374.87" width="2.55" height="67.75" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="442.11" y="374.87" width="57.26" height="2.55" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="362.17" y="409.17" width="137.20" height="2.55" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="362.17" y="411.72" width="2.55" height="30.90" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="364.72" y="440.06" width="134.65" height="2.55" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="307.75" y="410.44" width="54.43" height="1.28" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="305.62" y="409.17" width="2.13" height="33.45" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="166.02" y="409.59" width="139.61" height="2.13" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="166.02" y="357.57" width="2.13" height="85.04" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="132.00" y="355.02" width="1.28" height="87.59" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="166.02" y="243.34" width="2.55" height="114.24" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="761.43" y="250.14" width="1.28" height="34.58" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="903.02" y="520.28" width="2.55" height="161.57" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="748.39" y="520.28" width="181.28" height="2.55" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="723.59" y="520.28" width="4.71" height="181.70" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="728.30" y="650.11" width="174.73" height="2.55" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="825.35" y="522.83" width="2.55" height="127.28" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="827.91" y="637.92" width="75.12" height="2.55" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="905.57" y="638.35" width="24.09" height="2.13" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="927.12" y="522.83" width="2.55" height="115.51" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="903.02" y="506.68" width="104.60" height="1.28" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="1005.07" y="507.95" width="2.55" height="194.03" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="903.02" y="700.71" width="102.05" height="1.28" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="591.64" y="520.28" width="156.76" height="2.55" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="566.69" y="479.46" width="2.13" height="43.37" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="397.32" y="479.46" width="2.13" height="43.37" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="399.45" y="479.46" width="167.24" height="2.55" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="399.45" y="510.36" width="167.24" height="2.55" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="307.75" y="520.28" width="89.57" height="2.13" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="305.62" y="479.46" width="2.13" height="43.37" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="132.00" y="558.55" width="2.13" height="158.60" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="166.02" y="561.10" width="2.55" height="161.29" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="168.57" y="662.02" width="139.18" height="2.55" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="307.75" y="662.02" width="166.68" height="2.55" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="362.17" y="625.59" width="110.98" height="3.83" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="397.32" y="629.42" width="2.55" height="32.60" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="473.15" y="625.59" width="101.06" height="3.83" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="574.20" y="626.87" width="149.42" height="2.55" fill="#D6E8F7" stroke="#0B5B9B" stroke-width="0.35" />
+<rect x="307.75" y="226.90" width="34.58" height="1.28" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="306.47" y="198.55" width="1.28" height="28.35" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="271.46" y="721.12" width="70.02" height="1.28" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="416.88" y="699.43" width="111.40" height="1.28" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<rect x="166.02" y="482.02" width="1.28" height="79.09" fill="#F3E3CF" stroke="#9A6B3A" stroke-width="0.35" />
+<text x="1031.86" y="603.37" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">VB3  2/360x45 LVL</text>
+<text x="1031.86" y="609.97" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 360 @ 7.2</text>
+<line x1="1000.25" y1="701.98" x2="1000.25" y2="507.95" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="1004.22" y1="701.98" x2="998.83" y2="701.98" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="1004.22" y1="507.95" x2="998.83" y2="507.95" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="998.92" y="604.97" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 998.92 604.97)" xml:space="preserve">6845</text>
+<text x="751.46" y="612.63" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B18  310 UB 46</text>
+<line x1="718.77" y1="701.98" x2="718.77" y2="520.28" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="722.74" y1="701.98" x2="717.35" y2="701.98" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="722.74" y1="520.28" x2="717.35" y2="520.28" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="717.44" y="611.13" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 717.44 611.13)" xml:space="preserve">6410</text>
+<text x="779.50" y="532.20" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B22  250 PFC</text>
+<text x="779.50" y="538.00" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="779.50" y="543.40" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/15</text>
+<text x="779.50" y="548.80" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt 190x45 MGP10 beam to inside</text>
+<text x="779.50" y="554.20" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M12/120/15</text>
+<line x1="748.39" y1="515.46" x2="929.67" y2="515.46" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="748.39" y1="519.43" x2="748.39" y2="514.05" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="929.67" y1="519.43" x2="929.67" y2="514.05" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="839.03" y="514.00" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">6395</text>
+<text x="219.87" y="250.97" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B8  300 PFC</text>
+<text x="219.87" y="256.77" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt 190x45 MGP10 beam to both sides</text>
+<text x="219.87" y="262.17" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M12/180/15</text>
+<line x1="132.00" y1="235.97" x2="307.75" y2="235.97" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="132.00" y1="239.94" x2="132.00" y2="234.55" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="307.75" y1="239.94" x2="307.75" y2="234.55" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="219.87" y="234.50" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">6200</text>
+<text x="815.66" y="660.29" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B20  300 PFC</text>
+<text x="815.66" y="666.09" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt 190x45 MGP10 beam to both sides</text>
+<text x="815.66" y="671.49" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M12/180/15</text>
+<line x1="728.30" y1="645.29" x2="903.02" y2="645.29" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="728.30" y1="649.26" x2="728.30" y2="643.87" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="903.02" y1="649.26" x2="903.02" y2="643.87" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="815.66" y="643.83" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">6164</text>
+<text x="483.07" y="489.65" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B24  200 PFC</text>
+<text x="483.07" y="495.45" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="483.07" y="500.85" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/14</text>
+<line x1="399.45" y1="474.65" x2="566.69" y2="474.65" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="399.45" y1="478.61" x2="399.45" y2="473.23" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="566.69" y1="478.61" x2="566.69" y2="473.23" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="483.07" y="473.18" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">5900</text>
+<text x="483.07" y="522.28" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B23  250 PFC</text>
+<text x="483.07" y="528.08" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="483.07" y="533.48" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/14</text>
+<text x="483.07" y="538.88" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt 190x45 MGP10 beam to both sides</text>
+<text x="483.07" y="544.28" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M12/180/14</text>
+<line x1="399.45" y1="505.54" x2="566.69" y2="505.54" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="399.45" y1="509.51" x2="399.45" y2="504.13" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="566.69" y1="509.51" x2="566.69" y2="504.13" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="449.06" y="504.08" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">5900</text>
+<text x="391.09" y="254.71" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B7  3/300x45 LVL</text>
+<text x="391.09" y="261.31" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">3 x 300 @ 6.0</text>
+<line x1="307.75" y1="235.97" x2="474.43" y2="235.97" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="307.75" y1="239.94" x2="307.75" y2="234.55" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="474.43" y1="239.94" x2="474.43" y2="234.55" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="391.09" y="234.50" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">5880</text>
+<text x="391.09" y="675.30" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B14  2/240x45 MGP10</text>
+<text x="391.09" y="681.90" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 240 @ 6.0 MGP</text>
+<line x1="307.75" y1="657.20" x2="474.43" y2="657.20" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="307.75" y1="661.17" x2="307.75" y2="655.78" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="474.43" y1="661.17" x2="474.43" y2="655.78" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="391.09" y="655.73" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">5880</text>
+<text x="929.81" y="647.93" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">L13  300 PFC</text>
+<line x1="898.20" y1="681.86" x2="898.20" y2="520.28" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="902.17" y1="681.86" x2="896.79" y2="681.86" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="902.17" y1="520.28" x2="896.79" y2="520.28" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="896.87" y="601.07" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 896.87 601.07)" xml:space="preserve">5700</text>
+<text x="192.80" y="637.05" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B12  250 PFC</text>
+<text x="192.80" y="642.85" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="192.80" y="648.25" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/14</text>
+<line x1="161.20" y1="722.39" x2="161.20" y2="561.10" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="165.17" y1="722.39" x2="159.78" y2="722.39" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="165.17" y1="561.10" x2="159.78" y2="561.10" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="159.87" y="641.75" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 159.87 641.75)" xml:space="preserve">5690</text>
+<text x="107.55" y="639.35" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">GL3  180 PFC</text>
+<line x1="127.18" y1="717.15" x2="127.18" y2="558.55" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="131.15" y1="717.15" x2="125.76" y2="717.15" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="131.15" y1="558.55" x2="125.76" y2="558.55" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="125.85" y="652.02" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 125.85 652.02)" xml:space="preserve">5595</text>
+<text x="890.98" y="352.77" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B5  250 PFC</text>
+<text x="890.98" y="358.57" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="890.98" y="363.97" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/13</text>
+<text x="890.98" y="369.37" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt 190x45 MGP10 beam to inside</text>
+<text x="890.98" y="374.77" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M12/120/13</text>
+<line x1="869.01" y1="442.61" x2="869.01" y2="284.72" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="872.98" y1="442.61" x2="867.59" y2="442.61" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="872.98" y1="284.72" x2="867.59" y2="284.72" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="867.68" y="392.02" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 867.68 392.02)" xml:space="preserve">5570</text>
+<text x="670.02" y="530.47" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">L12  380 PFC</text>
+<text x="670.02" y="536.27" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt 190x45 MGP10 beam to inside</text>
+<text x="670.02" y="541.67" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M12/150/13</text>
+<line x1="591.64" y1="515.46" x2="748.39" y2="515.46" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="591.64" y1="519.43" x2="591.64" y2="514.05" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="748.39" y1="519.43" x2="748.39" y2="514.05" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="670.02" y="514.00" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">5530</text>
+<text x="777.31" y="354.04" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B4  250 PFC</text>
+<text x="777.31" y="359.84" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="777.31" y="365.24" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/13</text>
+<text x="777.31" y="370.64" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt 190x45 MGP10 beam to both sides</text>
+<text x="777.31" y="376.04" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M12/180/13</text>
+<line x1="755.34" y1="442.61" x2="755.34" y2="287.28" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="759.31" y1="442.61" x2="753.92" y2="442.61" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="759.31" y1="287.28" x2="753.92" y2="287.28" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="754.01" y="393.29" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 754.01 393.29)" xml:space="preserve">5480</text>
+<text x="649.18" y="354.04" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B4  250 PFC</text>
+<text x="649.18" y="359.84" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="649.18" y="365.24" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/13</text>
+<text x="649.18" y="370.64" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt 190x45 MGP10 beam to both sides</text>
+<text x="649.18" y="376.04" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M12/180/13</text>
+<line x1="627.21" y1="442.61" x2="627.21" y2="287.28" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="631.18" y1="442.61" x2="625.80" y2="442.61" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="631.18" y1="287.28" x2="625.80" y2="287.28" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="625.88" y="393.29" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 625.88 393.29)" xml:space="preserve">5480</text>
+<text x="158.79" y="232.79" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">GL1  250 PFC</text>
+<line x1="127.18" y1="352.05" x2="127.18" y2="201.24" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="131.15" y1="352.05" x2="125.76" y2="352.05" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="131.15" y1="201.24" x2="125.76" y2="201.24" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="125.85" y="276.65" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 125.85 276.65)" xml:space="preserve">5320</text>
+<text x="648.91" y="638.79" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B17  250 PFC</text>
+<text x="648.91" y="644.59" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="648.91" y="649.99" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/13</text>
+<text x="648.91" y="655.39" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt 190x45 MGP10 beam to both sides</text>
+<text x="648.91" y="660.79" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M12/180/13</text>
+<line x1="574.20" y1="622.05" x2="723.62" y2="622.05" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="574.20" y1="626.02" x2="574.20" y2="620.63" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="723.62" y1="626.02" x2="723.62" y2="620.63" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="648.91" y="620.58" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">5271</text>
+<text x="834.14" y="294.91" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">L4  250 PFC</text>
+<text x="834.14" y="300.71" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="834.14" y="306.11" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/12</text>
+<line x1="762.71" y1="279.91" x2="905.57" y2="279.91" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="762.71" y1="283.87" x2="762.71" y2="278.49" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="905.57" y1="283.87" x2="905.57" y2="278.49" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="834.14" y="278.44" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">5040</text>
+<text x="235.82" y="377.64" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B10  230 PFC</text>
+<text x="235.82" y="383.44" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="235.82" y="388.84" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/12</text>
+<text x="235.82" y="394.24" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt 190x45 MGP10 beam to both sides</text>
+<text x="235.82" y="399.64" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M12/150/12</text>
+<line x1="166.02" y1="404.77" x2="305.62" y2="404.77" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="166.02" y1="408.74" x2="166.02" y2="403.35" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="305.62" y1="408.74" x2="305.62" y2="403.35" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="184.80" y="403.31" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">4925</text>
+<text x="238.16" y="673.93" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B13  250 PFC</text>
+<text x="238.16" y="679.73" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="238.16" y="685.13" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/12</text>
+<text x="238.16" y="690.53" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt 190x45 MGP10 beam to both sides</text>
+<text x="238.16" y="695.93" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M12/180/12</text>
+<line x1="168.57" y1="657.20" x2="307.75" y2="657.20" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="168.57" y1="661.17" x2="168.57" y2="655.78" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="307.75" y1="661.17" x2="307.75" y2="655.78" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="238.16" y="655.73" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">4910</text>
+<text x="430.77" y="422.45" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B1  2/300x45 LVL</text>
+<text x="430.77" y="429.05" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 300 @ 5.4</text>
+<line x1="362.17" y1="404.35" x2="499.37" y2="404.35" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="362.17" y1="408.31" x2="362.17" y2="402.93" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="499.37" y1="408.31" x2="499.37" y2="402.93" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="430.77" y="402.88" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">4840</text>
+<text x="930.02" y="321.98" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">L5  180 PFC</text>
+<text x="930.02" y="327.78" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="930.02" y="333.18" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/12</text>
+<line x1="898.63" y1="422.77" x2="898.63" y2="287.28" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="902.60" y1="422.77" x2="897.21" y2="422.77" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="902.60" y1="287.28" x2="897.21" y2="287.28" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="897.30" y="340.85" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 897.30 340.85)" xml:space="preserve">4780</text>
+<text x="432.05" y="453.34" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">TR  2/240x45 MGP10</text>
+<text x="432.05" y="459.94" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 240 @ 4.8 MGP</text>
+<line x1="364.72" y1="435.24" x2="499.37" y2="435.24" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="364.72" y1="439.21" x2="364.72" y2="433.83" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="499.37" y1="439.21" x2="499.37" y2="433.83" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="398.03" y="433.78" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">4750</text>
+<text x="561.17" y="298.01" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">L3  2/240x45 MGP10</text>
+<text x="561.17" y="304.61" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 240 @ 4.8 MGP</text>
+<line x1="474.43" y1="279.91" x2="608.22" y2="279.91" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="474.43" y1="283.87" x2="474.43" y2="278.49" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="608.22" y1="283.87" x2="608.22" y2="278.49" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="541.32" y="278.44" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">4720</text>
+<text x="852.14" y="584.87" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B19  2/300x45 LVL</text>
+<text x="852.14" y="591.47" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 300 @ 4.8</text>
+<line x1="820.54" y1="650.11" x2="820.54" y2="522.83" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="824.50" y1="650.11" x2="819.12" y2="650.11" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="824.50" y1="522.83" x2="819.12" y2="522.83" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="819.21" y="586.47" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 819.21 586.47)" xml:space="preserve">4490</text>
+<text x="953.91" y="578.99" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B21  2/300x45 LVL</text>
+<text x="953.91" y="585.59" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 300 @ 4.2</text>
+<line x1="922.30" y1="638.35" x2="922.30" y2="522.83" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="926.27" y1="638.35" x2="920.88" y2="638.35" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="926.27" y1="522.83" x2="920.88" y2="522.83" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="920.97" y="580.59" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 920.97 580.59)" xml:space="preserve">4075</text>
+<text x="192.80" y="298.86" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B9  2/290x45 MGP10</text>
+<text x="192.80" y="305.46" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 290 @ 4.2 MGP</text>
+<line x1="161.20" y1="357.57" x2="161.20" y2="243.34" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="165.17" y1="357.57" x2="159.78" y2="357.57" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="165.17" y1="243.34" x2="159.78" y2="243.34" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="159.87" y="300.46" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 159.87 300.46)" xml:space="preserve">4030</text>
+<text x="472.58" y="712.08" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">L1  140x45 MGP10</text>
+<text x="472.58" y="718.68" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">140 @ 4.2 MGP</text>
+<line x1="416.88" y1="694.61" x2="528.28" y2="694.61" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="416.88" y1="698.58" x2="416.88" y2="693.20" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="528.28" y1="698.58" x2="528.28" y2="693.20" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="472.58" y="693.15" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">3930</text>
+<text x="437.50" y="639.51" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B16  3/300x45 LVL</text>
+<text x="437.50" y="646.11" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">3 x 300 @ 4.2</text>
+<line x1="362.17" y1="620.77" x2="473.15" y2="620.77" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="362.17" y1="624.74" x2="362.17" y2="619.35" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="473.15" y1="624.74" x2="473.15" y2="619.35" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="417.66" y="619.31" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">3915</text>
+<text x="955.32" y="519.32" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">VB2  190x45 MGP10</text>
+<text x="955.32" y="525.92" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">190 @ 4.2 MGP</text>
+<line x1="903.02" y1="501.86" x2="1007.62" y2="501.86" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="903.02" y1="505.83" x2="903.02" y2="500.44" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="1007.62" y1="505.83" x2="1007.62" y2="500.44" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="955.32" y="500.39" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">3690</text>
+<text x="954.05" y="713.35" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">VB2  190x45 MGP10</text>
+<text x="954.05" y="719.95" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">190 @ 3.6 MGP</text>
+<line x1="903.02" y1="695.89" x2="1005.07" y2="695.89" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="903.02" y1="699.86" x2="903.02" y2="694.47" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="1005.07" y1="699.86" x2="1005.07" y2="694.47" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="954.05" y="694.42" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">3600</text>
+<text x="523.68" y="632.42" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B16  3/300x45 LVL</text>
+<text x="523.68" y="639.02" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">3 x 300 @ 3.6</text>
+<line x1="473.15" y1="620.77" x2="574.20" y2="620.77" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="473.15" y1="624.74" x2="473.15" y2="619.35" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="574.20" y1="624.74" x2="574.20" y2="619.35" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="523.68" y="619.31" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">3565</text>
+<text x="352.54" y="530.25" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">L11  180 PFC</text>
+<text x="352.54" y="536.05" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="352.54" y="541.45" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/8</text>
+<line x1="307.75" y1="515.46" x2="397.32" y2="515.46" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="307.75" y1="519.43" x2="307.75" y2="514.05" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="397.32" y1="519.43" x2="397.32" y2="514.05" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="352.54" y="514.00" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">3160</text>
+<text x="107.13" y="397.22" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">VB1  190x45 MGP10</text>
+<text x="107.13" y="403.82" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">190 @ 3.6 MGP</text>
+<line x1="127.18" y1="442.61" x2="127.18" y2="355.02" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="131.15" y1="442.61" x2="125.76" y2="442.61" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="131.15" y1="355.02" x2="125.76" y2="355.02" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="125.85" y="412.99" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 125.85 412.99)" xml:space="preserve">3090</text>
+<text x="192.59" y="423.74" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">L9  180 PFC</text>
+<text x="192.59" y="429.54" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="192.59" y="434.94" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/8</text>
+<line x1="161.20" y1="442.61" x2="161.20" y2="357.57" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="165.17" y1="442.61" x2="159.78" y2="442.61" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="165.17" y1="357.57" x2="159.78" y2="357.57" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="159.87" y="400.09" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 159.87 400.09)" xml:space="preserve">3000</text>
+<text x="192.17" y="519.96" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">L8  240x45 MGP10</text>
+<text x="192.17" y="526.56" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">240 @ 3.0 MGP</text>
+<line x1="161.20" y1="561.10" x2="161.20" y2="482.02" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="165.17" y1="561.10" x2="159.78" y2="561.10" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="165.17" y1="482.02" x2="159.78" y2="482.02" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="159.87" y="521.56" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 159.87 521.56)" xml:space="preserve">2790</text>
+<text x="865.46" y="623.42" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B11  2/290x45 MGP10</text>
+<text x="865.46" y="630.02" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 290 @ 3.0 MGP</text>
+<line x1="827.91" y1="633.10" x2="903.02" y2="633.10" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="827.91" y1="637.07" x2="827.91" y2="631.69" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="903.02" y1="637.07" x2="903.02" y2="631.69" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="831.45" y="631.64" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">2650</text>
+<text x="306.47" y="733.76" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">L1  140x45 MGP10</text>
+<text x="306.47" y="740.36" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">140 @ 3.0 MGP</text>
+<line x1="271.46" y1="716.30" x2="341.48" y2="716.30" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="271.46" y1="720.27" x2="271.46" y2="714.88" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="341.48" y1="720.27" x2="341.48" y2="714.88" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="306.47" y="714.83" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">2470</text>
+<text x="516.52" y="452.49" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B2  2/290x45 MGP10</text>
+<text x="516.52" y="459.09" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 290 @ 2.4 MGP</text>
+<line x1="494.55" y1="442.61" x2="494.55" y2="374.87" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="498.52" y1="442.61" x2="493.13" y2="442.61" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="498.52" y1="374.87" x2="493.13" y2="374.87" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="493.22" y="408.74" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 493.22 408.74)" xml:space="preserve">2390</text>
+<text x="491.57" y="205.76" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">L2  150 PFC</text>
+<text x="491.57" y="211.56" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="491.57" y="216.96" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/6</text>
+<line x1="469.61" y1="284.72" x2="469.61" y2="226.90" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="473.57" y1="284.72" x2="468.19" y2="284.72" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="473.57" y1="226.90" x2="468.19" y2="226.90" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="468.28" y="255.81" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 468.28 255.81)" xml:space="preserve">2040</text>
+<text x="470.74" y="388.15" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B3  2/190x45 MGP10</text>
+<text x="470.74" y="394.75" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 190 @ 2.4 MGP</text>
+<line x1="442.11" y1="370.05" x2="499.37" y2="370.05" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="442.11" y1="374.02" x2="442.11" y2="368.63" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="499.37" y1="374.02" x2="499.37" y2="368.63" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="470.74" y="368.58" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">2020</text>
+<text x="334.96" y="423.09" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">L7  240x45 MGP10</text>
+<text x="334.96" y="429.69" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">240 @ 2.4 MGP</text>
+<line x1="307.75" y1="405.62" x2="362.17" y2="405.62" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="307.75" y1="409.59" x2="307.75" y2="404.20" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="362.17" y1="409.59" x2="362.17" y2="404.20" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="334.96" y="404.16" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">1920</text>
+<text x="583.63" y="541.80" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B25  180 PFC</text>
+<text x="583.63" y="547.60" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="583.63" y="553.00" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/4</text>
+<line x1="561.87" y1="522.83" x2="561.87" y2="479.46" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="565.84" y1="522.83" x2="560.46" y2="522.83" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="565.84" y1="479.46" x2="560.46" y2="479.46" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="560.54" y="501.15" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 560.54 501.15)" xml:space="preserve">1530</text>
+<text x="382.51" y="451.10" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B25  180 PFC</text>
+<text x="382.51" y="456.90" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="382.51" y="462.30" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/4</text>
+<line x1="392.50" y1="522.83" x2="392.50" y2="479.46" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="396.47" y1="522.83" x2="391.09" y2="522.83" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="396.47" y1="479.46" x2="391.09" y2="479.46" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="391.17" y="501.15" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 391.17 501.15)" xml:space="preserve">1530</text>
+<text x="322.56" y="451.10" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">L2  150 PFC</text>
+<text x="322.56" y="456.90" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="322.56" y="462.30" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/4</text>
+<line x1="300.80" y1="522.83" x2="300.80" y2="479.46" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="304.77" y1="522.83" x2="299.39" y2="522.83" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="304.77" y1="479.46" x2="299.39" y2="479.46" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="299.47" y="501.15" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 299.47 501.15)" xml:space="preserve">1530</text>
+<text x="666.90" y="294.91" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">B6  250 PFC</text>
+<text x="666.90" y="300.71" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="666.90" y="306.11" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/4</text>
+<line x1="608.22" y1="279.91" x2="646.20" y2="279.91" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="608.22" y1="283.87" x2="608.22" y2="278.49" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="646.20" y1="283.87" x2="646.20" y2="278.49" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="627.21" y="278.44" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">1340</text>
+<text x="634.37" y="264.13" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">L1  140x45 MGP10</text>
+<text x="634.37" y="270.73" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">140 @ 2.4 MGP</text>
+<line x1="603.40" y1="284.72" x2="603.40" y2="246.74" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="607.37" y1="284.72" x2="601.98" y2="284.72" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="607.37" y1="246.74" x2="601.98" y2="246.74" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="602.07" y="265.73" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 602.07 265.73)" xml:space="preserve">1340</text>
+<text x="554.79" y="391.69" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B3  2/190x45 MGP10</text>
+<text x="554.79" y="398.29" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 190 @ 2.4 MGP</text>
+<line x1="523.18" y1="411.72" x2="523.18" y2="374.87" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="527.15" y1="411.72" x2="521.76" y2="411.72" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="527.15" y1="374.87" x2="521.76" y2="374.87" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="521.85" y="393.29" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 521.85 393.29)" xml:space="preserve">1300</text>
+<text x="787.58" y="265.83" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">L1  140x45 MGP10</text>
+<text x="787.58" y="272.43" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">140 @ 2.4 MGP</text>
+<line x1="756.61" y1="284.72" x2="756.61" y2="250.14" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="760.58" y1="284.72" x2="755.20" y2="284.72" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="760.58" y1="250.14" x2="755.20" y2="250.14" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="755.28" y="267.43" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 755.28 267.43)" xml:space="preserve">1220</text>
+<text x="265.51" y="218.85" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">L1  140x45 MGP10</text>
+<text x="265.51" y="225.45" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">140 @ 2.4 MGP</text>
+<line x1="307.75" y1="222.08" x2="342.33" y2="222.08" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="307.75" y1="226.05" x2="307.75" y2="220.66" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="342.33" y1="226.05" x2="342.33" y2="220.66" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="325.04" y="220.61" font-size="4.2" fill="#8A5A24" text-anchor="middle" xml:space="preserve">1220</text>
+<text x="281.17" y="421.19" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">L2  150 PFC</text>
+<text x="281.17" y="426.99" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="281.17" y="432.39" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/4</text>
+<line x1="300.80" y1="442.61" x2="300.80" y2="409.17" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="304.77" y1="442.61" x2="299.39" y2="442.61" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="304.77" y1="409.17" x2="299.39" y2="409.17" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="299.47" y="397.54" font-size="4.2" fill="#0B5B9B" text-anchor="middle" transform="rotate(-90 299.47 397.54)" xml:space="preserve">1180</text>
+<text x="414.47" y="689.47" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">B15  2/190x45 MGP10</text>
+<text x="414.47" y="696.07" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 190 @ 2.4 MGP</text>
+<line x1="392.50" y1="662.02" x2="392.50" y2="629.42" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="396.47" y1="662.02" x2="391.09" y2="662.02" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="396.47" y1="629.42" x2="391.09" y2="629.42" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="391.17" y="645.72" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 391.17 645.72)" xml:space="preserve">1150</text>
+<text x="379.32" y="397.22" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">TR  2/240x45 MGP10</text>
+<text x="379.32" y="403.82" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">2 x 240 @ 2.4 MGP</text>
+<line x1="357.35" y1="442.61" x2="357.35" y2="411.72" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="361.32" y1="442.61" x2="355.94" y2="442.61" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="361.32" y1="411.72" x2="355.94" y2="411.72" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="356.02" y="441.34" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 356.02 441.34)" xml:space="preserve">1090</text>
+<text x="322.98" y="182.78" font-size="4.6" fill="#8A5A24" text-anchor="middle" xml:space="preserve">L1  140x45 MGP10</text>
+<text x="322.98" y="189.38" font-size="6.2" fill="#8A5A24" text-anchor="middle" font-weight="700" xml:space="preserve">140 @ 2.4 MGP</text>
+<line x1="301.65" y1="226.90" x2="301.65" y2="198.55" stroke="#9A6B3A" stroke-width="0.25" />
+<line x1="305.62" y1="226.90" x2="300.24" y2="226.90" stroke="#9A6B3A" stroke-width="0.2" />
+<line x1="305.62" y1="198.55" x2="300.24" y2="198.55" stroke="#9A6B3A" stroke-width="0.2" />
+<text x="300.32" y="212.72" font-size="4.2" fill="#8A5A24" text-anchor="middle" transform="rotate(-90 300.32 212.72)" xml:space="preserve">1000</text>
+<text x="977.15" y="641.23" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">OR1  180 PFC</text>
+<text x="977.15" y="647.03" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">bolt timber to top</text>
+<text x="977.15" y="652.43" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">M10/75/3</text>
+<line x1="905.57" y1="633.53" x2="929.67" y2="633.53" stroke="#0B5B9B" stroke-width="0.25" />
+<line x1="905.57" y1="637.50" x2="905.57" y2="632.11" stroke="#0B5B9B" stroke-width="0.2" />
+<line x1="929.67" y1="637.50" x2="929.67" y2="632.11" stroke="#0B5B9B" stroke-width="0.2" />
+<text x="917.62" y="632.06" font-size="4.2" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">850</text>
+<rect x="132.00" y="201.24" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="132.00" y="349.50" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="166.02" y="357.57" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="166.02" y="440.06" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="305.20" y="440.06" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="305.20" y="409.17" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="632.03" y="440.06" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="760.16" y="440.06" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="873.83" y="440.06" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="903.02" y="420.22" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="903.02" y="284.72" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="760.16" y="284.72" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="608.22" y="284.72" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="643.65" y="284.72" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="474.43" y="284.72" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="474.43" y="226.90" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="305.20" y="240.79" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="132.00" y="558.55" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="132.00" y="714.60" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="166.02" y="719.84" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="166.02" y="561.10" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="305.20" y="662.02" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="574.20" y="626.87" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="724.67" y="699.43" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="903.02" y="679.31" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="903.02" y="520.28" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="748.39" y="520.28" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="591.64" y="520.28" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="566.27" y="520.28" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="566.27" y="479.46" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="397.32" y="479.46" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="397.32" y="520.28" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="305.20" y="520.28" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="305.20" y="479.46" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="166.02" y="479.46" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="1005.07" y="506.68" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="1005.07" y="699.43" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<rect x="307.75" y="244.30" width="3.12" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="309.31" y1="244.76" x2="310.65" y2="247.66" stroke="#D3122B" stroke-width=".3"/>
+<text x="325.67" y="251.06" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="325.67" y="255.16" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/200/3 cuphead</text>
+<rect x="471.31" y="244.30" width="3.12" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="472.87" y1="244.76" x2="484.84" y2="244.76" stroke="#D3122B" stroke-width=".3"/>
+<text x="499.87" y="244.06" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="499.87" y="248.16" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/200/3 cuphead</text>
+<rect x="474.43" y="286.96" width="5.67" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="477.26" y1="287.42" x2="478.60" y2="290.32" stroke="#D3122B" stroke-width=".3"/>
+<text x="493.63" y="293.72" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="493.63" y="297.82" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead</text>
+<rect x="605.10" y="286.96" width="3.12" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="606.66" y1="287.42" x2="606.66" y2="295.44" stroke="#D3122B" stroke-width=".3"/>
+<text x="616.11" y="298.84" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="616.11" y="302.94" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead</text>
+<rect x="607.63" y="281.61" width="0.91" height="3.12" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="608.08" y1="283.17" x2="603.97" y2="283.17" stroke="#D3122B" stroke-width=".3"/>
+<text x="589.82" y="278.84" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="589.82" y="282.94" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M12/75/2 cuphead</text>
+<rect x="495.12" y="377.05" width="4.25" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<rect x="498.83" y="377.42" width="0.91" height="4.25" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="497.24" y1="377.50" x2="497.24" y2="370.13" stroke="#D3122B" stroke-width=".3"/>
+<text x="502.14" y="361.23" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">150x150x6 EA</text>
+<text x="502.14" y="365.33" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to B3</text>
+<text x="502.14" y="369.43" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to B2</text>
+<rect x="495.12" y="408.63" width="4.25" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<rect x="498.83" y="404.91" width="0.91" height="4.25" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="497.24" y1="409.08" x2="497.24" y2="417.07" stroke="#D3122B" stroke-width=".3"/>
+<text x="478.15" y="420.47" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">150x150x6 EA</text>
+<text x="478.15" y="424.57" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead to B1</text>
+<text x="478.15" y="428.67" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead to B2</text>
+<rect x="361.63" y="411.72" width="0.91" height="4.25" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<rect x="357.92" y="411.35" width="4.25" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="362.09" y1="413.84" x2="367.84" y2="413.84" stroke="#D3122B" stroke-width=".3"/>
+<text x="388.17" y="416.27" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">150x150x6 EA</text>
+<text x="388.17" y="420.37" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to TR</text>
+<text x="388.17" y="424.47" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to B1</text>
+<rect x="364.72" y="442.25" width="4.25" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<rect x="364.36" y="442.61" width="0.91" height="4.25" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="366.85" y1="442.70" x2="366.85" y2="471.55" stroke="#D3122B" stroke-width=".3"/>
+<text x="366.85" y="474.95" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">150x150x6 EA</text>
+<text x="366.85" y="479.05" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to TR</text>
+<text x="366.85" y="483.15" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to TR</text>
+<rect x="495.12" y="442.25" width="4.25" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<rect x="498.83" y="442.61" width="0.91" height="4.25" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="497.24" y1="442.70" x2="510.32" y2="461.30" stroke="#D3122B" stroke-width=".3"/>
+<text x="530.65" y="464.70" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">150x150x6 EA</text>
+<text x="530.65" y="468.80" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to TR</text>
+<text x="530.65" y="472.90" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to B2</text>
+<rect x="307.75" y="411.40" width="3.12" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="309.31" y1="411.86" x2="309.31" y2="396.64" stroke="#D3122B" stroke-width=".3"/>
+<text x="316.30" y="391.84" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="316.30" y="395.94" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/75/2 cuphead</text>
+<rect x="165.42" y="354.46" width="0.91" height="3.12" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="165.87" y1="356.02" x2="164.53" y2="358.92" stroke="#D3122B" stroke-width=".3"/>
+<text x="149.51" y="362.32" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="149.51" y="366.42" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead</text>
+<rect x="165.42" y="243.34" width="0.91" height="3.12" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="165.87" y1="244.90" x2="165.87" y2="222.92" stroke="#D3122B" stroke-width=".3"/>
+<text x="156.44" y="218.12" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="156.44" y="222.22" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead</text>
+<rect x="760.84" y="281.61" width="0.91" height="3.12" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="761.29" y1="283.17" x2="757.18" y2="283.17" stroke="#D3122B" stroke-width=".3"/>
+<text x="743.04" y="278.84" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="743.04" y="282.94" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M12/75/2 cuphead</text>
+<rect x="824.76" y="646.99" width="0.91" height="3.12" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="825.21" y1="648.55" x2="821.15" y2="638.51" stroke="#D3122B" stroke-width=".3"/>
+<text x="806.12" y="633.71" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="806.12" y="637.81" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead</text>
+<rect x="824.76" y="522.83" width="0.91" height="3.12" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="825.21" y1="524.39" x2="825.21" y2="518.59" stroke="#D3122B" stroke-width=".3"/>
+<text x="811.85" y="513.79" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="811.85" y="517.89" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead</text>
+<rect x="827.91" y="640.10" width="4.25" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<rect x="827.54" y="640.47" width="0.91" height="4.25" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="830.03" y1="640.56" x2="810.33" y2="629.21" stroke="#D3122B" stroke-width=".3"/>
+<text x="789.11" y="620.31" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">150x150x6 EA</text>
+<text x="789.11" y="624.41" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead to B11</text>
+<text x="789.11" y="628.51" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead to B19</text>
+<rect x="899.91" y="640.16" width="3.12" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="901.46" y1="640.61" x2="912.21" y2="655.61" stroke="#D3122B" stroke-width=".3"/>
+<text x="927.24" y="659.01" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="927.24" y="663.11" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead</text>
+<rect x="926.52" y="635.23" width="0.91" height="3.12" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="926.98" y1="636.79" x2="931.04" y2="626.75" stroke="#D3122B" stroke-width=".3"/>
+<text x="946.07" y="621.95" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="946.07" y="626.05" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead</text>
+<rect x="926.52" y="522.83" width="0.91" height="3.12" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="926.98" y1="524.39" x2="926.98" y2="518.59" stroke="#D3122B" stroke-width=".3"/>
+<text x="913.61" y="513.79" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="913.61" y="517.89" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead</text>
+<rect x="1003.37" y="506.14" width="4.25" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<rect x="1007.08" y="502.43" width="0.91" height="4.25" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="1005.50" y1="506.59" x2="1005.50" y2="505.74" stroke="#D3122B" stroke-width=".3"/>
+<text x="989.13" y="496.84" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">150x150x6 EA</text>
+<text x="989.13" y="500.94" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/75/2 cuphead to VB2</text>
+<text x="989.13" y="505.04" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to VB3</text>
+<rect x="1007.31" y="696.31" width="0.91" height="5.67" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="1007.76" y1="699.15" x2="1011.64" y2="699.15" stroke="#D3122B" stroke-width=".3"/>
+<text x="1026.66" y="698.45" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="1026.66" y="702.55" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead</text>
+<rect x="1004.48" y="507.95" width="0.91" height="4.39" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="1004.93" y1="510.15" x2="1016.90" y2="510.15" stroke="#D3122B" stroke-width=".3"/>
+<text x="1031.93" y="509.45" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="1031.93" y="513.55" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/3 cuphead</text>
+<rect x="1000.82" y="701.62" width="4.25" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<rect x="1004.53" y="701.98" width="0.91" height="4.25" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="1002.94" y1="702.07" x2="1002.94" y2="705.82" stroke="#D3122B" stroke-width=".3"/>
+<text x="1016.31" y="709.22" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">150x150x6 EA</text>
+<text x="1016.31" y="713.32" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/75/2 cuphead to VB2</text>
+<text x="1016.31" y="717.42" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to VB3</text>
+<rect x="307.75" y="664.26" width="3.12" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="309.31" y1="664.71" x2="310.65" y2="667.61" stroke="#D3122B" stroke-width=".3"/>
+<text x="325.67" y="671.01" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="325.67" y="675.11" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead</text>
+<rect x="396.78" y="657.76" width="0.91" height="4.25" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<rect x="393.07" y="661.48" width="4.25" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="397.24" y1="659.89" x2="402.10" y2="659.89" stroke="#D3122B" stroke-width=".3"/>
+<text x="423.32" y="651.96" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">150x150x6 EA</text>
+<text x="423.32" y="656.06" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to B15</text>
+<text x="423.32" y="660.16" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to B14</text>
+<rect x="396.78" y="629.42" width="0.91" height="4.25" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<rect x="393.07" y="629.05" width="4.25" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="397.24" y1="631.54" x2="397.24" y2="618.37" stroke="#D3122B" stroke-width=".3"/>
+<text x="390.25" y="609.47" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">150x150x6 EA</text>
+<text x="390.25" y="613.57" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/150/2 cuphead to B15</text>
+<text x="390.25" y="617.67" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/200/2 cuphead to B16</text>
+<rect x="571.09" y="629.11" width="3.12" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="572.65" y1="629.56" x2="564.29" y2="623.66" stroke="#D3122B" stroke-width=".3"/>
+<text x="549.26" y="618.86" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="549.26" y="622.96" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/200/3 cuphead</text>
+<rect x="165.42" y="557.98" width="0.91" height="3.12" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="165.87" y1="559.54" x2="163.65" y2="556.64" stroke="#D3122B" stroke-width=".3"/>
+<text x="149.51" y="551.84" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="149.51" y="555.94" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/75/2 cuphead</text>
+<rect x="165.42" y="482.02" width="0.91" height="3.12" fill="none" stroke="#D3122B" stroke-width="0.6" />
+<line x1="165.87" y1="483.57" x2="169.99" y2="483.57" stroke="#D3122B" stroke-width=".3"/>
+<text x="184.13" y="486.50" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>
+<text x="184.13" y="490.60" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">M16/75/2 cuphead</text></g>
+<g data-l="head"><text x="34" y="40" font-size="11" fill="#000" font-weight="700" xml:space="preserve">VERTIQLE CARPENTRY  ·  sunny@vertiqlecarpentry.com  ·  0450 780 364</text>
+<text x="34" y="60" font-size="9" fill="#000" xml:space="preserve">253 Rathmines Street, Fairfield VIC 3078  ·  GROUND FLOOR POSI BEAMS  ·  1:100 at A3</text></g>
+</svg>

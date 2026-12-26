@@ -1,4 +1,98 @@
 <!DOCTYPE html>
-<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex, nofollow, noarchive"><meta name="referrer" content="same-origin">
-<title>Vertiqle Carpentry plans</title><meta name="description" content="These plans open with your own code."><meta property="og:site_name" content="Vertiqle Carpentry"><meta property="og:title" content="Vertiqle Carpentry plans"><meta property="og:description" content="These plans open with your own code."><meta property="og:image" content="https://3d.vertiqlecarpentry.com/app/icon-512.png"><link rel="icon" href="/app/icon-192.png">
-</head><body><noscript>These plans need JavaScript. Vertiqle Carpentry, 0450 780 364.</noscript><script class="vqsite" src="/assets/lock.js" data-vqlock="../"></script></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>18 Lynch St live PDF · Vertiqle Carpentry</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden;font:16px/1.35 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#14202e;background:#e8edf4}
+[hidden]{display:none!important}
+body{display:flex;flex-direction:column;height:100vh;height:100dvh}header{background:#1f3a5f;color:#fff;padding:8px 12px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+h1{font-size:17px;margin:0}header small{font-size:14px}nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;flex:none;background:#1f3a5f;padding:8px max(12px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+button,select,.lk{min-height:44px;padding:0 14px;font:600 16px/1 Inter,system-ui,Arial,sans-serif;border:1px solid #c5cfdb;border-radius:8px;background:#fff;color:#14202e;cursor:pointer}
+.lk{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button:focus-visible,select:focus-visible,.lk:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+#pick{min-width:0;max-width:100%;text-overflow:ellipsis}
+main{flex:1;min-height:0;position:relative;background:#fff;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+main svg{position:absolute;inset:0;width:100%;height:100%;background:#fff}#msg{position:absolute;inset:0;display:grid;place-items:center;color:#4a5562;pointer-events:none}
+@media(max-width:760px){#pick{flex:1 1 100%}nav button,.lk{flex:1;padding:0 6px;font-size:15px}header{padding:6px 12px;gap:0 12px}}
+#pan{flex:none;background:#1f3a5f;padding:8px 8px 0;display:flex;gap:8px;justify-content:center;cursor:default}#pan b{color:#fff;font-size:24px;min-width:84px;display:grid;place-items:center}#pan button{flex:0 0 64px;font-size:20px}#pan #pback{flex:0 1 170px;font-size:16px;background:#ffb300;border-color:#ffb300}
+#lb[aria-expanded=true]{background:#ffb300;border-color:#ffb300}
+#ly{position:absolute;right:10px;bottom:10px;z-index:3;max-height:calc(100% - 20px);overflow:auto;touch-action:pan-y;cursor:default;background:#fff;border:1px solid #c5cfdb;border-radius:10px;box-shadow:0 6px 24px rgba(20,32,46,.22);padding:10px;width:270px;max-width:calc(100% - 20px)}
+#ly div{display:flex;gap:6px;margin-bottom:6px}#ly div button{flex:1;padding:0 6px}#ly button[aria-pressed=true]{background:#ffb300;border-color:#ffb300}
+#ly label{display:flex;align-items:center;gap:10px;min-height:40px;font-size:16px;font-weight:600;cursor:pointer}#ly input{width:22px;height:22px;margin:0;accent-color:#1f3a5f}#ly i{width:14px;height:14px;border-radius:3px;margin-left:auto;flex:none}
+#zi,#zo{font-size:22px}html,body{overscroll-behavior:none;touch-action:pan-y}button,select{touch-action:manipulation}main svg{pointer-events:none}
+
+#pan:not([hidden])~nav #prev,#pan:not([hidden])~nav #next,#pan:not([hidden])~nav #pick{display:none}
+</style></head><body>
+<header><h1><a href="https://3d.vertiqlecarpentry.com/website/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">Vertiqle Carpentry</a></h1><small>18 Lynch Street, Melton</small><small>Updated 26 Dec 2026, 2:01 pm</small><a class="vqsite" href="https://3d.vertiqlecarpentry.com/website/" target="_blank" rel="noopener" style="color:inherit;font:600 14px/1.2 inherit;font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px;padding:7px 0;white-space:nowrap">Our website</a></header>
+<main id="v"><div id="msg">Loading the plan</div><section id="ly" hidden aria-label="Layers"></section></main>
+<section id="pan" hidden aria-label="Panel"><button id="pback">Back</button><button id="pprev" aria-label="Panel before">&#9664;</button><b id="pno" aria-live="polite"></b><button id="pnext" aria-label="Next panel">&#9654;</button></section>
+<nav aria-label="Sheets and zoom"><select id="pick" aria-label="Sheet"></select><button id="prev" aria-label="Previous sheet">&#9664;</button><button id="next" aria-label="Next sheet">&#9654;</button><button id="zo" aria-label="Zoom out">&#8722;</button><button id="zi" aria-label="Zoom in">+</button><button id="fit">Fit</button><a class="lk" href="https://3d.vertiqlecarpentry.com/lynch-st-chftqcrz/3d/#mine" target="_blank" rel="noopener">3D</a><button id="lb" hidden aria-expanded="false" aria-controls="ly">Layers</button></nav>
+<script>
+{
+const STAMP='1798288165',VER={"gf-walls": "84f49222", "ff-walls": "e44bbb4c", "floor-beams": "0c64ce26", "gf-bracing": "39fa9f04", "ff-bracing": "4f2fb5c9", "gf-panels-01": "6e4d5346", "gf-panels-02": "9d0896d3", "gf-panels-03": "7b50c10b", "gf-panels-04": "49da3bbd", "gf-panels-05": "3e20db9a", "gf-panels-06": "01e0a45c", "gf-panels-07": "fd46e7d0", "gf-panels-08": "62aeaa78", "ff-panels-01": "0823e27a", "ff-panels-02": "76d8233b", "ff-panels-03": "d6d3ff8f", "ff-panels-04": "e153ac6b", "ff-panels-05": "cb5868ac", "ff-panels-06": "059f5921", "ff-panels-07": "fad79821", "ff-panels-08": "371c52a9", "ly-gf-room": "4c42d09f", "ly-ff-room": "eb49777f", "ly-gf-base": "8ef3eda4", "ly-ff-base": "ed21e34e", "ly-gf-cross": "76046b44", "ly-ff-cross": "9f5f1e3b", "ly-gf-posi": "d92591af", "ly-gf-bracing": "ca820f97", "ly-ff-bracing": "f2b67b4b", "ly-gf-dims": "66adabf3", "ly-ff-dims": "9aa42064", "ly-gf-notes": "6b6b62bb", "ly-ff-notes": "7ecee20d", "ly-gf-panels": "d3e56ed8", "ly-ff-panels": "40197f8f"},SHEETS=[["all-gf", "ALL IN ONE: ground floor"], ["all-ff", "ALL IN ONE: first floor"], ["gf-walls", "Ground floor framing"], ["ff-walls", "First floor framing"], ["floor-beams", "First floor beams and joists"], ["gf-bracing", "Ground floor temporary bracing"], ["ff-bracing", "First floor temporary bracing"], ["gf-panels-01", "Ground floor panels 1P01 to 1P04"], ["gf-panels-02", "Ground floor panels 1P05 to 1P09"], ["gf-panels-03", "Ground floor panels 1P10 to 1P14"], ["gf-panels-04", "Ground floor panels 1P16"], ["gf-panels-05", "Ground floor panels 2P01 to 2P04"], ["gf-panels-06", "Ground floor panels 2P05 to 2P09"], ["gf-panels-07", "Ground floor panels 2P10 to 2P14"], ["gf-panels-08", "Ground floor panels 2P16"], ["ff-panels-01", "First floor panels 1F01"], ["ff-panels-02", "First floor panels 1F02"], ["ff-panels-03", "First floor panels 1F03 to 1F06"], ["ff-panels-04", "First floor panels 1F07 to 1F11"], ["ff-panels-05", "First floor panels 2F01"], ["ff-panels-06", "First floor panels 2F02"], ["ff-panels-07", "First floor panels 2F03 to 2F06"], ["ff-panels-08", "First floor panels 2F07 to 2F11"]],LAYS=[["room", "Kitchen, stairs, bathrooms", "#8c9299", 1, "gfff"], ["base", "Walls + studs", "#4CAF50", 1, "gfff"], ["cross", "Cross braces", "#0D1FE0", 1, "gfff"], ["posi", "Floor beams + steel", "#0B5B9B", 0, "gf"], ["bracing", "Temporary bracing", "#2E7D32", 0, "gfff"], ["dims", "Dimensions", "#555555", 1, "gfff"], ["notes", "Openings + notes", "#D500A0", 1, "gfff"], ["panels", "Panel numbers", "#1565C0", 1, "gfff"]],PM={"1P01": ["gf-panels-01", 26, 48, 673, 395], "1P02": ["gf-panels-01", 699, 48, 460, 393], "1P03": ["gf-panels-01", 26, 437, 309, 393], "1P04": ["gf-panels-01", 335, 437, 673, 332], "1P05": ["gf-panels-02", 26, 48, 553, 332], "1P06": ["gf-panels-02", 579, 48, 450, 393], "1P07": ["gf-panels-02", 26, 435, 317, 332], "1P08": ["gf-panels-02", 343, 435, 309, 332], "1P09": ["gf-panels-02", 652, 435, 400, 332], "1P10": ["gf-panels-03", 26, 48, 400, 332], "1P11": ["gf-panels-03", 426, 48, 280, 332], "1P12": ["gf-panels-03", 707, 48, 252, 393], "1P13": ["gf-panels-03", 26, 435, 635, 393], "1P14": ["gf-panels-03", 661, 435, 369, 393], "1P16": ["gf-panels-04", 26, 48, 413, 332], "2P01": ["gf-panels-05", 26, 48, 673, 395], "2P02": ["gf-panels-05", 699, 48, 460, 393], "2P03": ["gf-panels-05", 26, 437, 309, 393], "2P04": ["gf-panels-05", 335, 437, 673, 332], "2P05": ["gf-panels-06", 26, 48, 553, 332], "2P06": ["gf-panels-06", 579, 48, 450, 393], "2P07": ["gf-panels-06", 26, 435, 317, 332], "2P08": ["gf-panels-06", 343, 435, 309, 332], "2P09": ["gf-panels-06", 652, 435, 400, 332], "2P10": ["gf-panels-07", 26, 48, 400, 332], "2P11": ["gf-panels-07", 426, 48, 280, 332], "2P12": ["gf-panels-07", 707, 48, 252, 393], "2P13": ["gf-panels-07", 26, 435, 635, 393], "2P14": ["gf-panels-07", 661, 435, 369, 393], "2P16": ["gf-panels-08", 26, 48, 413, 332], "1F01": ["ff-panels-01", 26, 48, 673, 417], "1F02": ["ff-panels-02", 26, 48, 739, 417], "1F03": ["ff-panels-03", 26, 48, 555, 417], "1F04": ["ff-panels-03", 581, 48, 555, 417], "1F05": ["ff-panels-03", 26, 459, 478, 360], "1F06": ["ff-panels-03", 504, 459, 383, 360], "1F07": ["ff-panels-04", 26, 48, 289, 360], "1F08": ["ff-panels-04", 315, 48, 289, 360], "1F09": ["ff-panels-04", 604, 48, 271, 360], "1F10": ["ff-panels-04", 875, 48, 273, 360], "1F11": ["ff-panels-04", 26, 402, 280, 360], "2F01": ["ff-panels-05", 26, 48, 673, 417], "2F02": ["ff-panels-06", 26, 48, 739, 417], "2F03": ["ff-panels-07", 26, 48, 555, 417], "2F04": ["ff-panels-07", 581, 48, 555, 417], "2F05": ["ff-panels-07", 26, 459, 478, 360], "2F06": ["ff-panels-07", 504, 459, 383, 360], "2F07": ["ff-panels-08", 26, 48, 289, 360], "2F08": ["ff-panels-08", 315, 48, 289, 360], "2F09": ["ff-panels-08", 604, 48, 271, 360], "2F10": ["ff-panels-08", 875, 48, 273, 360], "2F11": ["ff-panels-08", 26, 402, 280, 360]};
+/* view only: every sheet, ALL IN ONE with layers, and a tap on a panel number opens that panel alone */
+const $=i=>document.getElementById(i),v=$('v'),W=1190.55,H=841.89,cache={},NS='http://www.w3.org/2000/svg',KY='lynch-live-pdf-layers',PN=Object.keys(PM);
+let cur=null,sv=null,box={x:0,y:0,w:W,h:H},one=null,back=null;
+$('pick').innerHTML=SHEETS.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
+const isAll=k=>/^all-/.test(k||'');
+let raf=0;const put=()=>{box.x=Math.max(-box.w/2,Math.min(W-box.w/2,box.x));box.y=Math.max(-box.h/2,Math.min(H-box.h/2,box.y));if(!raf)raf=requestAnimationFrame(()=>{raf=0;sv&&sv.setAttribute('viewBox',[box.x,box.y,box.w,box.h].join(' '))})};
+const load=async f=>cache[f]??=await(await fetch(f+'.svg?v='+VER[f])).text();
+const svgOf=t=>{const d=new DOMParser().parseFromString(t,'image/svg+xml').documentElement;if(d.nodeName!=='svg')throw 0;return document.importNode(d,true)};
+/* all in one: every plan of a floor is a layer on the same walls. Which ones are on is kept on this device */
+let on=Object.fromEntries(LAYS.map(q=>[q[0],!!q[3]]));try{Object.assign(on,JSON.parse(localStorage.getItem(KY)||'{}'))}catch(e){}
+const has=q=>q[4].slice(0,2)===cur.slice(4)||q[4].slice(2)===cur.slice(4);
+const layers=async()=>{const k=cur,s=sv;await Promise.all(LAYS.map(async q=>{const g=s.querySelector(`g[data-k="${q[0]}"]`);if(!on[q[0]]||!has(q)){g.setAttribute('display','none');return}
+ if(!g.firstChild){const f='ly-'+k.slice(4)+'-'+q[0];try{const d=svgOf(await load(f));if(!g.firstChild)g.append(...d.childNodes)}catch(e){delete cache[f];$('msg').textContent=q[1]+' did not load. Tap it again.';$('msg').hidden=false;on[q[0]]=false;if(cur===k)menu()}}
+ if(on[q[0]])g.removeAttribute('display')}))};
+const menu=()=>{$('ly').innerHTML='<div>'+[['Ground','all-gf'],['First','all-ff']].map(([t,k])=>`<button data-g="${k}" aria-pressed="${k===cur}">${t}</button>`).join('')+'</div>'+LAYS.filter(has).map(q=>`<label><input type="checkbox" data-y="${q[0]}"${on[q[0]]?' checked':''}>${q[1]}<i style="background:${q[2]}"></i></label>`).join('');
+ for(const e of $('ly').querySelectorAll('button'))e.onclick=async()=>{if(e.dataset.g===cur)return;const o={...box};const p=show(e.dataset.g);box=o;put();await p};
+ for(const e of $('ly').querySelectorAll('input'))e.onchange=async()=>{on[e.dataset.y]=e.checked;$('msg').hidden=true;try{localStorage.setItem(KY,JSON.stringify(on))}catch(x){}await layers()}};
+$('lb').onclick=()=>{const h=$('ly').hidden=!$('ly').hidden;$('lb').setAttribute('aria-expanded',String(!h))};
+const whole=()=>{const c=cur==='all-gf'?[22,212,752,492]:cur==='all-ff'?[18,212,1150,492]:[0,0,W,H],r=v.getBoundingClientRect(),w=Math.max(c[2],c[3]*W/H);box={w,h:w*H/W,x:c[0]+c[2]/2-w/2,y:c[1]+c[3]/2-w*H/W/2};put()};
+const focus=()=>{const[,x,y,w,h]=PM[one],r=v.getBoundingClientRect(),b=0,k=Math.min((r.width-12)/w,(r.height-b-12)/h),bw=Math.min(r.width,r.height*W/H)/k;box={w:bw,h:bw*H/W};box.x=x+w/2-box.w/2;box.y=y+h/2+b/2/k-box.h/2;put()};
+const fit=()=>one?focus():whole();
+const bars=()=>{$('pan').hidden=!one;$('lb').hidden=!!one||!isAll(cur);if($('lb').hidden){$('ly').hidden=true;$('lb').setAttribute('aria-expanded','false')}};
+const show=async k=>{
+ if(k===cur)return;cur=k;$('pick').value=k;if(!one&&location.hash!=='#'+k)history.replaceState(null,'','#'+k);
+ if(sv){sv.remove();sv=null}bars();$('msg').textContent='Loading the plan';$('msg').hidden=false;
+ if(isAll(k)){const s=document.createElementNS(NS,'svg');s.setAttribute('preserveAspectRatio','xMidYMid meet');s.setAttribute('font-family','Helvetica,Arial,"Liberation Sans",sans-serif');for(const q of LAYS){const g=document.createElementNS(NS,'g');g.dataset.k=q[0];s.append(g)}sv=s;v.prepend(s);whole();menu();await layers();if(cur===k&&$('msg').textContent==='Loading the plan')$('msg').hidden=true;return}
+ try{const t=await load(k);if(cur!==k)return;const s=svgOf(t);s.removeAttribute('width');s.removeAttribute('height');s.setAttribute('preserveAspectRatio','xMidYMid meet');sv=s;v.prepend(s);$('msg').hidden=true;fit()}
+ catch(e){delete cache[k];$('msg').textContent='The sheet did not load. Pick it again.';cur=null}
+};
+const step=n=>show(SHEETS[(SHEETS.findIndex(s=>s[0]===cur)+n+SHEETS.length)%SHEETS.length][0]);
+/* one panel alone, as big as the screen */
+const only=()=>{if(sv)for(const g of sv.querySelectorAll('[data-b]'))g.style.display=!one||g.dataset.b===one?'':'none'};
+const alone=async n=>{if(!PM[n])return;if(!one)back=[cur,{...box}];one=n;const k=PM[n][0];if(cur!==k)await show(k);if(one!==n||!sv)return;only();$('pno').textContent=n;$('pback').textContent=back&&back[0]&&back[0]!==k&&!/panels/.test(back[0])?'Back to plan':'Whole sheet';bars();history.replaceState(null,'','#'+n);focus()};
+const leave=()=>{one=null;only();bars()};
+const goBack=async()=>{const f=back;leave();if(f&&f[0]&&!/panels/.test(f[0])){const p=show(f[0]);box=f[1];put();await p;if(cur===f[0]){box=f[1];put()}}else whole();history.replaceState(null,'','#'+cur)};
+const stepP=d=>alone(PN[(PN.indexOf(one)+d+PN.length)%PN.length]);
+$('pback').onclick=goBack;$('pprev').onclick=()=>stepP(-1);$('pnext').onclick=()=>stepP(1);
+$('prev').onclick=()=>one?stepP(-1):step(-1);$('next').onclick=()=>one?stepP(1):step(1);$('fit').onclick=fit;$('pick').onchange=e=>{leave();show(e.target.value)};
+const at=(x,y)=>{const r=v.getBoundingClientRect(),k=Math.min(r.width/box.w,r.height/box.h);return[box.x+box.w/2+(x-r.left-r.width/2)/k,box.y+box.h/2+(y-r.top-r.height/2)/k,k]};
+const zoom=(f,x,y)=>{const p=at(x,y),w=Math.max(30,Math.min(W*1.6,box.w*f));f=w/box.w;box.x=p[0]-(p[0]-box.x)*f;box.y=p[1]-(p[1]-box.y)*f;box.w=w;box.h*=f;put()};
+const near=(x,y)=>[...sv.querySelectorAll('[data-p]')].map(g=>{const r=g.getBoundingClientRect();return[r.width?Math.hypot(Math.max(r.left-x,0,x-r.right),Math.max(r.top-y,0,y-r.bottom)):1e9,g.dataset.p,r.width]}).filter(q=>q[0]<=18).sort((a,b)=>a[0]-b[0]);
+const tapped=(x,y)=>{const L=near(x,y);if(L.length){alone(L[0][1]);return}
+ if(!one)for(const g of sv.querySelectorAll('[data-b]')){const r=g.getBoundingClientRect();if(x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom){alone(g.dataset.b);return}}};
+/* one finger only moves the sheet. Two fingers move it too and zoom only once they really pinch. A finger the phone forgot to lift never counts */
+const P=new Map();let mv=0,tn=0,d0=0,pin=false;
+for(const t of['touchstart','touchend','touchcancel'])document.addEventListener(t,e=>{tn=e.touches.length;if(!tn)P.clear()},{passive:true});
+const far=()=>{const a=[...P.values()];return Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1])};
+v.addEventListener('pointerdown',e=>{if(!sv||$('ly').contains(e.target))return;if(e.isPrimary||P.size>1)P.clear();mv=P.size?99:0;try{v.setPointerCapture(e.pointerId)}catch(x){}P.set(e.pointerId,[e.clientX,e.clientY]);pin=false;d0=P.size===2?far():0});
+v.addEventListener('pointermove',e=>{
+ if(!P.has(e.pointerId)||!sv)return;if(e.pointerType==='touch'&&tn===1&&P.size>1){P.clear();P.set(e.pointerId,[e.clientX,e.clientY]);mv=99;return}const o=P.get(e.pointerId);
+ if(P.size===1){mv+=Math.hypot(e.clientX-o[0],e.clientY-o[1]);const k=at(0,0)[2];box.x-=(e.clientX-o[0])/k;box.y-=(e.clientY-o[1])/k;put();P.set(e.pointerId,[e.clientX,e.clientY]);return}
+ const q=()=>{const a=[...P.values()];return[far(),(a[0][0]+a[1][0])/2,(a[0][1]+a[1][1])/2]};
+ const a=q();P.set(e.pointerId,[e.clientX,e.clientY]);const b=q(),k=at(0,0)[2];box.x-=(b[1]-a[1])/k;box.y-=(b[2]-a[2])/k;if(!pin&&Math.abs(b[0]-d0)>Math.max(28,d0*.14))pin=true;else if(pin&&b[0]>20&&a[0]>20){zoom(a[0]/b[0],b[1],b[2]);return}put()
+});
+for(const t of['pointerup','pointercancel'])v.addEventListener(t,e=>{const own=P.delete(e.pointerId);if(own&&t==='pointerup'&&!P.size&&mv<8&&sv){if(!$('ly').hidden&&v.clientWidth<760){$('lb').click();return}tapped(e.clientX,e.clientY)}});
+v.addEventListener('wheel',e=>{if($('ly').contains(e.target))return;e.preventDefault();if(!sv)return;const u=e.deltaMode?18:1;if(e.ctrlKey||e.metaKey){zoom(Math.exp(Math.max(-60,Math.min(60,e.deltaY*u))*.008),e.clientX,e.clientY);return}const k=at(0,0)[2];box.x+=(e.shiftKey&&!e.deltaX?e.deltaY:e.deltaX)*u/k;if(!(e.shiftKey&&!e.deltaX))box.y+=e.deltaY*u/k;put()},{passive:false});
+let vw=innerWidth;addEventListener('resize',()=>{if(Math.abs(innerWidth-vw)<2)return;vw=innerWidth;if(one)focus()});
+for(const[i,f]of[['zi',.7],['zo',1/.7]])$(i).onclick=()=>{const r=v.getBoundingClientRect();if(sv)zoom(f,r.left+r.width/2,r.top+r.height/2)};
+addEventListener('keydown',e=>{if(!one||e.target===$('pick'))return;if(e.key==='ArrowLeft')stepP(-1);if(e.key==='ArrowRight')stepP(1);if(e.key==='Escape')goBack()});
+const fromHash=async()=>{const k=location.hash.slice(1);if(PM[k]){if(k!==one)await alone(k);return}if(one)leave();show(SHEETS.some(s=>s[0]===k)?k:SHEETS[0][0])};
+addEventListener('hashchange',fromHash);
+/* the open page brings itself up to date: a new version is loaded on the same sheet, at the same spot, with the same layers */
+const SK=KY+'-spot';(async()=>{await fromHash();let o=null;try{o=JSON.parse(sessionStorage.getItem(SK));sessionStorage.removeItem(SK)}catch(e){}if(o&&o.k===cur){back=o.back;if(one)$('pback').textContent=back&&!/panels/.test(back[0]||'panels')?'Back to plan':'Whole sheet';box=o.box;put()}})();
+const fresh=async()=>{if(document.hidden||P.size)return;try{const s=(await(await fetch('v.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();if(!/^\d+$/.test(s)||s===STAMP)return;const h=await(await fetch(location.pathname,{cache:'reload'})).text();if(!h.includes("STAMP='"+s+"'")||P.size)return;sessionStorage.setItem(SK,JSON.stringify({k:cur,box,back}));location.reload()}catch(e){}};
+setInterval(fresh,20000);addEventListener('visibilitychange',fresh);addEventListener('focus',fresh);
+}
+</script></body></html>
