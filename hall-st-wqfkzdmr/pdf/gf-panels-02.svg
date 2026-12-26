@@ -127,6 +127,14 @@
 <text x="474.0" y="128.0" font-size="3.8" fill="#1457C4" text-anchor="middle" font-weight='700' stroke='#fff' stroke-width='1.22' paint-order='stroke'>588</text>
 <path d="M446.3 361.8H501.8M446.3 360.2v3.2M501.8 360.2v3.2" stroke="#1457C4" stroke-width=".4" fill="none"/>
 <text x="474.0" y="360.5" font-size="3.8" fill="#1457C4" text-anchor="middle" font-weight='700' stroke='#fff' stroke-width='1.22' paint-order='stroke'>588</text>
+<rect x="56.00" y="378.88" width="7.09" height="1.89" fill="#C9CED6" stroke="#6b7280" stroke-width="0.25" />
+<rect x="56.00" y="377.94" width="7.09" height="0.94" fill="#0B5FA5" stroke="#063a66" stroke-width="0.3" />
+<path d="M56.0 384.0H64.0M56.0 382.6v2.8M64.0 382.6v2.8" stroke="#1457C4" stroke-width=".4" fill="none"/>
+<text x="54.0" y="385.4" font-size="3.9" fill="#1457C4" text-anchor="end" font-weight='700' stroke='#fff' stroke-width='1.25' paint-order='stroke'>85</text>
+<rect x="578.05" y="378.88" width="7.09" height="1.89" fill="#C9CED6" stroke="#6b7280" stroke-width="0.25" />
+<rect x="578.05" y="377.94" width="7.09" height="0.94" fill="#0B5FA5" stroke="#063a66" stroke-width="0.3" />
+<path d="M577.1 384.0H585.1M577.1 382.6v2.8M585.1 382.6v2.8" stroke="#1457C4" stroke-width=".4" fill="none"/>
+<text x="587.1" y="385.4" font-size="3.9" fill="#1457C4" text-anchor="start" font-weight='700' stroke='#fff' stroke-width='1.25' paint-order='stroke'>85</text>
 <text x="147.1" y="243.2" font-size="7.6" fill="#1f3a5f" text-anchor="middle" font-weight='700' stroke='#fff' stroke-width='2.43' paint-order='stroke'>W12</text>
 <text x="147.1" y="251.2" font-size="6.2" fill="#1f3a5f" text-anchor="middle" stroke='#fff' stroke-width='1.98' paint-order='stroke'>1220 x 2120</text>
 <text x="147.1" y="259.2" font-size="6.2" fill="#1f3a5f" text-anchor="middle" stroke='#fff' stroke-width='1.98' paint-order='stroke'>sill 290</text>
@@ -377,6 +385,10 @@
 <text x="346.3" y="493.6" font-size="3.8" fill="#1457C4" text-anchor="middle" font-weight='700' stroke='#fff' stroke-width='1.22' paint-order='stroke'>575</text>
 <path d="M319.1 710.4H373.4M319.1 708.8v3.2M373.4 708.8v3.2" stroke="#1457C4" stroke-width=".4" fill="none"/>
 <text x="346.3" y="709.1" font-size="3.8" fill="#1457C4" text-anchor="middle" font-weight='700' stroke='#fff' stroke-width='1.22' paint-order='stroke'>575</text>
+<rect x="56.00" y="749.65" width="7.09" height="1.89" fill="#C9CED6" stroke="#6b7280" stroke-width="0.25" />
+<rect x="56.00" y="748.71" width="7.09" height="0.94" fill="#0B5FA5" stroke="#063a66" stroke-width="0.3" />
+<path d="M56.0 754.7H64.0M56.0 753.3v2.8M64.0 753.3v2.8" stroke="#1457C4" stroke-width=".4" fill="none"/>
+<text x="54.0" y="756.1" font-size="3.9" fill="#1457C4" text-anchor="end" font-weight='700' stroke='#fff' stroke-width='1.25' paint-order='stroke'>85</text>
 <text x="346.3" y="599.8" font-size="7.6" fill="#1f3a5f" text-anchor="middle" font-weight='700' stroke='#fff' stroke-width='2.43' paint-order='stroke'>W14</text>
 <text x="346.3" y="607.8" font-size="6.2" fill="#1f3a5f" text-anchor="middle" stroke='#fff' stroke-width='1.98' paint-order='stroke'>620 x 1820</text>
 <text x="346.3" y="615.8" font-size="6.2" fill="#1f3a5f" text-anchor="middle" stroke='#fff' stroke-width='1.98' paint-order='stroke'>sill 590</text>

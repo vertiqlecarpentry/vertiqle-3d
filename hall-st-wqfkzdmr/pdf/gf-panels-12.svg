@@ -374,6 +374,10 @@
 <text x="832.5" y="561.1" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>287</text>
 <text x="864.0" y="652.7" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>287</text>
 <text x="864.0" y="561.1" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>287</text>
+<rect x="874.71" y="749.65" width="7.09" height="1.89" fill="#C9CED6" stroke="#6b7280" stroke-width="0.25" />
+<rect x="874.71" y="748.71" width="7.09" height="0.94" fill="#0B5FA5" stroke="#063a66" stroke-width="0.3" />
+<path d="M873.8 754.7H881.8M873.8 753.3v2.8M881.8 753.3v2.8" stroke="#1457C4" stroke-width=".4" fill="none"/>
+<text x="883.8" y="756.1" font-size="3.9" fill="#1457C4" text-anchor="start" font-weight='700' stroke='#fff' stroke-width='1.25' paint-order='stroke'>85</text>
 <path d="M772.19 752.5V755.5L772.19 760.5" fill="none" stroke="#333" stroke-width=".3"/>
 <text x="774.0" y="762.0" font-size="5" fill="#14202e" text-anchor="end" transform='rotate(-90 774.0 762.0)'>0</text>
 <path d="M814.71 752.5V755.5L814.71 760.5" fill="none" stroke="#333" stroke-width=".3"/>

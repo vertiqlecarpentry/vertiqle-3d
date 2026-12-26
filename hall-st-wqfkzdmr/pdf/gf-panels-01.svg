@@ -340,6 +340,10 @@
 <text x="193.5" y="652.7" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>310</text>
 <text x="193.5" y="561.1" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>310</text>
 <text x="211.7" y="659.3" font-size="3.9" fill="#fff" text-anchor="middle" font-weight='700' transform='rotate(-90 211.7 659.3)'>2910</text>
+<rect x="209.54" y="749.65" width="7.09" height="1.89" fill="#C9CED6" stroke="#6b7280" stroke-width="0.25" />
+<rect x="209.54" y="748.71" width="7.09" height="0.94" fill="#0B5FA5" stroke="#063a66" stroke-width="0.3" />
+<path d="M208.6 754.7H216.6M208.6 753.3v2.8M216.6 753.3v2.8" stroke="#1457C4" stroke-width=".4" fill="none"/>
+<text x="218.6" y="756.1" font-size="3.9" fill="#1457C4" text-anchor="start" font-weight='700' stroke='#fff' stroke-width='1.25' paint-order='stroke'>85</text>
 <path d="M56.00 752.5V755.5L56.00 760.5" fill="none" stroke="#333" stroke-width=".3"/>
 <text x="57.8" y="762.0" font-size="5" fill="#14202e" text-anchor="end" transform='rotate(-90 57.8 762.0)'>0</text>
 <path d="M96.44 752.5V755.5L96.44 760.5" fill="none" stroke="#333" stroke-width=".3"/>

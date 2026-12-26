@@ -69,6 +69,10 @@
 <text x="250.0" y="187.0" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>383</text>
 <text x="282.3" y="278.7" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>120</text>
 <text x="282.3" y="187.0" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>120</text>
+<rect x="285.13" y="375.57" width="7.09" height="1.89" fill="#C9CED6" stroke="#6b7280" stroke-width="0.25" />
+<rect x="285.13" y="374.63" width="7.09" height="0.94" fill="#0B5FA5" stroke="#063a66" stroke-width="0.3" />
+<path d="M284.2 380.7H292.2M284.2 379.3v2.8M292.2 379.3v2.8" stroke="#1457C4" stroke-width=".4" fill="none"/>
+<text x="294.2" y="382.1" font-size="3.9" fill="#1457C4" text-anchor="start" font-weight='700' stroke='#fff' stroke-width='1.25' paint-order='stroke'>85</text>
 <path d="M56.00 378.5V381.5L56.00 386.5" fill="none" stroke="#333" stroke-width=".3"/>
 <text x="57.8" y="388.0" font-size="5" fill="#14202e" text-anchor="end" transform='rotate(-90 57.8 388.0)'>0</text>
 <path d="M64.50 378.5V381.5L64.50 386.5" fill="none" stroke="#333" stroke-width=".3"/>

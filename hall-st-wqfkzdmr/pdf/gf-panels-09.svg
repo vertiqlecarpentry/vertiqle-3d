@@ -475,6 +475,10 @@
 <text x="873.5" y="509.2" font-size="3.7" fill="#14202e" text-anchor="middle" font-weight='700' transform='rotate(-90 873.5 509.2)'>200</text>
 <path d="M591.0 503.9H647.2M591.0 502.3v3.2M647.2 502.3v3.2" stroke="#1457C4" stroke-width=".4" fill="none"/>
 <text x="619.1" y="502.6" font-size="3.8" fill="#1457C4" text-anchor="middle" font-weight='700' stroke='#fff' stroke-width='1.22' paint-order='stroke'>595</text>
+<rect x="883.68" y="749.65" width="7.09" height="1.89" fill="#C9CED6" stroke="#6b7280" stroke-width="0.25" />
+<rect x="883.68" y="748.71" width="7.09" height="0.94" fill="#0B5FA5" stroke="#063a66" stroke-width="0.3" />
+<path d="M882.7 754.7H890.8M882.7 753.3v2.8M890.8 753.3v2.8" stroke="#1457C4" stroke-width=".4" fill="none"/>
+<text x="892.8" y="756.1" font-size="3.9" fill="#1457C4" text-anchor="start" font-weight='700' stroke='#fff' stroke-width='1.25' paint-order='stroke'>85</text>
 <text x="731.6" y="627.2" font-size="7.6" fill="#1f3a5f" text-anchor="middle" font-weight='700' stroke='#fff' stroke-width='2.43' paint-order='stroke'>W09A</text>
 <text x="731.6" y="635.2" font-size="6.2" fill="#1f3a5f" text-anchor="middle" stroke='#fff' stroke-width='1.98' paint-order='stroke'>3020 x 2470</text>
 <text x="731.6" y="643.2" font-size="6.2" fill="#1f3a5f" text-anchor="middle" stroke='#fff' stroke-width='1.98' paint-order='stroke'>50 below the floor</text>

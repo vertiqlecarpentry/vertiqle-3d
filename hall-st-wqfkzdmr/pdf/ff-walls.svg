@@ -1297,7 +1297,7 @@
 <text x="696.94" y="608.00" font-size="4.4" fill="#0b6b56" text-anchor="middle" font-weight="700" xml:space="preserve">NICHE 600 x 450</text>
 <text x="696.94" y="613.37" font-size="4.4" fill="#0b6b56" text-anchor="middle" font-weight="700" xml:space="preserve">bottom 1150</text>
 <text x="491.34" y="479.87" font-size="4.4" fill="#0b6b56" text-anchor="middle" font-weight="700" xml:space="preserve">TV NICHE 2400</text>
-<text x="491.34" y="485.24" font-size="4.4" fill="#D3122B" text-anchor="middle" font-weight="700" xml:space="preserve">working 900 to 2100, height CHECK</text>
+<text x="491.34" y="485.24" font-size="4.4" fill="#0b6b56" text-anchor="middle" font-weight="700" xml:space="preserve">open to the top plate</text>
 <text x="610.53" y="484.11" font-size="5.4" fill="#000" text-anchor="middle" font-weight="700" xml:space="preserve">R500</text>
 <line x1="603.35" y1="484.40" x2="594.65" y2="494.61" stroke="#000" stroke-width=".45" marker-end="url(#ar)"/>
 <line x1="190.87" y1="245.86" x2="190.87" y2="252.66" stroke="#000" stroke-width="0.55" />
@@ -1489,8 +1489,8 @@
 <line x1="416.88" y1="487.37" x2="416.88" y2="494.17" stroke="#000" stroke-width="0.55" />
 <line x1="581.29" y1="487.37" x2="581.29" y2="494.17" stroke="#000" stroke-width="0.55" />
 <g data-p="F34">
-<rect x="547.48" y="494.36" width="11.72" height="5.67" fill="#fff" stroke="#1f3a5f" stroke-width="0.5" />
-<text x="553.34" y="498.95" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700" xml:space="preserve">F34</text>
+<rect x="522.82" y="481.51" width="11.72" height="5.67" fill="#fff" stroke="#1f3a5f" stroke-width="0.5" />
+<text x="528.68" y="486.10" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700" xml:space="preserve">F34</text>
 </g>
 <line x1="383.24" y1="490.77" x2="383.24" y2="497.57" stroke="#000" stroke-width="0.55" />
 <line x1="529.89" y1="490.77" x2="529.89" y2="497.57" stroke="#000" stroke-width="0.55" />

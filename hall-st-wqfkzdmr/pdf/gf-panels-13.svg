@@ -23,6 +23,10 @@
 <text x="79.6" y="282.0" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>410</text>
 <text x="79.6" y="190.3" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>410</text>
 <text x="87.9" y="380.0" font-size="3.9" fill="#14202e" text-anchor="middle" font-weight='700'>505</text>
+<rect x="56.00" y="378.88" width="7.09" height="1.89" fill="#C9CED6" stroke="#6b7280" stroke-width="0.25" />
+<rect x="56.00" y="377.94" width="7.09" height="0.94" fill="#0B5FA5" stroke="#063a66" stroke-width="0.3" />
+<path d="M56.0 384.0H64.0M56.0 382.6v2.8M64.0 382.6v2.8" stroke="#1457C4" stroke-width=".4" fill="none"/>
+<text x="54.0" y="385.4" font-size="3.9" fill="#1457C4" text-anchor="end" font-weight='700' stroke='#fff' stroke-width='1.25' paint-order='stroke'>85</text>
 <path d="M56.00 381.8V384.8L56.00 389.8" fill="none" stroke="#333" stroke-width=".3"/>
 <text x="57.8" y="391.3" font-size="5" fill="#14202e" text-anchor="end" transform='rotate(-90 57.8 391.3)'>0</text>
 <path d="M98.99 381.8V384.8L98.99 389.8" fill="none" stroke="#333" stroke-width=".3"/>
