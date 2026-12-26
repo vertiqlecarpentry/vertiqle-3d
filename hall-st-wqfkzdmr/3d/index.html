@@ -47,7 +47,7 @@ const edge=new T.LineBasicMaterial({color:0x3d3527,transparent:true,opacity:.45}
 let need=true;const draw=()=>{need=true};
 // plan x (to the street), plan y (DOWN the sheet) and height -> scene x, height, y. Never -y: that mirrors the house
 try{
-var D=await(await fetch('./house.json?v=cd6dfc3e')).json();var OUT=!(D.br&&D.br.length);if(OUT)on=on.filter(n=>n!=='Brick and cladding');else $('bk').style.display='';
+var D=await(await fetch('./house.json?v=099c5985')).json();var OUT=!(D.br&&D.br.length);if(OUT)on=on.filter(n=>n!=='Brick and cladding');else $('bk').style.display='';
 D.box=D.box.map(b=>{const[c,l]=D.txt[b[6]].split('|');const pn=b.length>8?D.pan[b[8]].n:'';return[...b.slice(0,6),c,l,(pn?pn+'  ·  ':'')+D.txt[b[7]]]});
 {// boxes, one instanced mesh per layer and colour, so the phone keeps up
  const g={};for(const b of D.box)(g[b[7]+'|'+b[6]]??=[]).push(b);const m4=new T.Matrix4();
@@ -111,7 +111,7 @@ const FC={w:'#DDBE90',p:'#C59A66',r:'#2E9E4F',n:'#EFE0C4',b:'#B07F4C',f:'#D3122B
 const PB='../pdf/',svgc={};
 const sheet=async()=>{const p=PAN[pi],top=p.H+(p.r?35:0),m=D.pm[p.n];$('dt').textContent=`${p.n}  \u00b7  ${p.L} long x ${top} high${p.r?' with the ribbon':''}`;
  try{const t=svgc[m[0]]??=await(await fetch(PB+m[0]+'.svg?v='+D.pv)).text();if(PAN[pi]!==p)return;const d=new DOMParser().parseFromString(t,'image/svg+xml').documentElement;for(const e of[...d.children])if(!(e.matches('defs')||(e.matches('g[data-b]')&&e.dataset.b===p.n)))e.remove();d.setAttribute('viewBox',`${m[1]} ${m[2]} ${m[3]} ${m[4]}`);d.removeAttribute('width');d.removeAttribute('height');d.setAttribute('role','img');d.setAttribute('style','display:block;width:100%;height:auto;max-width:1500px;max-height:none;margin:0 auto');d.setAttribute('aria-label',p.n+' drawing');$('db').replaceChildren(document.importNode(d,true))}catch(e){delete svgc[m[0]];$('db').textContent='The drawing did not load. Close it and open it again.'}};
-const STAMP='1798289701',VK=KEY+'-view';let held=0;addEventListener('pointerdown',()=>held++);for(const t of['pointerup','pointercancel'])addEventListener(t,()=>{held=Math.max(0,held-1)});
+const STAMP='1798290945',VK=KEY+'-view';let held=0;addEventListener('pointerdown',()=>held++);for(const t of['pointerup','pointercancel'])addEventListener(t,()=>{held=Math.max(0,held-1)});
 try{const o=JSON.parse(sessionStorage.getItem(VK));sessionStorage.removeItem(VK);if(o){cam.position.fromArray(o.p);ct.target.fromArray(o.t);ct.update();draw()}}catch(e){}
 const fresh=async()=>{if(document.hidden||held||!/^\d+$/.test(STAMP))return;try{const s=(await(await fetch('v.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();if(!/^\d+$/.test(s)||s===STAMP)return;const h=await(await fetch(location.pathname,{cache:'reload'})).text();if(!h.includes("STAMP='"+s+"'")||held)return;sessionStorage.setItem(VK,JSON.stringify({p:cam.position.toArray(),t:ct.target.toArray()}));location.reload()}catch(e){}};
 setInterval(fresh,20000);addEventListener('visibilitychange',fresh);addEventListener('focus',fresh);

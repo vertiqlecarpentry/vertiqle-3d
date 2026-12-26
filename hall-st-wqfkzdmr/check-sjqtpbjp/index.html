@@ -26,7 +26,7 @@ main svg{position:absolute;inset:0;width:100%;height:100%;background:#fff}#msg{p
 <div class="row full"><button id="fl"></button><button id="both"></button><button id="fr"></button></div><p id="note" role="status"></p></section>
 <script>
 {
-const VER={"bricks": "e0140e64", "brick-heights": "3135d3a7", "elev-1": "e6c87386", "elev-2": "a482513d", "json": "76077222"},SHEETS=[["bricks", "Bricks: slide the windows"], ["brick-heights", "Brick heights"], ["elev-1", "Elevations: street + back"], ["elev-2", "Elevations: sides"]],BASE={"W05": -16, "W06": -15, "W07": 50, "W08": 24, "W10": 13, "W12": 41, "W13": -51, "W14": -44, "W15": 44, "W16": -32, "W17": 229, "GD": -33, "GAR": -30};
+const VER={"bricks": "9d64911d", "brick-heights": "3135d3a7", "elev-1": "e6c87386", "elev-2": "a482513d", "json": "76077222"},SHEETS=[["bricks", "Bricks: slide the windows"], ["brick-heights", "Brick heights"], ["elev-1", "Elevations: street + back"], ["elev-2", "Elevations: sides"]],BASE={"W05": -16, "W06": -15, "W07": 50, "W08": 24, "W10": 13, "W12": 41, "W13": -51, "W14": -44, "W15": 44, "W16": -32, "W17": 229, "GD": -33, "GAR": -30};
 const $=i=>document.getElementById(i),v=$('v'),W=1190.55,H=841.89,cache={};
 let B=null,sel=0,cur=null,sv=null,box={x:0,y:0,w:W,h:H};
 $('pick').innerHTML=SHEETS.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');

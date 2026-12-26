@@ -154,11 +154,11 @@
 <rect x="928.25" y="251.34" width="11.72" height="5.67" fill="#fff" stroke="#1f3a5f" stroke-width="0.5" />
 <text x="934.11" y="255.92" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700" xml:space="preserve">P12</text>
 </g>
-<line x1="600.19" y1="509.67" x2="600.19" y2="516.47" stroke="#000" stroke-width="0.55" />
+<line x1="566.17" y1="509.67" x2="566.17" y2="516.47" stroke="#000" stroke-width="0.55" />
 <line x1="782.17" y1="509.67" x2="782.17" y2="516.47" stroke="#000" stroke-width="0.55" />
 <g data-p="P38">
-<rect x="685.32" y="503.81" width="11.72" height="5.67" fill="#fff" stroke="#1f3a5f" stroke-width="0.5" />
-<text x="691.18" y="508.40" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700" xml:space="preserve">P38</text>
+<rect x="668.31" y="516.66" width="11.72" height="5.67" fill="#fff" stroke="#1f3a5f" stroke-width="0.5" />
+<text x="674.17" y="521.25" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700" xml:space="preserve">P38</text>
 </g>
 <line x1="782.17" y1="509.67" x2="782.17" y2="516.47" stroke="#000" stroke-width="0.55" />
 <line x1="969.45" y1="509.67" x2="969.45" y2="516.47" stroke="#000" stroke-width="0.55" />
@@ -345,12 +345,6 @@
 <g data-p="P50">
 <rect x="567.31" y="581.86" width="11.72" height="5.67" fill="#fff" stroke="#1f3a5f" stroke-width="0.5" />
 <text x="573.17" y="586.44" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700" xml:space="preserve">P50</text>
-</g>
-<line x1="566.17" y1="509.67" x2="566.17" y2="516.47" stroke="#000" stroke-width="0.55" />
-<line x1="600.19" y1="509.67" x2="600.19" y2="516.47" stroke="#000" stroke-width="0.55" />
-<g data-p="P35">
-<rect x="577.32" y="503.81" width="11.72" height="5.67" fill="#fff" stroke="#1f3a5f" stroke-width="0.5" />
-<text x="583.18" y="508.40" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700" xml:space="preserve">P35</text>
 </g>
 <line x1="566.17" y1="513.07" x2="566.17" y2="519.87" stroke="#000" stroke-width="0.55" />
 <line x1="600.19" y1="513.07" x2="600.19" y2="519.87" stroke="#000" stroke-width="0.55" />
