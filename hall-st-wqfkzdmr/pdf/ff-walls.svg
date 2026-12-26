@@ -331,16 +331,12 @@
 <rect x="416.88" y="486.61" width="3.40" height="1.70" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="416.88" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="420.28" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="444.28" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="536.69" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="579.59" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="437.29" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="454.30" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="471.31" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="488.31" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="505.32" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="522.33" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="539.34" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="556.35" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="567.97" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="432.28" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="553.70" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="566.65" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="383.24" y="492.47" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="386.65" y="492.47" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="490.77" y="492.47" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
@@ -573,7 +569,7 @@
 <rect x="905" y="37.0" width="250" height="11.5" fill="#F1F4F8" stroke="#c5cfdb" stroke-width=".3"/>
 <text x="911.00" y="45.20" font-size="6.6" fill="#000" text-anchor="start" font-weight="700" xml:space="preserve">2630</text>
 <text x="965.00" y="45.20" font-size="6.6" fill="#000" text-anchor="start" xml:space="preserve">studs</text>
-<text x="1149.00" y="45.20" font-size="6.6" fill="#000" text-anchor="end" font-weight="700" xml:space="preserve">442</text>
+<text x="1149.00" y="45.20" font-size="6.6" fill="#000" text-anchor="end" font-weight="700" xml:space="preserve">438</text>
 <rect x="905" y="48.5" width="250" height="11.5" fill="#fff" stroke="#c5cfdb" stroke-width=".3"/>
 <text x="911.00" y="56.70" font-size="6.6" fill="#D3122B" text-anchor="start" font-weight="700" xml:space="preserve">2630</text>
 <text x="965.00" y="56.70" font-size="6.6" fill="#D3122B" text-anchor="start" xml:space="preserve">F17 studs</text>
@@ -1301,7 +1297,7 @@
 <text x="696.94" y="608.00" font-size="4.4" fill="#0b6b56" text-anchor="middle" font-weight="700" xml:space="preserve">NICHE 600 x 450</text>
 <text x="696.94" y="613.37" font-size="4.4" fill="#0b6b56" text-anchor="middle" font-weight="700" xml:space="preserve">bottom 1150</text>
 <text x="491.34" y="479.87" font-size="4.4" fill="#0b6b56" text-anchor="middle" font-weight="700" xml:space="preserve">TV NICHE 2400</text>
-<text x="491.34" y="485.24" font-size="4.4" fill="#D3122B" text-anchor="middle" font-weight="700" xml:space="preserve">height CHECK</text>
+<text x="491.34" y="485.24" font-size="4.4" fill="#D3122B" text-anchor="middle" font-weight="700" xml:space="preserve">working 900 to 2100, height CHECK</text>
 <text x="610.53" y="484.11" font-size="5.4" fill="#000" text-anchor="middle" font-weight="700" xml:space="preserve">R500</text>
 <line x1="603.35" y1="484.40" x2="594.65" y2="494.61" stroke="#000" stroke-width=".45" marker-end="url(#ar)"/>
 <line x1="190.87" y1="245.86" x2="190.87" y2="252.66" stroke="#000" stroke-width="0.55" />
@@ -1493,8 +1489,8 @@
 <line x1="416.88" y1="487.37" x2="416.88" y2="494.17" stroke="#000" stroke-width="0.55" />
 <line x1="581.29" y1="487.37" x2="581.29" y2="494.17" stroke="#000" stroke-width="0.55" />
 <g data-p="F34">
-<rect x="522.82" y="481.51" width="11.72" height="5.67" fill="#fff" stroke="#1f3a5f" stroke-width="0.5" />
-<text x="528.68" y="486.10" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700" xml:space="preserve">F34</text>
+<rect x="547.48" y="494.36" width="11.72" height="5.67" fill="#fff" stroke="#1f3a5f" stroke-width="0.5" />
+<text x="553.34" y="498.95" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700" xml:space="preserve">F34</text>
 </g>
 <line x1="383.24" y1="490.77" x2="383.24" y2="497.57" stroke="#000" stroke-width="0.55" />
 <line x1="529.89" y1="490.77" x2="529.89" y2="497.57" stroke="#000" stroke-width="0.55" />

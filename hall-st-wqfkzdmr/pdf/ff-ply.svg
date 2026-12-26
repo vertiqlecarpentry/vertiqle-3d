@@ -312,16 +312,12 @@
 <rect x="416.88" y="486.61" width="3.40" height="1.70" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="416.88" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="420.28" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="444.28" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="536.69" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="579.59" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="437.29" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="454.30" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="471.31" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="488.31" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="505.32" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="522.33" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="539.34" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="556.35" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="567.97" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="432.28" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="553.70" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="566.65" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="383.24" y="492.47" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="386.65" y="492.47" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="490.77" y="492.47" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
@@ -675,8 +671,6 @@
 <text x="336.38" y="298.85" font-size="4.4" fill="#0000FF" text-anchor="middle" font-weight="700" xml:space="preserve">brace 2405</text>
 <line x1="390.05" y1="347.79" x2="390.05" y2="426.97" stroke="#0000FF" stroke-width="0.9" />
 <text x="376.06" y="388.99" font-size="4.4" fill="#0000FF" text-anchor="middle" font-weight="700" xml:space="preserve">brace 2095</text>
-<line x1="417.71" y1="484.91" x2="519.76" y2="484.91" stroke="#0000FF" stroke-width="0.9" />
-<text x="468.74" y="480.10" font-size="4.4" fill="#0000FF" text-anchor="middle" font-weight="700" xml:space="preserve">brace 2700</text>
 <line x1="384.08" y1="488.31" x2="486.12" y2="488.31" stroke="#0000FF" stroke-width="0.9" />
 <text x="435.10" y="483.50" font-size="4.4" fill="#0000FF" text-anchor="middle" font-weight="700" xml:space="preserve">brace 2700</text>
 <line x1="832.74" y1="507.21" x2="934.79" y2="507.21" stroke="#0000FF" stroke-width="0.9" />
@@ -712,4 +706,4 @@
 <text x="1149.00" y="56.70" font-size="6.6" fill="#7B3F98" text-anchor="end" font-weight="700" xml:space="preserve">7 + 1 spare</text>
 <rect x="905" y="60.0" width="250" height="11.5" fill="#F1F4F8" stroke="#c5cfdb" stroke-width=".3"/>
 <text x="911.00" y="68.20" font-size="6.6" fill="#0000FF" text-anchor="start" font-weight="700" xml:space="preserve">Cross braces, braced length written</text>
-<text x="1149.00" y="68.20" font-size="6.6" fill="#0000FF" text-anchor="end" font-weight="700" xml:space="preserve">18</text></svg>
+<text x="1149.00" y="68.20" font-size="6.6" fill="#0000FF" text-anchor="end" font-weight="700" xml:space="preserve">17</text></svg>

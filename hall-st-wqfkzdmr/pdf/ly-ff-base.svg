@@ -310,16 +310,12 @@
 <rect x="416.88" y="486.61" width="3.40" height="1.70" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="416.88" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="420.28" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="444.28" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="536.69" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="579.59" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="437.29" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="454.30" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="471.31" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="488.31" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="505.32" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="522.33" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="539.34" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="556.35" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
-<rect x="567.97" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="432.28" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="553.70" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
+<rect x="566.65" y="489.07" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="383.24" y="492.47" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="386.65" y="492.47" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
 <rect x="490.77" y="492.47" width="1.70" height="3.40" fill="#C2A468" stroke="#3b2a14" stroke-width="0.12" />
@@ -552,7 +548,7 @@
 <rect x="905" y="37.0" width="250" height="11.5" fill="#F1F4F8" stroke="#c5cfdb" stroke-width=".3"/>
 <text x="911.00" y="45.20" font-size="6.6" fill="#000" text-anchor="start" font-weight="700" xml:space="preserve">2630</text>
 <text x="965.00" y="45.20" font-size="6.6" fill="#000" text-anchor="start" xml:space="preserve">studs</text>
-<text x="1149.00" y="45.20" font-size="6.6" fill="#000" text-anchor="end" font-weight="700" xml:space="preserve">442</text>
+<text x="1149.00" y="45.20" font-size="6.6" fill="#000" text-anchor="end" font-weight="700" xml:space="preserve">438</text>
 <rect x="905" y="48.5" width="250" height="11.5" fill="#fff" stroke="#c5cfdb" stroke-width=".3"/>
 <text x="911.00" y="56.70" font-size="6.6" fill="#D3122B" text-anchor="start" font-weight="700" xml:space="preserve">2630</text>
 <text x="965.00" y="56.70" font-size="6.6" fill="#D3122B" text-anchor="start" xml:space="preserve">F17 studs</text>
