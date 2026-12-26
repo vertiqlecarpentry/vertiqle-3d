@@ -219,7 +219,8 @@
 <rect x="467.24" y="89.40" width="196" height="7.2" fill="#F1F4F8"/><text x="471.24" y="94.60" font-size="4.6" fill="#14202e">Nogging 70x35</text><text x="623.24" y="94.60" font-size="4.6" fill="#14202e" text-anchor="end">282</text><text x="659.24" y="94.60" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">2</text>
 <rect x="467.24" y="96.60" width="196" height="7.2" fill="#fff"/><text x="471.24" y="101.80" font-size="4.6" fill="#14202e">Stud 90x45</text><text x="623.24" y="101.80" font-size="4.6" fill="#14202e" text-anchor="end">2640</text><text x="659.24" y="101.80" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">7</text>
 <rect x="467.24" y="103.80" width="196" height="7.2" fill="#F1F4F8"/><text x="471.24" y="109.00" font-size="4.6" fill="#14202e">Top plate 90x45</text><text x="623.24" y="109.00" font-size="4.6" fill="#14202e" text-anchor="end">4310</text><text x="659.24" y="109.00" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text></g>
-<g data-b="P12" transform="translate(705.24 430.95)"><text x="2" y="14" font-size="13" font-weight="700" fill="#1f3a5f">P12</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">320 x 2555</text>
+<g data-b="P12" transform="translate(705.24 430.95)"><rect x="0" y="2" width="28" height="15" rx="1.5" fill="#14532D"/>
+<text x="2" y="14" font-size="13" font-weight="700" fill="#fff">P12</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">320 x 2555</text>
 <text x="2" y="24" font-size="5.2" fill="#4a5562">Seen from inside the house  ·  WALL HEIGHT 2555</text>
 <rect x="164.58" y="178.99" width="13.23" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="160.33" y="307.73" width="30.24" height="4.25" fill="#9BE7DF" stroke="#4a3a22" stroke-width=".22"/>

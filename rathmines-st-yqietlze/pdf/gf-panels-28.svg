@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1190.55" height="841.89" viewBox="0 0 1190.55 841.89" font-family="Helvetica,Arial,'Liberation Sans',sans-serif"><rect width="1190.55" height="841.89" fill="#fff"/>
 <text x="34" y="40" font-size="11" fill="#000" font-weight="700" xml:space="preserve">VERTIQLE CARPENTRY  ·  sunny@vertiqlecarpentry.com  ·  0450 780 364</text>
 <text x="34" y="60" font-size="9" fill="#000" xml:space="preserve">253 Rathmines Street, Fairfield VIC 3078  ·  GROUND FLOOR WALL PANELS  ·  Dwelling 2  ·  P69 to P71  ·  1:30 at A3  ·  Sheet 28 of 31</text>
-<g data-b="P69" transform="translate(26.00 78.00)"><text x="2" y="14" font-size="13" font-weight="700" fill="#1f3a5f">P69</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">5520 x 2780 + 35 ribbon</text>
+<g data-b="P69" transform="translate(26.00 78.00)"><rect x="0" y="2" width="28" height="15" rx="1.5" fill="#14532D"/>
+<text x="2" y="14" font-size="13" font-weight="700" fill="#fff">P69</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">5520 x 2780 + 35 ribbon</text>
 <text x="2" y="24" font-size="5.2" fill="#4a5562">Seen from inside the house  ·  WALL HEIGHT 2780</text>
 <rect x="54.50" y="307.73" width="9.92" height="4.25" fill="#9BE7DF" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="54.50" y="49.31" width="521.57" height="4.25" fill="#C59A66" stroke="#4a3a22" stroke-width=".22"/>
@@ -58,7 +59,8 @@
 <rect x="598.58" y="96.60" width="196" height="7.2" fill="#fff"/><text x="602.58" y="101.80" font-size="4.6" fill="#14202e">Stud on the steel column 90x45</text><text x="754.58" y="101.80" font-size="4.6" fill="#14202e" text-anchor="end">2440</text><text x="790.58" y="101.80" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">2</text>
 <rect x="598.58" y="103.80" width="196" height="7.2" fill="#F1F4F8"/><text x="602.58" y="109.00" font-size="4.6" fill="#14202e">Top plate 90x45 bolted to the steel over the opening</text><text x="754.58" y="109.00" font-size="4.6" fill="#14202e" text-anchor="end">5520</text><text x="790.58" y="109.00" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
 <rect x="598.58" y="111.00" width="196" height="7.2" fill="#fff"/><text x="602.58" y="116.20" font-size="4.6" fill="#14202e">Top plate 90x45 bolted under the steel</text><text x="754.58" y="116.20" font-size="4.6" fill="#14202e" text-anchor="end">45</text><text x="790.58" y="116.20" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">2</text></g>
-<g data-b="P70" transform="translate(26.00 438.98)"><text x="2" y="14" font-size="13" font-weight="700" fill="#1f3a5f">P70</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">1000 x 2780 + 35 ribbon</text>
+<g data-b="P70" transform="translate(26.00 438.98)"><rect x="0" y="2" width="28" height="15" rx="1.5" fill="#14532D"/>
+<text x="2" y="14" font-size="13" font-weight="700" fill="#fff">P70</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">1000 x 2780 + 35 ribbon</text>
 <text x="2" y="24" font-size="5.2" fill="#4a5562">Seen from inside the house</text>
 <rect x="138.60" y="307.73" width="10.39" height="4.25" fill="#9BE7DF" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="138.60" y="49.31" width="10.39" height="4.25" fill="#C59A66" stroke="#4a3a22" stroke-width=".22"/>

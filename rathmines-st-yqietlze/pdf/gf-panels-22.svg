@@ -45,7 +45,8 @@
 <rect x="194.17" y="75.00" width="196" height="7.2" fill="#F1F4F8"/><text x="198.17" y="80.20" font-size="4.6" fill="#14202e">Jamb stud 90x45</text><text x="350.17" y="80.20" font-size="4.6" fill="#14202e" text-anchor="end">2640</text><text x="386.17" y="80.20" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
 <rect x="194.17" y="82.20" width="196" height="7.2" fill="#fff"/><text x="198.17" y="87.40" font-size="4.6" fill="#14202e">Nogging 70x35</text><text x="350.17" y="87.40" font-size="4.6" fill="#14202e" text-anchor="end">335</text><text x="386.17" y="87.40" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
 <rect x="194.17" y="89.40" width="196" height="7.2" fill="#F1F4F8"/><text x="198.17" y="94.60" font-size="4.6" fill="#14202e">Top plate 90x45</text><text x="350.17" y="94.60" font-size="4.6" fill="#14202e" text-anchor="end">1420</text><text x="386.17" y="94.60" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text></g>
-<g data-b="P51" transform="translate(432.17 78.00)"><text x="2" y="14" font-size="13" font-weight="700" fill="#1f3a5f">P51</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">3780 x 2780 + 35 ribbon</text>
+<g data-b="P51" transform="translate(432.17 78.00)"><rect x="0" y="2" width="28" height="15" rx="1.5" fill="#14532D"/>
+<text x="2" y="14" font-size="13" font-weight="700" fill="#fff">P51</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">3780 x 2780 + 35 ribbon</text>
 <text x="2" y="24" font-size="5.2" fill="#4a5562">Seen from the front of the plan</text>
 <rect x="58.76" y="178.99" width="38.27" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="101.28" y="178.99" width="38.27" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
@@ -116,7 +117,8 @@
 <rect x="530.53" y="82.20" width="196" height="7.2" fill="#fff"/><text x="534.53" y="87.40" font-size="4.6" fill="#14202e">Stud 90x45</text><text x="686.53" y="87.40" font-size="4.6" fill="#14202e" text-anchor="end">2690</text><text x="722.53" y="87.40" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">7</text>
 <rect x="530.53" y="89.40" width="196" height="7.2" fill="#F1F4F8"/><text x="534.53" y="94.60" font-size="4.6" fill="#14202e">Stud pack 90x45</text><text x="686.53" y="94.60" font-size="4.6" fill="#14202e" text-anchor="end">2690</text><text x="722.53" y="94.60" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">2</text>
 <rect x="530.53" y="96.60" width="196" height="7.2" fill="#fff"/><text x="534.53" y="101.80" font-size="4.6" fill="#14202e">Top plate 90x45</text><text x="686.53" y="101.80" font-size="4.6" fill="#14202e" text-anchor="end">3780</text><text x="722.53" y="101.80" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text></g>
-<g data-b="P52" transform="translate(26.00 438.98)"><text x="2" y="14" font-size="13" font-weight="700" fill="#1f3a5f">P52</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">2330 x 2780 + 35 ribbon</text>
+<g data-b="P52" transform="translate(26.00 438.98)"><rect x="0" y="2" width="28" height="15" rx="1.5" fill="#14532D"/>
+<text x="2" y="14" font-size="13" font-weight="700" fill="#fff">P52</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">2330 x 2780 + 35 ribbon</text>
 <text x="2" y="24" font-size="5.2" fill="#4a5562">Seen from the front of the plan</text>
 <rect x="50.25" y="178.99" width="38.27" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="92.77" y="178.99" width="38.27" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>

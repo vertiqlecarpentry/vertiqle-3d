@@ -35,7 +35,8 @@
 <rect x="125.95" y="67.80" width="196" height="7.2" fill="#fff"/><text x="129.95" y="73.00" font-size="4.6" fill="#14202e">Stud 90x45</text><text x="281.95" y="73.00" font-size="4.6" fill="#14202e" text-anchor="end">2640</text><text x="317.95" y="73.00" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
 <rect x="125.95" y="75.00" width="196" height="7.2" fill="#F1F4F8"/><text x="129.95" y="80.20" font-size="4.6" fill="#14202e">Stud pack 90x45</text><text x="281.95" y="80.20" font-size="4.6" fill="#14202e" text-anchor="end">2640</text><text x="317.95" y="80.20" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">2</text>
 <rect x="125.95" y="82.20" width="196" height="7.2" fill="#fff"/><text x="129.95" y="87.40" font-size="4.6" fill="#14202e">Top plate 90x45</text><text x="281.95" y="87.40" font-size="4.6" fill="#14202e" text-anchor="end">698</text><text x="317.95" y="87.40" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text></g>
-<g data-b="P33" transform="translate(363.95 78.00)"><text x="2" y="14" font-size="13" font-weight="700" fill="#1f3a5f">P33</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">1200 x 2780 + 35 ribbon</text>
+<g data-b="P33" transform="translate(363.95 78.00)"><rect x="0" y="2" width="28" height="15" rx="1.5" fill="#14532D"/>
+<text x="2" y="14" font-size="13" font-weight="700" fill="#fff">P33</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">1200 x 2780 + 35 ribbon</text>
 <text x="2" y="24" font-size="5.2" fill="#4a5562">Seen from inside the house</text>
 <rect x="50.25" y="178.99" width="24.80" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="79.31" y="178.99" width="24.80" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
@@ -83,7 +84,8 @@
 <rect x="173.39" y="89.40" width="196" height="7.2" fill="#F1F4F8"/><text x="177.39" y="94.60" font-size="4.6" fill="#14202e">Stud 90x45</text><text x="329.39" y="94.60" font-size="4.6" fill="#14202e" text-anchor="end">2690</text><text x="365.39" y="94.60" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">2</text>
 <rect x="173.39" y="96.60" width="196" height="7.2" fill="#fff"/><text x="177.39" y="101.80" font-size="4.6" fill="#14202e">Stud on the steel column 90x45</text><text x="329.39" y="101.80" font-size="4.6" fill="#14202e" text-anchor="end">2690</text><text x="365.39" y="101.80" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
 <rect x="173.39" y="103.80" width="196" height="7.2" fill="#F1F4F8"/><text x="177.39" y="109.00" font-size="4.6" fill="#14202e">Top plate 90x45</text><text x="329.39" y="109.00" font-size="4.6" fill="#14202e" text-anchor="end">1200</text><text x="365.39" y="109.00" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text></g>
-<g data-b="P34" transform="translate(26.00 438.98)"><text x="2" y="14" font-size="13" font-weight="700" fill="#1f3a5f">P34</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">3720 x 2780 + 35 ribbon</text>
+<g data-b="P34" transform="translate(26.00 438.98)"><rect x="0" y="2" width="28" height="15" rx="1.5" fill="#14532D"/>
+<text x="2" y="14" font-size="13" font-weight="700" fill="#fff">P34</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">3720 x 2780 + 35 ribbon</text>
 <text x="2" y="24" font-size="5.2" fill="#4a5562">Seen from inside the house</text>
 <rect x="158.44" y="178.99" width="41.10" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="203.80" y="178.99" width="38.27" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
