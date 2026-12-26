@@ -154,7 +154,7 @@
 <rect x="474.43" y="283.45" width="2.55" height="1.28" fill="#C79A62" stroke="#4a3a22" stroke-width="0.22" />
 <rect x="474.43" y="229.45" width="2.55" height="1.28" fill="#C79A62" stroke="#4a3a22" stroke-width="0.22" />
 <rect x="474.43" y="230.72" width="2.55" height="52.72" fill="#5FAEDB" stroke="#1d4e6b" stroke-width="0.25" />
-<rect x="525.45" y="287.28" width="2.55" height="87.59" fill="#E9D9B4" stroke="#4a3a22" stroke-width="0.22" />
+<rect x="525.45" y="304.28" width="2.55" height="70.58" fill="#E9D9B4" stroke="#4a3a22" stroke-width="0.22" />
 <rect x="568.82" y="506.68" width="22.39" height="2.55" fill="#C79A62" stroke="#4a3a22" stroke-width="0.22" />
 <rect x="588.66" y="509.23" width="2.55" height="11.06" fill="#C79A62" stroke="#4a3a22" stroke-width="0.22" />
 <rect x="132.00" y="719.84" width="1.28" height="2.55" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
@@ -788,9 +788,8 @@
 <rect x="525.45" y="348.08" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
 <rect x="525.45" y="335.32" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
 <rect x="525.45" y="322.57" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
-<rect x="525.45" y="309.81" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
-<rect x="525.45" y="298.54" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
-<rect x="525.45" y="287.28" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
+<rect x="525.45" y="313.43" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
+<rect x="525.45" y="304.28" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
 <rect x="568.82" y="506.68" width="1.28" height="2.55" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
 <rect x="579.38" y="506.68" width="1.28" height="2.55" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
 <rect x="589.94" y="506.68" width="1.28" height="2.55" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
@@ -1447,8 +1446,8 @@
 <text x="371.72" y="622.94" font-size="5" fill="#E4600B" text-anchor="middle" font-weight="700" xml:space="preserve">3S</text>
 <text x="912.57" y="708.33" font-size="5" fill="#E4600B" text-anchor="middle" font-weight="700" xml:space="preserve">2S</text>
 <text x="125.00" y="363.92" font-size="5" fill="#E4600B" text-anchor="middle" font-weight="700" xml:space="preserve">2S</text>
-<text x="570.52" y="332.80" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P66 1150 high</text>
-<line x1="545.22" y1="331.07" x2="526.72" y2="331.07" stroke="#C2185B" stroke-width=".7" marker-end="url(#ar)"/>
+<text x="570.52" y="341.30" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P66 1150 high</text>
+<line x1="545.22" y1="339.57" x2="526.72" y2="339.57" stroke="#C2185B" stroke-width=".7" marker-end="url(#ar)"/>
 <text x="89.48" y="541.85" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P12 2555 high (50 step down)</text>
 <line x1="89.48" y1="544.90" x2="133.28" y2="565.64" stroke="#C2185B" stroke-width=".7" marker-end="url(#ar)"/>
 <text x="73.75" y="516.53" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P13, P14, P33, P34, P88, P90 2780</text>
@@ -1522,7 +1521,7 @@
 <g data-p="P63"><rect x="691.52" y="431.83" width="11.7" height="5.7" fill="#fff" stroke="#1f3a5f" stroke-width="0.5"/><text x="697.37" y="436.28" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700">P63</text></g>
 <g data-p="P64"><rect x="767.06" y="445.15" width="11.7" height="5.7" fill="#fff" stroke="#1f3a5f" stroke-width="0.5"/><text x="772.91" y="449.60" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700">P64</text></g>
 <g data-p="P65"><rect x="885.13" y="445.15" width="11.7" height="5.7" fill="#fff" stroke="#1f3a5f" stroke-width="0.5"/><text x="890.98" y="449.60" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700">P65</text></g>
-<g data-p="P66"><rect x="514.21" y="328.22" width="11.7" height="5.7" fill="#fff" stroke="#1f3a5f" stroke-width="0.5"/><text x="520.06" y="332.67" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700">P66</text></g>
+<g data-p="P66"><rect x="514.21" y="336.72" width="11.7" height="5.7" fill="#fff" stroke="#1f3a5f" stroke-width="0.5"/><text x="520.06" y="341.17" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700">P66</text></g>
 <g data-p="P67"><rect x="574.17" y="498.44" width="11.7" height="5.7" fill="#fff" stroke="#1f3a5f" stroke-width="0.5"/><text x="580.02" y="502.89" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700">P67</text></g>
 <g data-p="P68"><rect x="590.75" y="511.91" width="11.7" height="5.7" fill="#fff" stroke="#1f3a5f" stroke-width="0.5"/><text x="596.60" y="516.36" font-size="5" fill="#1f3a5f" text-anchor="middle" font-weight="700">P68</text></g>
 <g data-p="P69"><rect x="134.09" y="273.94" width="11.7" height="5.7" fill="#14532D" stroke="#14532D" stroke-width="0.5"/><text x="139.94" y="278.39" font-size="5" fill="#fff" text-anchor="middle" font-weight="700">P69</text></g>

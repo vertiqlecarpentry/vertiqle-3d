@@ -94,8 +94,8 @@
 <text x="371.72" y="622.94" font-size="5" fill="#E4600B" text-anchor="middle" font-weight="700" xml:space="preserve">3S</text>
 <text x="912.57" y="708.33" font-size="5" fill="#E4600B" text-anchor="middle" font-weight="700" xml:space="preserve">2S</text>
 <text x="125.00" y="363.92" font-size="5" fill="#E4600B" text-anchor="middle" font-weight="700" xml:space="preserve">2S</text>
-<text x="570.52" y="332.80" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P66 1150 high</text>
-<line x1="545.22" y1="331.07" x2="526.72" y2="331.07" stroke="#C2185B" stroke-width=".7" marker-end="url(#ar)"/>
+<text x="570.52" y="341.30" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P66 1150 high</text>
+<line x1="545.22" y1="339.57" x2="526.72" y2="339.57" stroke="#C2185B" stroke-width=".7" marker-end="url(#ar)"/>
 <text x="89.48" y="541.85" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P12 2555 high (50 step down)</text>
 <line x1="89.48" y1="544.90" x2="133.28" y2="565.64" stroke="#C2185B" stroke-width=".7" marker-end="url(#ar)"/>
 <text x="73.75" y="516.53" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P13, P14, P33, P34, P88, P90 2780</text>

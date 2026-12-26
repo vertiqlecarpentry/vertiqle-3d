@@ -144,7 +144,7 @@
 <rect x="474.43" y="283.45" width="2.55" height="1.28" fill="#C79A62" stroke="#4a3a22" stroke-width="0.22" />
 <rect x="474.43" y="229.45" width="2.55" height="1.28" fill="#C79A62" stroke="#4a3a22" stroke-width="0.22" />
 <rect x="474.43" y="230.72" width="2.55" height="52.72" fill="#5FAEDB" stroke="#1d4e6b" stroke-width="0.25" />
-<rect x="525.45" y="287.28" width="2.55" height="87.59" fill="#E9D9B4" stroke="#4a3a22" stroke-width="0.22" />
+<rect x="525.45" y="304.28" width="2.55" height="70.58" fill="#E9D9B4" stroke="#4a3a22" stroke-width="0.22" />
 <rect x="568.82" y="506.68" width="22.39" height="2.55" fill="#C79A62" stroke="#4a3a22" stroke-width="0.22" />
 <rect x="588.66" y="509.23" width="2.55" height="11.06" fill="#C79A62" stroke="#4a3a22" stroke-width="0.22" />
 <rect x="132.00" y="719.84" width="1.28" height="2.55" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
@@ -778,9 +778,8 @@
 <rect x="525.45" y="348.08" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
 <rect x="525.45" y="335.32" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
 <rect x="525.45" y="322.57" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
-<rect x="525.45" y="309.81" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
-<rect x="525.45" y="298.54" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
-<rect x="525.45" y="287.28" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
+<rect x="525.45" y="313.43" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
+<rect x="525.45" y="304.28" width="2.55" height="1.28" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
 <rect x="568.82" y="506.68" width="1.28" height="2.55" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
 <rect x="579.38" y="506.68" width="1.28" height="2.55" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
 <rect x="589.94" y="506.68" width="1.28" height="2.55" fill="#2ECC71" stroke="#0B5D2A" stroke-width="0.12" />
