@@ -93,7 +93,7 @@
 <rect x="120.88" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="144.74" y="53.56" width="4.25" height="249.45" fill="#D3122B" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="54.90" y="49.71" width="93.69" height="257.15" fill="#7B3F98" fill-opacity=".13" stroke="#7B3F98" stroke-width=".34"/>
-<text x="101.75" y="100.90" font-size="5" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 1200-7</text>
+<text x="101.75" y="100.90" font-size="5" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 1200-8</text>
 <text x="101.75" y="106.90" font-size="5" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">1090 wide</text>
 <text x="101.75" y="112.90" font-size="5" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">outside</text>
 <text x="101.75" y="48.79" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">1180</text>
@@ -138,7 +138,7 @@
 <rect x="93.72" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="136.24" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="46.40" y="49.71" width="93.69" height="257.15" fill="#7B3F98" fill-opacity=".13" stroke="#7B3F98" stroke-width=".34"/>
-<text x="93.24" y="100.90" font-size="5" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 1200-9</text>
+<text x="93.24" y="100.90" font-size="5" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 1200-10</text>
 <text x="93.24" y="106.90" font-size="5" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">1000 wide</text>
 <text x="93.24" y="112.90" font-size="5" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">this side</text>
 <text x="93.24" y="306.37" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">1000</text>
@@ -179,7 +179,7 @@
 <rect x="72.69" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="99.39" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="46.40" y="49.71" width="56.84" height="257.15" fill="#D3122B" fill-opacity=".13" stroke="#D3122B" stroke-width=".34"/>
-<text x="74.82" y="100.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 900-5</text>
+<text x="74.82" y="100.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 900-4</text>
 <text x="74.82" y="106.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">835 wide</text>
 <text x="74.82" y="112.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">outside</text>
 <text x="74.82" y="118.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">on site</text>

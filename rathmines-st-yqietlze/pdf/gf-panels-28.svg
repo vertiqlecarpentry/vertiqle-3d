@@ -18,9 +18,9 @@
 <rect x="567.10" y="53.56" width="4.25" height="258.43" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="571.83" y="53.56" width="4.25" height="258.43" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="554.75" y="49.71" width="20.93" height="261.88" fill="#7B3F98" fill-opacity=".13" stroke="#7B3F98" stroke-width=".34"/>
-<text transform="translate(566.81 180.65) rotate(-90)" font-size="4.6" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 1200-8  320 wide  outside</text>
+<text transform="translate(566.81 180.65) rotate(-90)" font-size="4.6" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 1200-9  320 wide  outside</text>
 <rect x="54.90" y="49.71" width="21.88" height="261.88" fill="#7B3F98" fill-opacity=".13" stroke="#7B3F98" stroke-width=".34"/>
-<text transform="translate(67.44 180.65) rotate(-90)" font-size="4.6" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 1200-8  330 wide  outside</text>
+<text transform="translate(67.44 180.65) rotate(-90)" font-size="4.6" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 1200-4  330 wide  outside</text>
 <text x="315.76" y="192.20" font-size="6" font-weight="700" fill="#1f3a5f" text-anchor="middle">D2-G1</text>
 <text x="315.76" y="198.60" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">5050 x 2400</text>
 <text x="315.76" y="205.00" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">head 2400</text>

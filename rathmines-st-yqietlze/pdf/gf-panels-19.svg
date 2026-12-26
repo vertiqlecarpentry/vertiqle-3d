@@ -125,7 +125,7 @@
 <rect x="193.40" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="222.22" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="160.73" y="49.71" width="65.34" height="257.15" fill="#D3122B" fill-opacity=".13" stroke="#D3122B" stroke-width=".34"/>
-<text x="193.40" y="100.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 900-4</text>
+<text x="193.40" y="100.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 900-3</text>
 <text x="193.40" y="106.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">783 wide</text>
 <text x="193.40" y="112.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">outside</text>
 <text x="140.49" y="48.79" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">2130</text>
@@ -164,7 +164,7 @@
 <rect x="123.48" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="127.73" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="54.90" y="49.71" width="76.68" height="257.15" fill="#7B3F98" fill-opacity=".13" stroke="#7B3F98" stroke-width=".34"/>
-<text x="93.24" y="100.90" font-size="5" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 1200-6</text>
+<text x="93.24" y="100.90" font-size="5" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 1200-7</text>
 <text x="93.24" y="106.90" font-size="5" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">910 wide</text>
 <text x="93.24" y="112.90" font-size="5" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">outside</text>
 <text x="142.38" y="48.79" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">2040</text>

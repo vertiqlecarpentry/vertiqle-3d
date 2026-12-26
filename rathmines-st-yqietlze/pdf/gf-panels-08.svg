@@ -51,7 +51,7 @@
 <rect x="76.94" y="50.25" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="107.89" y="50.25" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="46.40" y="46.40" width="65.34" height="257.15" fill="#D3122B" fill-opacity=".13" stroke="#D3122B" stroke-width=".34"/>
-<text x="79.07" y="97.59" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 900-3</text>
+<text x="79.07" y="97.59" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 900-2</text>
 <text x="79.07" y="103.59" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">790 wide</text>
 <text x="79.07" y="109.59" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">this side</text>
 <text x="79.07" y="303.06" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">700</text>
@@ -135,7 +135,7 @@
 <rect x="73.17" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="100.33" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="46.40" y="49.71" width="57.78" height="257.15" fill="#D3122B" fill-opacity=".13" stroke="#D3122B" stroke-width=".34"/>
-<text x="75.29" y="100.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 900-2</text>
+<text x="75.29" y="100.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 900-1</text>
 <text x="75.29" y="106.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">845 wide</text>
 <text x="75.29" y="112.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">outside</text>
 <text x="75.29" y="118.90" font-size="5" font-weight="700" fill="#D3122B" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">on site</text>

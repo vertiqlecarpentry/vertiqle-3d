@@ -24,7 +24,7 @@
 <rect x="497.65" y="74.82" width="4.25" height="6.14" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="540.65" y="74.82" width="4.25" height="6.14" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="46.40" y="49.71" width="20.93" height="261.88" fill="#7B3F98" fill-opacity=".13" stroke="#7B3F98" stroke-width=".34"/>
-<text transform="translate(58.47 180.65) rotate(-90)" font-size="4.6" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 1200-1  320 wide  outside</text>
+<text transform="translate(58.47 180.65) rotate(-90)" font-size="4.6" font-weight="700" fill="#7B3F98" text-anchor="middle" stroke="#fff" stroke-width="1.2" paint-order="stroke">PLY 1200-4  320 wide  outside</text>
 <text x="306.31" y="192.20" font-size="6" font-weight="700" fill="#1f3a5f" text-anchor="middle">D1-G12</text>
 <text x="306.31" y="198.60" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">5050 x 2400</text>
 <text x="306.31" y="205.00" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">head 2400</text>
