@@ -113,7 +113,7 @@
 <rect x="296.39" y="101.16" width="4.25" height="23.62" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="300.65" y="50.25" width="4.25" height="250.87" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <line x1="251.80" y1="305.37" x2="56.58" y2="46.00" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(177.61 206.81) rotate(-127.0)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3435</text>
+<text transform="translate(177.61 206.81) rotate(53.0)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3435</text>
 <line x1="251.80" y1="46.00" x2="56.58" y2="305.37" stroke="#1457C4" stroke-width="1.1"/>
 <text x="175.45" y="304.48" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">2740</text>
 <text transform="translate(48.08 216.55) rotate(-90)" y="1.19" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">2655</text>

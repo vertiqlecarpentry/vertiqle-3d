@@ -17,7 +17,7 @@
 <rect x="295.92" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="338.44" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <line x1="342.69" y1="307.26" x2="160.33" y2="49.31" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(273.40 209.24) rotate(-125.3)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3343</text>
+<text transform="translate(273.40 209.24) rotate(54.7)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3343</text>
 <line x1="342.69" y1="49.31" x2="160.33" y2="307.26" stroke="#1457C4" stroke-width="1.1"/>
 <text x="198.60" y="48.79" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">4052</text>
 <text x="251.51" y="306.37" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">1930</text>
@@ -83,7 +83,7 @@
 <rect x="665.29" y="49.31" width="4.25" height="253.70" fill="#D3122B" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="669.55" y="49.31" width="4.25" height="253.70" fill="#D3122B" stroke="#4a3a22" stroke-width=".22"/>
 <line x1="441.15" y1="307.26" x2="195.48" y2="49.31" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(347.80 209.24) rotate(-133.6)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3770</text>
+<text transform="translate(347.80 209.24) rotate(46.4)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3770</text>
 <line x1="441.15" y1="49.31" x2="195.48" y2="307.26" stroke="#1457C4" stroke-width="1.1"/>
 <text x="579.76" y="111.88" font-size="6" font-weight="700" fill="#1f3a5f" text-anchor="middle">D1-G8</text>
 <text x="579.76" y="118.28" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">1810 x 1460</text>

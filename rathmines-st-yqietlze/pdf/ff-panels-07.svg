@@ -41,7 +41,7 @@
 <rect x="425.37" y="50.25" width="4.25" height="315.59" fill="#D3122B" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="433.87" y="50.25" width="4.25" height="315.59" fill="#D3122B" stroke="#4a3a22" stroke-width=".22"/>
 <line x1="438.13" y1="370.09" x2="266.63" y2="46.00" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(372.96 246.94) rotate(-117.9)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3881</text>
+<text transform="translate(372.96 246.94) rotate(62.1)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3881</text>
 <line x1="438.13" y1="46.00" x2="266.63" y2="370.09" stroke="#1457C4" stroke-width="1.1"/>
 <text x="138.60" y="220.54" font-size="6" font-weight="700" fill="#1f3a5f" text-anchor="middle">D1-F5</text>
 <text x="138.60" y="226.94" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">1870 x 2460</text>

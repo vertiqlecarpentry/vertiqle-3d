@@ -95,7 +95,7 @@
 <rect x="706.47" y="286.00" width="4.25" height="18.43" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="710.72" y="49.31" width="4.25" height="255.12" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <line x1="563.32" y1="308.68" x2="372.46" y2="49.31" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(490.79 210.12) rotate(-126.3)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3408</text>
+<text transform="translate(490.79 210.12) rotate(53.7)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3408</text>
 <line x1="563.32" y1="49.31" x2="372.46" y2="308.68" stroke="#1457C4" stroke-width="1.1"/>
 <text x="653.09" y="159.13" font-size="6" font-weight="700" fill="#1f3a5f" text-anchor="middle">D1-F9</text>
 <text x="653.09" y="165.53" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">1220 x 2460</text>

@@ -23,7 +23,7 @@
 <rect x="328.41" y="50.25" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="370.93" y="50.25" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <line x1="287.98" y1="303.95" x2="83.04" y2="46.00" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(210.11 205.93) rotate(-128.5)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3487</text>
+<text transform="translate(210.11 205.93) rotate(51.5)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3487</text>
 <line x1="287.98" y1="46.00" x2="83.04" y2="303.95" stroke="#1457C4" stroke-width="1.1"/>
 <text x="210.60" y="303.06" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">3484</text>
 <text transform="translate(48.08 215.13) rotate(-90)" y="1.19" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">2640</text>
@@ -100,7 +100,7 @@
 <rect x="585.24" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="627.76" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <line x1="374.82" y1="307.26" x2="133.87" y2="49.31" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(283.26 209.24) rotate(-133.0)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3735</text>
+<text transform="translate(283.26 209.24) rotate(47.0)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3735</text>
 <line x1="374.82" y1="49.31" x2="133.87" y2="307.26" stroke="#1457C4" stroke-width="1.1"/>
 <text x="131.42" y="48.79" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">1808</text>
 <text x="367.73" y="306.37" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">5594</text>

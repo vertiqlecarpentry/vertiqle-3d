@@ -107,10 +107,10 @@
 <rect x="454.66" y="53.56" width="4.25" height="254.17" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="497.18" y="53.56" width="4.25" height="254.17" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <line x1="329.28" y1="311.98" x2="156.36" y2="49.31" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(263.57 212.17) rotate(-123.4)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3328</text>
+<text transform="translate(263.57 212.17) rotate(56.6)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3328</text>
 <line x1="329.28" y1="49.31" x2="156.36" y2="311.98" stroke="#1457C4" stroke-width="1.1"/>
 <line x1="501.43" y1="311.98" x2="329.28" y2="49.31" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(436.01 212.17) rotate(-123.2)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3324</text>
+<text transform="translate(436.01 212.17) rotate(56.8)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3324</text>
 <line x1="501.43" y1="49.31" x2="329.28" y2="311.98" stroke="#1457C4" stroke-width="1.1"/>
 <text x="273.72" y="48.79" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">4820</text>
 <text x="325.69" y="311.09" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">3720</text>
