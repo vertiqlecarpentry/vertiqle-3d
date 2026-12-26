@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vertiqle Carpentry plans</title>
+<meta name="robots" content="noindex, nofollow, noarchive"><meta name="referrer" content="same-origin"><meta name="theme-color" content="#ffffff">
+<meta name="description" content="Walk through your house plans and the 3D of your frame.">
+<meta property="og:site_name" content="Vertiqle Carpentry"><meta property="og:title" content="Your house plans"><meta property="og:description" content="Every plan and the 3D of your frame, always the latest."><meta property="og:image" content="https://3d.vertiqlecarpentry.com/app/icon-512.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Vertiqle">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<style>
+@font-face{font-family:Montserrat;src:url(montserrat.woff) format("woff");font-weight:100 900;font-display:swap}
+:root{--ink:#101820;--soft:#44505c;--line:#cfd8e2;--sky:#5cc8ff;--sun:#ffc71f;--navy:#0a3fc4;--red:#d6262b;--timber:#e3d2ac;--b:env(safe-area-inset-bottom);--t:env(safe-area-inset-top)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;height:100%}body{font:500 16px/1.45 Montserrat,system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-text-size-adjust:100%;overscroll-behavior-y:none}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}a{color:var(--navy)}
+:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+h1,h2,p{margin:0}h1{font-size:34px;line-height:1;font-weight:900;letter-spacing:-.03em;text-wrap:balance}h2{font-size:26px;line-height:1.1;font-weight:900;letter-spacing:-.02em}
+.ex{position:relative;aspect-ratio:1130/1560}.ex img{position:absolute;display:block;height:auto;pointer-events:none}.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 18px;border:2px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);font-weight:800;text-decoration:none;text-align:center}
+.btn.main{background:var(--ink);color:#fff}#enter{background:var(--red);border-color:var(--red)}.btn:active{transform:translateY(1px)}
+/* the way in */
+#door{min-height:100dvh;display:grid;grid-template-rows:auto 1fr;background:var(--sky)}
+#door .pic{padding:calc(20px + var(--t)) 24px 0;display:grid;justify-items:center;align-content:end;min-height:0}
+#door .pic{position:relative;overflow:hidden}#door .pic:before{content:"";position:absolute;width:min(74vw,340px);aspect-ratio:1;border-radius:50%;background:var(--sun);top:12%;left:50%;transform:translateX(-50%)}#door .ex{width:min(58vw,270px);margin-bottom:-6px}
+#door form{background:#fff;padding:30px 24px calc(24px + var(--b));display:grid;gap:14px;align-content:start}
+#door form>*{width:100%;max-width:420px;margin-inline:auto}
+#door form>a{display:block}#door form img{height:52px;width:auto;display:block;margin:0 auto 6px;object-fit:contain}
+#door label{font-weight:600;margin-bottom:-6px}
+#code{min-height:54px;border:1.5px solid #8292a3;border-radius:6px;padding:0 14px;font-size:20px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff}
+#code::placeholder{text-transform:none;letter-spacing:0;color:#76838f;font-weight:500}
+#say{color:var(--red);font-weight:600}#say:empty{display:none}
+#door .call{text-align:center;line-height:2;color:var(--soft);font-size:15px}
+/* the job */
+#app{height:100dvh;display:grid;grid-template-columns:minmax(0,1fr)}
+#home{overflow-y:auto;overscroll-behavior:contain;min-width:0;padding-bottom:calc(24px + var(--b))}
+.top{position:sticky;top:0;z-index:4;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:calc(8px + var(--t)) 16px 8px;border-bottom:1px solid var(--line)}
+.top img{height:32px;display:block}.top span{display:flex;align-items:center;gap:18px}.top .web{color:var(--navy);font-weight:700;text-decoration:none;padding:10px 0}.top button{min-height:44px;padding:0 4px;border:0;background:none;color:var(--navy);font-weight:700}
+.job{padding:18px 16px 16px}.job p{color:var(--soft);font-size:15px;margin-top:4px}
+#jobs{display:flex;gap:8px;overflow-x:auto;padding:12px 16px 0}
+.pick{flex:none;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:999px;background:#fff;font-weight:700}.pick[aria-pressed=true]{background:var(--ink);color:#fff}
+#house{background:var(--sky);display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);position:relative}
+#house .ex{margin:14px 0 14px 12px}
+#house .lv{transition:opacity .25s,transform .25s}#house .lv.dim{opacity:.3}#house .lv.on{transform:translateY(-4px)}#house .lv.none{display:none}
+#tags{position:relative}
+#tags button{position:absolute;left:0;right:0;transform:translateY(-50%);min-height:50px;padding:4px 8px 4px 12px;text-align:left;border:0;border-radius:14px 0 0 14px;background:none;font-weight:700;line-height:1.2}
+#tags button small{display:block;font-size:13px;font-weight:600;color:#1d3a4d;margin-top:2px}
+#tags button[aria-pressed=true]{background:var(--sun);font-weight:900}
+#three{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;padding:0 16px 16px;background:var(--sky)}#three:empty{display:none}
+#units{display:flex;gap:8px;padding:16px 16px 0}#units .pick{flex:1}
+#list{padding:20px 16px 8px}#list h2{padding-bottom:8px}
+.row{border-top:2px solid var(--ink);padding:4px 0}.row:last-child{border-bottom:2px solid var(--ink)}
+.go{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;width:100%;min-height:62px;padding:8px 2px;border:0;background:none;text-align:left}
+.go b{display:block;font-weight:800;font-size:18px}.go span span{display:block;color:var(--soft);font-size:15px;line-height:1.35}.go svg{width:9px;height:16px;fill:none;stroke:var(--navy);stroke-width:2.4}
+.row.now{background:#e2f4ff;box-shadow:-10px 0 #e2f4ff,10px 0 #e2f4ff}
+.pages{display:flex;flex-wrap:wrap;gap:6px;padding:0 0 12px}.pages button{min-width:44px;min-height:44px;padding:0 13px;border:2px solid var(--line);border-radius:999px;background:#fff;font-weight:700}.pages button.now{background:var(--ink);border-color:var(--ink);color:#fff}
+.empty{color:var(--soft);padding:12px 0}
+/* a plan */
+#sheet{display:none;grid-template-rows:auto minmax(0,1fr);min-width:0;min-height:0;background:#fff}
+#bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px;padding:calc(6px + var(--t)) 8px 6px;border-bottom:1px solid var(--line)}
+#bar button{min-height:44px;border:0;background:none;color:var(--navy);font-weight:700;padding:0 10px}#back{display:flex;align-items:center;gap:8px}#back svg{width:9px;height:16px;fill:none;stroke:currentColor;stroke-width:2.6}
+#name{font-weight:700;font-size:15px;line-height:1.2;text-align:center;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+#stage{position:relative;min-height:0;background:#e8edf4}#stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#wait{position:absolute;inset:0;display:grid;place-items:center;color:var(--soft);text-align:center;padding:24px}
+#app.open #home{display:none}#app.open #sheet{display:grid}
+@media(min-width:960px){#app{grid-template-columns:430px minmax(0,1fr)}#home{border-right:1px solid var(--line)}#app #sheet,#app.open #sheet{display:grid}#app.open #home{display:block}#back{visibility:hidden}
+#door{grid-template:1fr/1.1fr 1fr}#door .pic{align-content:center}#door .ex{width:min(34vw,440px);margin:0}#door .pic:before{width:min(38vw,560px);top:50%;transform:translate(-50%,-50%)}#door form{align-content:center;padding:40px}#door form img{height:64px}}
+/* ask + help */
+dialog{border:0;padding:0;width:100%;max-width:460px;color:inherit;border-radius:10px;margin:auto}dialog::backdrop{background:rgba(31,58,95,.55)}
+dialog>div{padding:22px 20px calc(20px + var(--b));display:grid;gap:14px}dialog p{color:var(--soft)}dialog p b{color:var(--ink)}
+@media(max-width:600px){dialog{max-width:none;margin:auto 0 0;border-radius:12px 12px 0 0}}
+#q{width:100%;min-height:110px;border:1.5px solid #8292a3;border-radius:6px;padding:12px;resize:vertical;font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.quiet{border:0;background:none;min-height:44px;color:var(--soft);font-weight:600}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}@media print{body{display:none!important}}
+</style></head><body>
+<div id="door" hidden><div class="pic"><div class="ex"><img class="lv" data-p="ground" src="img/ground.webp" alt="" style="left:2.3%;top:51.35%;width:95.4%"><img class="lv" data-p="beams" src="img/beams.webp" alt="" style="left:9.47%;top:36.67%;width:84.25%"><img class="lv" data-p="first" src="img/first.webp" alt="" style="left:0.97%;top:15.77%;width:93.36%"><img class="lv" data-p="roof" src="img/roof.webp" alt="" style="left:0.62%;top:0.45%;width:98.23%"></div></div>
+<form id="in"><a href="https://3d.vertiqlecarpentry.com/website/" target="_blank" rel="noopener" aria-label="Vertiqle Carpentry website"><img src="../assets/logo.svg" alt="Vertiqle Carpentry"></a><label for="code">Your plan code</label>
+<input id="code" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="From our message" maxlength="20"><p id="say" role="alert"></p>
+<button class="btn main" id="enter">Open my plans</button><button type="button" class="btn" id="try">Look through a sample house</button>
+<p class="call">No code? Call <a href="tel:0450780364">0450 780 364</a><br><a href="https://3d.vertiqlecarpentry.com/website/" target="_blank" rel="noopener">Our website</a></p></form></div>
+<div id="app" hidden><section id="home" aria-label="Your plans"><div class="top"><a href="https://3d.vertiqlecarpentry.com/website/" target="_blank" rel="noopener" aria-label="Vertiqle Carpentry website"><img src="../assets/logo.svg" alt="Vertiqle Carpentry"></a><span><a class="web" href="https://3d.vertiqlecarpentry.com/website/" target="_blank" rel="noopener">Our website</a><button id="more">Help</button></span></div>
+<div id="jobs" hidden></div><div class="job"><h1 id="jn"></h1><p id="ju"></p></div>
+<div id="house"><div class="ex"><img class="lv" data-p="ground" src="img/ground.webp" alt="" style="left:2.3%;top:51.35%;width:95.4%"><img class="lv" data-p="beams" src="img/beams.webp" alt="" style="left:9.47%;top:36.67%;width:84.25%"><img class="lv" data-p="first" src="img/first.webp" alt="" style="left:0.97%;top:15.77%;width:93.36%"><img class="lv" data-p="roof" src="img/roof.webp" alt="" style="left:0.62%;top:0.45%;width:98.23%"></div><div id="tags" role="group" aria-label="Part of the house"></div></div><div id="three"></div><div id="units" role="group" aria-label="Home" hidden></div><div id="list" aria-live="polite"></div></section>
+<section id="sheet" aria-label="Plan"><div id="bar"><button id="back"><svg viewBox="0 0 9 16" aria-hidden="true"><path d="M8 1 1 8l7 7"/></svg>Plans</button><div id="name"></div><button id="ask">Ask</button></div><div id="stage"><div id="wait">Pick a plan to open it here.</div></div></section></div>
+<dialog id="dask" aria-labelledby="at"><div><h2 id="at">Ask about this plan</h2><p>We will know you mean <b id="aw"></b>.</p><textarea id="q" aria-label="Your question" placeholder="Type your question"></textarea><div class="two"><button class="btn main" id="sms">Send a text</button><button class="btn" id="mail">Send an email</button></div><button class="quiet" data-x>Close</button></div></dialog>
+<dialog id="dhelp" aria-labelledby="ht"><div><h2 id="ht">Help</h2><p><b>Moving around a plan.</b> Drag to move, pinch to zoom, <b>Fit</b> to see it all again.</p><p id="add"><b>Keep it on your phone.</b> Open your browser's share or menu button and pick Add to Home Screen.<span id="mine"></span></p><button class="btn" id="inst" hidden>Add to Home Screen</button><div class="two"><a class="btn" href="tel:0450780364">Call us</a><a class="btn" href="mailto:sunny@vertiqlecarpentry.com">Email us</a></div><button class="btn" id="out"></button><button class="quiet" data-x>Close</button></div></dialog>
+<script src="../assets/lock.js"></script>
+<script>
+{
+const V='6af3e687',$=i=>document.getElementById(i),KEY='vq-app-code',mem={};
+const get=k=>{try{return localStorage.getItem(k)}catch(e){return mem[k]??null}},put=(k,v)=>{mem[k]=v;try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+const SAMPLE={sample:true,jobs:[{name:'Sample house',folder:'sample-plans-fgkhgrcs'}]};
+const CHEV='<svg viewBox="0 0 9 16" aria-hidden="true"><path d="m1 1 7 7-7 7"/></svg>';
+/* the four parts of the house, top to bottom, and where each sits in the picture */
+const PARTS=[['roof','Roof and gutters',15],['first','First floor',37],['beams','Beams and steel',58],['ground','Ground floor',79]];
+const partOf=n=>/^3d\b/i.test(n)?'3d':/parapet|gutter|canop|roof plan/i.test(n)?'roof':/lintel/i.test(n)?(/first/i.test(n)?'first':'ground'):/beam|column|steel|posi/i.test(n)?'beams':/first|upstairs/i.test(n)?'first':/ground|slab/i.test(n)?'ground':'other';
+const SAYS=[[/all in one/i,'Every plan of this floor on one page, with layers to turn on and off'],[/framing/i,'Every wall, window and door opening'],[/lintel/i,'The beams over the windows and doors'],[/column/i,'Where each steel post stands'],[/beam|posi/i,'The beams that carry the floor above'],[/parapet/i,'The low walls around the edge of the roof'],[/gutter/i,'Where the rain water runs off the roof'],[/ply|bracing/i,'The ply sheets that keep the walls stiff'],[/curve/i,'The plates for the curved walls'],[/panel/i,'Each wall drawn on its own, the way it is made']];
+let me=null,code=null,job=null,sheets=[],part=null,unit=null,now=null,fr=null,poll=0,fileId=null,run=0;
+
+/* a code opens one locked file, and only that code can read it */
+const bytes=async c=>new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:new TextEncoder().encode('vertiqle-plans'),iterations:400000},await crypto.subtle.importKey('raw',new TextEncoder().encode(c),'PBKDF2',false,['deriveBits']),384));
+const clean=c=>c.toUpperCase().replace(/[^A-Z0-9]/g,'');
+const read=async c=>{const b=await bytes(clean(c)),id=[...b.slice(0,8)].map(x=>x.toString(16).padStart(2,'0')).join('');
+ const r=await fetch('c/'+id+'.bin?t='+Date.now(),{cache:'no-store'});if(r.status===404)throw Error('none');if(!r.ok)throw Error('net');
+ const d=new Uint8Array(await r.arrayBuffer()),k=await crypto.subtle.importKey('raw',b.slice(16),'AES-GCM',false,['decrypt']);
+ return[JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},k,d.slice(12)))),id]};
+
+const door=t=>{run++;clearInterval(poll);me=null;now=null;drop();$('app').hidden=true;$('app').classList.remove('open');$('door').hidden=false;$('say').textContent=t||'';history.replaceState(null,'',location.pathname);for(const d of document.querySelectorAll('dialog[open]'))d.close()};
+const CLOSED='These plans have been closed. Call us on 0450 780 364.';
+const enter=async(c,again)=>{const b=$('enter');b.disabled=true;b.textContent='Opening';$('say').textContent='';
+ try{const[d,id]=await read(c);code=clean(c).replace(/(.{4})(?=.)/g,'$1-');put(KEY,code);fileId=id;VQL.keep(await VQL.make(c));start(d)}
+ catch(e){const none=e.message!=='net'&&e.name!=='TypeError';if(none&&again)put(KEY,null);door(none?(again?CLOSED:'That code did not open any plans. Check it against our message.'):'The plans did not load. Check your internet and try again.');$('code').value=again&&none?'':c}
+ b.disabled=false;b.textContent='Open my plans'};
+const start=d=>{me=d;$('door').hidden=true;$('app').hidden=false;const J=$('jobs');J.replaceChildren();J.hidden=d.jobs.length<2;
+ d.jobs.forEach((j,i)=>{const b=el('button','pick',j.name);b.onclick=()=>openJob(i);J.append(b)});
+ $('out').textContent=d.sample?'I have a plan code':'Use a different code';$('mine').textContent=d.sample?'':' It asks for your code once more: '+code+'.';
+ clearInterval(poll);if(!d.sample)poll=setInterval(still,60000);openJob(0)};
+/* closed by us: the app shuts, on a phone that has it open too */
+const still=async()=>{if(document.hidden||!fileId)return;try{const r=await fetch('c/'+fileId+'.bin?t='+Date.now(),{cache:'no-store',method:'HEAD'});if(r.status===404&&me&&!me.sample){put(KEY,null);door(CLOSED)}}catch(e){}};
+
+/* the list of plans is read off the job's own live page, so it is always the latest */
+const look=async j=>{const h=await VQL.page(j.folder),m=h.match(/SHEETS=(\[\[[^]*?\]\])/),u=h.match(/Updated ([^<]+)</);
+ return{when:u?u[1]:'',list:m?JSON.parse(m[1]).filter(([k,n])=>me.all||!/elevation|cladding|brick|takeoff|to confirm/i.test(k+' '+n)).map(([k,n])=>{const un=n.match(/,?\s*(?:unit|dwelling|home)\s*(\d+)/i),pg=n.match(/,?\s*(?:page|sheet)\s*(\d+)$/i),pa=n.match(/\s*\b([A-Z]+\d+\w*)\s*(?:to|-|–)\s*([A-Z]+\w*)$/);let base=n.replace(/,?\s*(unit|dwelling|home)\s*\d+/i,'');const p=pg&&!un?+pg[1]:0;if(p)base=base.replace(/,?\s*(page|sheet)\s*\d+$/i,'');if(pa)base=base.replace(pa[0],'');return{k,n,un:un?un[1]:'',p:pa?pa[1]+' to '+pa[2]:p,base,part:partOf(n)}}):[]}};
+const openJob=async i=>{const my=++run;job=me.jobs[i];[...$('jobs').children].forEach((b,x)=>b.setAttribute('aria-pressed',x===i));
+ $('jn').textContent=job.name;$('ju').textContent='Loading the plans';sheets=[];now=null;drop();$('app').classList.remove('open');$('name').textContent='';for(const x of['tags','three','units','list'])$(x).replaceChildren();$('units').hidden=true;$('ask').hidden=true;
+ if(job.link){$('house').hidden=true;$('ju').textContent='Quotation only';const b=el('button','btn main','Open the quotation drawings');b.onclick=()=>plan('quote');$('three').append(b);sheets=[{k:'quote',n:'Quotation drawings',url:job.link}];return}
+ $('house').hidden=false;
+ try{const d=await look(job);if(my!==run)return;sheets=d.list;if(!sheets.length)throw 0;job.when=d.when;$('ju').textContent=(job.place?job.place+'. ':'')+(d.when?'Updated '+d.when:'')}
+ catch(e){if(my!==run)return;$('ju').textContent='';const b=el('button','btn','Load the plans again');b.onclick=()=>openJob(i);$('list').append(el('p','empty','The plans did not load. Check your internet.'),b);$('house').hidden=true;return}
+ const U=[...new Set(sheets.map(s=>s.un).filter(Boolean))].sort();unit=U.length>1?U[0]:null;
+ const P=PARTS.filter(p=>sheets.some(s=>s.part===p[0]));part=(P.find(p=>p[0]==='ground')||P[P.length-1]||['other'])[0];
+ $('three').replaceChildren(...sheets.filter(s=>s.part==='3d').map((s,x)=>{const t=/steel/i.test(s.n)?'Steel in 3D':'House in 3D',b=el('button','btn'+(x?'':' main'),t);b.onclick=()=>plan(s.k);return b}));
+ $('units').hidden=!unit;$('units').replaceChildren(...(unit?U.map(u=>{const b=el('button','pick','Unit '+u);b.onclick=()=>{unit=u;draw()};b.dataset.u=u;return b}):[]));
+ $('tags').replaceChildren(...P.map(([k,n,y])=>{const b=el('button','',n);b.style.top=y+'%';b.dataset.p=k;b.onclick=()=>choose(k);b.append(el('small'));return b}));
+ draw();const h=hash();if(h&&sheets.some(s=>s.k===h))plan(h);else if(matchMedia('(min-width:960px)').matches)plan(sheets[0].k,true)};
+const hash=()=>decodeURIComponent(location.hash.replace(/^#plan=/,''));
+const choose=k=>{part=k;draw()};
+const draw=()=>{for(const g of document.querySelectorAll('#house .lv')){const p=g.dataset.p;g.classList.toggle('none',!sheets.some(s=>s.part===p));g.classList.toggle('on',p===part);g.classList.toggle('dim',p!==part)}
+ const inU=s=>!unit||!s.un||s.un===unit,groups=p=>[...new Set(sheets.filter(s=>s.part===p&&inU(s)).map(s=>s.base))];
+ for(const b of $('tags').children){b.setAttribute('aria-pressed',b.dataset.p===part);const n=groups(b.dataset.p).length;b.lastChild.textContent=n+(n===1?' plan':' plans')}
+ for(const b of $('units').children)b.setAttribute('aria-pressed',b.dataset.u===unit);
+ const L=$('list');L.replaceChildren();const sec=(p,t)=>{const G=groups(p);if(!G.length)return;L.append(el('h2','',t));for(const g of G){const S=sheets.filter(s=>s.part===p&&s.base===g&&inU(s)),r=el('div','row'+(S.some(s=>s.k===now)?' now':'')),b=el('button','go'),w=el('span');
+  let n=g.replace(/^all in one:.*/i,'All in one');if(p==='ground'||p==='first')n=n.replace(/^(ground|first) floor\s+/i,'');n=n.replace(/^panels$/i,'Wall panels');n=n[0].toUpperCase()+n.slice(1);w.append(el('b','',n));const says=SAYS.find(q=>q[0].test(g));if(says)w.append(el('span','',says[1]));b.append(w);b.insertAdjacentHTML('beforeend',CHEV);b.onclick=()=>plan(S[0].k);r.append(b);
+  if(S.length>1){const c=el('div','pages');S.forEach((s,i)=>{const q=el('button',s.k===now?'now':'',String(s.p||i+1));q.setAttribute('aria-label',n+', '+(s.p||'page '+(i+1)));q.onclick=()=>plan(s.k);c.append(q)});r.append(c)}L.append(r)}};
+ sec(part,(PARTS.find(p=>p[0]===part)||[,'Plans'])[1]);if(part!=='other')sec('other','More plans')};
+
+/* one plan, on the job's own live page: it keeps its layers, its panels on a tap and its updates */
+const drop=()=>{if(fr){fr.remove();fr=null}};
+const title=()=>{const s=sheets.find(s=>s.k===now);$('name').textContent=s?s.n.replace(/^ALL IN ONE/,'All in one'):''};
+const dress=()=>{try{const d=fr.contentDocument;if(!d||!d.head)return;const s=d.createElement('style');s.textContent='body>header{display:none!important}';d.head.append(s);fr.contentWindow.dispatchEvent(new Event('resize'));$('wait').hidden=true}catch(e){}};
+const plan=(k,quiet)=>{const s=sheets.find(s=>s.k===k);if(!s)return;now=k;$('ask').hidden=false;title();if(s.part&&!/3d|other/.test(s.part))part=s.part;if(s.un)unit=s.un;if(!job.link)draw();
+ if(!quiet){const was=$('app').classList.contains('open');$('app').classList.add('open');history[was?'replaceState':'pushState']({plan:k},'','#plan='+encodeURIComponent(k))}
+ if(fr&&!fr.ready){fr.src='../'+job.folder+'/#'+k;return}
+ if(fr){try{const w=fr.contentWindow.location;w.replace(w.pathname+w.search+'#'+k);return}catch(e){drop()}}
+ $('wait').textContent='Opening the plan';$('wait').hidden=false;fr=el('iframe');fr.title='Plan';fr.onload=()=>{fr.ready=true;dress()};fr.src=s.url?s.url:'../'+job.folder+'/#'+k;$('stage').append(fr)};
+const inner=()=>{try{return decodeURIComponent(fr.contentWindow.location.hash.slice(1))}catch(e){return''}};
+setInterval(()=>{if(!fr||job.link)return;const h=inner();if(h&&h!==now&&sheets.some(s=>s.k===h)){now=h;const s=sheets.find(s=>s.k===h);if(!/3d|other/.test(s.part))part=s.part;if(s.un)unit=s.un;title();draw();if($('app').classList.contains('open'))history.replaceState({plan:h},'','#plan='+encodeURIComponent(h))}},400);
+const home=()=>{$('app').classList.remove('open');if(innerWidth<960){now=null;drop()}if(!job.link)draw()};
+$('back').onclick=()=>{history.replaceState(null,'',location.pathname);home()};
+addEventListener('popstate',()=>{if(!me)return;const h=hash();if(h&&sheets.some(s=>s.k===h)){if(h!==now)plan(h,true);$('app').classList.add('open')}else home()});
+
+/* a question carries the job and the plan with it */
+const about=()=>{const s=sheets.find(s=>s.k===now),h=job.link?'':inner();return(s?s.n.replace(/^ALL IN ONE/,'All in one'):'the plans')+(h&&s&&h!==now&&/^[A-Z]+\d+$/.test(h)?', panel '+h:'')};
+$('ask').onclick=()=>{$('aw').textContent=about();$('dask').showModal()};
+const text=()=>job.name+', '+about()+':\n'+$('q').value.trim();
+$('sms').onclick=()=>{location.href='sms:0450780364?&body='+encodeURIComponent(text())};
+$('mail').onclick=()=>{location.href='mailto:sunny@vertiqlecarpentry.com?subject='+encodeURIComponent('Question: '+job.name+', '+about())+'&body='+encodeURIComponent($('q').value.trim())};
+$('more').onclick=()=>$('dhelp').showModal();
+for(const b of document.querySelectorAll('[data-x]'))b.onclick=()=>b.closest('dialog').close();
+for(const d of document.querySelectorAll('dialog'))d.onclick=e=>{if(e.target===d)d.close()};
+$('out').onclick=()=>{put(KEY,null);VQL.clear();$('code').value='';door()};
+let ins=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ins=e;$('inst').hidden=false});$('inst').onclick=()=>{ins&&ins.prompt();$('inst').hidden=true};
+if(matchMedia('(display-mode:standalone)').matches||navigator.standalone)$('add').hidden=true;
+
+$('in').onsubmit=e=>{e.preventDefault();const c=$('code').value;if(clean(c).length!==12){$('say').textContent='The code has 12 letters and numbers. Check it against our message.';$('code').focus();return}enter(c)};
+$('try').onclick=()=>start(SAMPLE);
+/* a new job page or a new app loads by itself while the list is showing */
+const fresh=async()=>{if(document.hidden)return;still();if($('app').classList.contains('open')||document.querySelector('dialog[open]')||$('code').value)return;try{const s=(await(await fetch('v.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();if(/^[0-9a-f]{8}$/.test(s)&&s!==V&&sessionStorage.getItem('vq-app-v')!==s){sessionStorage.setItem('vq-app-v',s);location.reload();return}
+ if(me&&job&&!job.link&&job.when){const j=job,d=await look(j);if(j===job&&d.when!==j.when&&d.list.length&&!$('app').classList.contains('open'))openJob(me.jobs.indexOf(j))}}catch(e){}};
+setInterval(fresh,60000);document.addEventListener('visibilitychange',fresh);
+
+const link=location.hash.match(/^#code=([A-Za-z0-9-]+)/),kept=get(KEY);
+if(link){history.replaceState(null,'',location.pathname);enter(link[1])}else if(kept)enter(kept,true);else if(/^#sample/.test(location.hash)){history.replaceState(null,'',location.pathname);start(SAMPLE)}else door();
+if(link||kept)$('door').hidden=false;
+}
+</script></body></html>
