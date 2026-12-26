@@ -372,26 +372,22 @@
 </g>
 <g data-b="P14">
 <text x="725.0" y="443.8" font-size="12.5" fill="#1f3a5f" text-anchor="start" font-weight='700'>P14</text>
-<text x="756.0" y="443.8" font-size="9.2" fill="#14202e" text-anchor="start" font-weight='700'>960 x 3000 + 35 ribbon</text>
+<text x="756.0" y="443.8" font-size="9.2" fill="#14202e" text-anchor="start" font-weight='700'>870 x 3000 + 35 ribbon</text>
 <text x="725.0" y="453.3" font-size="5.8" fill="#4a5868" text-anchor="start">Seen from inside the house</text>
 <rect x="753.29" y="653.94" width="34.68" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width="0.28" />
 <rect x="753.29" y="562.28" width="34.68" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width="0.28" />
 <rect x="792.31" y="653.94" width="34.68" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width="0.28" />
 <rect x="792.31" y="562.28" width="34.68" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width="0.28" />
-<rect x="831.24" y="666.69" width="4.25" height="23.62" fill="#EFE0C4" stroke="#4a3a22" stroke-width="0.28" />
-<rect x="831.24" y="598.00" width="4.25" height="23.62" fill="#EFE0C4" stroke="#4a3a22" stroke-width="0.28" />
-<rect x="831.24" y="529.31" width="4.25" height="23.62" fill="#EFE0C4" stroke="#4a3a22" stroke-width="0.28" />
-<rect x="749.04" y="747.29" width="90.71" height="4.25" fill="#C59A66" stroke="#4a3a22" stroke-width="0.28" />
-<rect x="749.04" y="468.08" width="90.71" height="4.25" fill="#C59A66" stroke="#4a3a22" stroke-width="0.28" />
-<rect x="749.04" y="464.77" width="90.71" height="3.31" fill="#2E9E4F" stroke="#4a3a22" stroke-width="0.28" />
+<rect x="749.04" y="747.29" width="82.20" height="4.25" fill="#C59A66" stroke="#4a3a22" stroke-width="0.28" />
+<rect x="749.04" y="468.08" width="82.20" height="4.25" fill="#C59A66" stroke="#4a3a22" stroke-width="0.28" />
+<rect x="749.04" y="464.77" width="82.20" height="3.31" fill="#2E9E4F" stroke="#4a3a22" stroke-width="0.28" />
 <rect x="749.04" y="472.33" width="4.25" height="274.96" fill="#DDBE90" stroke="#4a3a22" stroke-width="0.28" />
 <rect x="787.97" y="472.33" width="4.35" height="274.96" fill="#DDBE90" stroke="#4a3a22" stroke-width="0.28" />
 <rect x="826.99" y="472.33" width="4.25" height="274.96" fill="#DDBE90" stroke="#4a3a22" stroke-width="0.28" />
-<rect x="835.50" y="472.33" width="4.25" height="274.96" fill="#DDBE90" stroke="#4a3a22" stroke-width="0.28" />
-<text x="794.4" y="750.8" font-size="3.9" fill="#14202e" text-anchor="middle" font-weight='700'>960</text>
+<text x="790.1" y="750.8" font-size="3.9" fill="#14202e" text-anchor="middle" font-weight='700'>870</text>
 <text x="752.6" y="659.3" font-size="3.9" fill="#14202e" text-anchor="middle" font-weight='700' transform='rotate(-90 752.6 659.3)'>2910</text>
-<text x="794.4" y="471.6" font-size="3.9" fill="#14202e" text-anchor="middle" font-weight='700'>960</text>
-<text x="794.4" y="467.8" font-size="3.9" fill="#14202e" text-anchor="middle" font-weight='700'>960</text>
+<text x="790.1" y="471.6" font-size="3.9" fill="#14202e" text-anchor="middle" font-weight='700'>870</text>
+<text x="790.1" y="467.8" font-size="3.9" fill="#14202e" text-anchor="middle" font-weight='700'>870</text>
 <text x="770.6" y="652.7" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>367</text>
 <text x="770.6" y="561.1" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>367</text>
 <text x="809.7" y="652.7" font-size="3.4" fill="#5b4a2a" text-anchor="middle" font-weight='700'>367</text>
@@ -402,48 +398,38 @@
 <text x="789.8" y="762.0" font-size="5" fill="#14202e" text-anchor="end" transform='rotate(-90 789.8 762.0)'>412</text>
 <path d="M826.99 752.5V755.5L826.99 760.5" fill="none" stroke="#333" stroke-width=".3"/>
 <text x="828.8" y="762.0" font-size="5" fill="#14202e" text-anchor="end" transform='rotate(-90 828.8 762.0)'>825</text>
-<path d="M835.50 752.5V755.5L835.50 760.5" fill="none" stroke="#333" stroke-width=".3"/>
-<text x="837.3" y="762.0" font-size="5" fill="#14202e" text-anchor="end" transform='rotate(-90 837.3 762.0)'>915</text>
-<path d="M749.0 782.5427380952382H839.7M749.0 779.5427380952382v6M839.7 779.5427380952382v6" stroke="#D3122B" stroke-width=".7" fill="none"/>
-<text x="794.4" y="780.1" font-size="7" fill="#D3122B" text-anchor="middle" font-weight='700'>960</text>
+<path d="M749.0 782.5427380952382H831.2M749.0 779.5427380952382v6M831.2 779.5427380952382v6" stroke="#D3122B" stroke-width=".7" fill="none"/>
+<text x="790.1" y="780.1" font-size="7" fill="#D3122B" text-anchor="middle" font-weight='700'>870</text>
 <path d="M740.0 751.5V464.8M737.0 751.5h6M737.0 464.8h6" stroke="#1f3a5f" stroke-width=".7" fill="none"/>
 <text x="738.0" y="608.2" font-size="7" fill="#1f3a5f" text-anchor="middle" font-weight='700' transform='rotate(-90 738.0 608.2)'>3035</text>
 <text x="750.0" y="462.4" font-size="6.4" fill="#0B4F86" text-anchor="start" font-weight='700'>◀ C1</text>
-<text x="838.7" y="462.4" font-size="6.4" fill="#0B4F86" text-anchor="end" font-weight='700' data-p="P16">P16 ▶</text>
+<text x="830.2" y="462.4" font-size="6.4" fill="#0B4F86" text-anchor="end" font-weight='700' data-p="P16">P16 ▶</text>
 <rect x="907.0" y="464.8" width="130" height="9.4" fill="#1f3a5f"/>
 <text x="910.0" y="471.5" font-size="5.8" fill="#fff" text-anchor="start" font-weight='700'>Cut list</text>
 <text x="1009.0" y="471.5" font-size="5.8" fill="#fff" text-anchor="end" font-weight='700'>Length</text>
 <text x="1034.0" y="471.5" font-size="5.8" fill="#fff" text-anchor="end" font-weight='700'>No.</text>
 <rect x="907.0" y="474.2" width="130" height="8.1" fill="#fff" stroke="#d5dce6" stroke-width=".25"/>
 <text x="910.0" y="480.2" font-size="5.3" fill="#14202e" text-anchor="start">Bottom plate 90x45</text>
-<text x="1009.0" y="480.2" font-size="5.6" fill="#14202e" text-anchor="end">960</text>
+<text x="1009.0" y="480.2" font-size="5.6" fill="#14202e" text-anchor="end">870</text>
 <text x="1034.0" y="480.2" font-size="5.6" fill="#14202e" text-anchor="end" font-weight='700'>1</text>
 <rect x="907.0" y="482.3" width="130" height="8.1" fill="#F1F4F8" stroke="#d5dce6" stroke-width=".25"/>
-<text x="910.0" y="488.3" font-size="5.3" fill="#14202e" text-anchor="start">Corner stud</text>
+<text x="910.0" y="488.3" font-size="5.3" fill="#14202e" text-anchor="start">End stud</text>
 <text x="1009.0" y="488.3" font-size="5.6" fill="#14202e" text-anchor="end">2910</text>
 <text x="1034.0" y="488.3" font-size="5.6" fill="#14202e" text-anchor="end" font-weight='700'>2</text>
 <rect x="907.0" y="490.4" width="130" height="8.1" fill="#fff" stroke="#d5dce6" stroke-width=".25"/>
-<text x="910.0" y="496.4" font-size="5.3" fill="#14202e" text-anchor="start">End stud</text>
-<text x="1009.0" y="496.4" font-size="5.6" fill="#14202e" text-anchor="end">2910</text>
-<text x="1034.0" y="496.4" font-size="5.6" fill="#14202e" text-anchor="end" font-weight='700'>1</text>
+<text x="910.0" y="496.4" font-size="5.3" fill="#14202e" text-anchor="start">Nogging 70x35</text>
+<text x="1009.0" y="496.4" font-size="5.6" fill="#14202e" text-anchor="end">367</text>
+<text x="1034.0" y="496.4" font-size="5.6" fill="#14202e" text-anchor="end" font-weight='700'>4</text>
 <rect x="907.0" y="498.5" width="130" height="8.1" fill="#F1F4F8" stroke="#d5dce6" stroke-width=".25"/>
-<text x="910.0" y="504.5" font-size="5.3" fill="#14202e" text-anchor="start">Junction block 90x45</text>
-<text x="1009.0" y="504.5" font-size="5.6" fill="#14202e" text-anchor="end">250</text>
-<text x="1034.0" y="504.5" font-size="5.6" fill="#14202e" text-anchor="end" font-weight='700'>3</text>
+<text x="910.0" y="504.5" font-size="5.3" fill="#14202e" text-anchor="start">Ribbon plate 90x35</text>
+<text x="1009.0" y="504.5" font-size="5.6" fill="#14202e" text-anchor="end">870</text>
+<text x="1034.0" y="504.5" font-size="5.6" fill="#14202e" text-anchor="end" font-weight='700'>1</text>
 <rect x="907.0" y="506.6" width="130" height="8.1" fill="#fff" stroke="#d5dce6" stroke-width=".25"/>
-<text x="910.0" y="512.6" font-size="5.3" fill="#14202e" text-anchor="start">Nogging 70x35</text>
-<text x="1009.0" y="512.6" font-size="5.6" fill="#14202e" text-anchor="end">367</text>
-<text x="1034.0" y="512.6" font-size="5.6" fill="#14202e" text-anchor="end" font-weight='700'>4</text>
+<text x="910.0" y="512.6" font-size="5.3" fill="#14202e" text-anchor="start">Stud 90x45</text>
+<text x="1009.0" y="512.6" font-size="5.6" fill="#14202e" text-anchor="end">2910</text>
+<text x="1034.0" y="512.6" font-size="5.6" fill="#14202e" text-anchor="end" font-weight='700'>1</text>
 <rect x="907.0" y="514.7" width="130" height="8.1" fill="#F1F4F8" stroke="#d5dce6" stroke-width=".25"/>
-<text x="910.0" y="520.7" font-size="5.3" fill="#14202e" text-anchor="start">Ribbon plate 90x35</text>
-<text x="1009.0" y="520.7" font-size="5.6" fill="#14202e" text-anchor="end">960</text>
+<text x="910.0" y="520.7" font-size="5.3" fill="#14202e" text-anchor="start">Top plate 90x45</text>
+<text x="1009.0" y="520.7" font-size="5.6" fill="#14202e" text-anchor="end">870</text>
 <text x="1034.0" y="520.7" font-size="5.6" fill="#14202e" text-anchor="end" font-weight='700'>1</text>
-<rect x="907.0" y="522.8" width="130" height="8.1" fill="#fff" stroke="#d5dce6" stroke-width=".25"/>
-<text x="910.0" y="528.8" font-size="5.3" fill="#14202e" text-anchor="start">Stud 90x45</text>
-<text x="1009.0" y="528.8" font-size="5.6" fill="#14202e" text-anchor="end">2910</text>
-<text x="1034.0" y="528.8" font-size="5.6" fill="#14202e" text-anchor="end" font-weight='700'>1</text>
-<rect x="907.0" y="530.9" width="130" height="8.1" fill="#F1F4F8" stroke="#d5dce6" stroke-width=".25"/>
-<text x="910.0" y="536.9" font-size="5.3" fill="#14202e" text-anchor="start">Top plate 90x45</text>
-<text x="1009.0" y="536.9" font-size="5.6" fill="#14202e" text-anchor="end">960</text>
-<text x="1034.0" y="536.9" font-size="5.6" fill="#14202e" text-anchor="end" font-weight='700'>1</text>
 </g></svg>
