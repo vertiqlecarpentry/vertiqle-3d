@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1190.55" height="841.89" viewBox="0 0 1190.55 841.89" font-family="Helvetica,Arial,'Liberation Sans',sans-serif"><rect width="1190.55" height="841.89" fill="#fff"/>
 <text x="34" y="40" font-size="11" fill="#000" font-weight="700" xml:space="preserve">VERTIQLE CARPENTRY  ·  sunny@vertiqlecarpentry.com  ·  0450 780 364</text>
-<text x="34" y="60" font-size="9" fill="#000" xml:space="preserve">253 Rathmines Street, Fairfield VIC 3078  ·  GROUND FLOOR WALL PANELS  ·  Dwelling 1  ·  P35  ·  1:30 at A3  ·  Sheet 12 of 23</text>
+<text x="34" y="60" font-size="9" fill="#000" xml:space="preserve">253 Rathmines Street, Fairfield VIC 3078  ·  GROUND FLOOR WALL PANELS  ·  Dwelling 1  ·  P35 to P82  ·  1:30 at A3  ·  Sheet 12 of 31</text>
 <g data-b="P35" transform="translate(26.00 78.00)"><text x="2" y="14" font-size="13" font-weight="700" fill="#1f3a5f">P35</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">910 x 2730 + 35 ribbon</text>
 <text x="2" y="24" font-size="5.2" fill="#4a5562">Seen from inside the house</text>
 <rect x="58.76" y="176.63" width="30.24" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
@@ -37,6 +37,7 @@
 <path d="M46.00 340.26H131.98M46.00 337.26v6M131.98 337.26v6" stroke="#D3122B" stroke-width=".5" fill="none"/><text x="88.99" y="338.26" font-size="6.4" font-weight="700" fill="#D3122B" text-anchor="middle">910</text>
 <path d="M34.00 307.26V46.00M31.00 307.26h6M31.00 46.00h6" stroke="#1f3a5f" stroke-width=".5" fill="none"/><text transform="translate(31.00 176.63) rotate(-90)" font-size="6.4" font-weight="700" fill="#1f3a5f" text-anchor="middle">2765</text>
 <g data-p="P27"><text x="46.00" y="43.00" font-size="5.6" font-weight="700" fill="#0B4F86" text-anchor="start">◀ P27</text></g>
+<g data-p="P91"><text x="131.98" y="43.00" font-size="5.6" font-weight="700" fill="#0B4F86" text-anchor="end">P91 ▶</text></g>
 <rect x="258.43" y="30.00" width="196" height="9" fill="#1f3a5f"/><text x="262.43" y="36.40" font-size="5" font-weight="700" fill="#fff">Cut list</text><text x="414.43" y="36.40" font-size="5" font-weight="700" fill="#fff" text-anchor="end">Length</text><text x="450.43" y="36.40" font-size="5" font-weight="700" fill="#fff" text-anchor="end">No.</text>
 <rect x="258.43" y="39.00" width="196" height="7.2" fill="#fff"/><text x="262.43" y="44.20" font-size="4.6" fill="#14202e">Bottom plate 90x45</text><text x="414.43" y="44.20" font-size="4.6" fill="#14202e" text-anchor="end">910</text><text x="450.43" y="44.20" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
 <rect x="258.43" y="46.20" width="196" height="7.2" fill="#F1F4F8"/><text x="262.43" y="51.40" font-size="4.6" fill="#14202e">D1-G10 stud 90x45</text><text x="414.43" y="51.40" font-size="4.6" fill="#14202e" text-anchor="end">2640</text><text x="450.43" y="51.40" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">2</text>
@@ -47,4 +48,100 @@
 <rect x="258.43" y="82.20" width="196" height="7.2" fill="#fff"/><text x="262.43" y="87.40" font-size="4.6" fill="#14202e">Ribbon plate 90x35</text><text x="414.43" y="87.40" font-size="4.6" fill="#14202e" text-anchor="end">2010</text><text x="450.43" y="87.40" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
 <rect x="258.43" y="89.40" width="196" height="7.2" fill="#F1F4F8"/><text x="262.43" y="94.60" font-size="4.6" fill="#14202e">Stud 90x45</text><text x="414.43" y="94.60" font-size="4.6" fill="#14202e" text-anchor="end">2640</text><text x="450.43" y="94.60" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
 <rect x="258.43" y="96.60" width="196" height="7.2" fill="#fff"/><text x="262.43" y="101.80" font-size="4.6" fill="#14202e">Top plate 90x45</text><text x="414.43" y="101.80" font-size="4.6" fill="#14202e" text-anchor="end">910</text><text x="450.43" y="101.80" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text></g>
+<g data-b="P67" transform="translate(496.43 78.00)"><text x="2" y="14" font-size="13" font-weight="700" fill="#1f3a5f">P67</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">790 x 2730 + 35 ribbon</text>
+<text x="2" y="24" font-size="5.2" fill="#4a5562">Seen from the front of the plan</text>
+<rect x="50.25" y="176.63" width="30.94" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="85.45" y="238.52" width="30.94" height="4.25" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="85.45" y="176.16" width="30.94" height="4.25" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="85.45" y="113.80" width="30.94" height="4.25" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="46.00" y="303.01" width="74.65" height="4.25" fill="#C59A66" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="46.00" y="49.31" width="74.65" height="4.25" fill="#C59A66" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="46.00" y="46.00" width="74.65" height="3.31" fill="#2E9E4F" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="46.00" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="81.20" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="116.39" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
+<text x="83.32" y="306.37" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">790</text>
+<text transform="translate(48.08 218.44) rotate(-90)" y="1.19" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">2640</text>
+<text x="83.32" y="52.57" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">790</text>
+<text x="83.32" y="48.79" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">790</text>
+<text x="65.75" y="175.36" font-size="2.9" font-weight="700" text-anchor="middle" fill="#111">328</text>
+<text x="100.90" y="237.72" font-size="2.9" font-weight="700" text-anchor="middle" fill="#111">328</text>
+<text x="100.90" y="175.36" font-size="2.9" font-weight="700" text-anchor="middle" fill="#111">328</text>
+<text x="100.90" y="113.00" font-size="2.9" font-weight="700" text-anchor="middle" fill="#111">328</text>
+<path d="M46.00 307.26V310.26L46.00 314.26" stroke="#333" stroke-width=".25" fill="none"/>
+<text transform="translate(47.60 315.76) rotate(-90)" font-size="4.4" fill="#14202e" text-anchor="end">0</text>
+<path d="M81.20 307.26V310.26L81.20 314.26" stroke="#333" stroke-width=".25" fill="none"/>
+<text transform="translate(82.80 315.76) rotate(-90)" font-size="4.4" fill="#14202e" text-anchor="end">372</text>
+<path d="M116.39 307.26V310.26L116.39 314.26" stroke="#333" stroke-width=".25" fill="none"/>
+<text transform="translate(117.99 315.76) rotate(-90)" font-size="4.4" fill="#14202e" text-anchor="end">745</text>
+<path d="M46.00 340.26H120.65M46.00 337.26v6M120.65 337.26v6" stroke="#D3122B" stroke-width=".5" fill="none"/><text x="83.32" y="338.26" font-size="6.4" font-weight="700" fill="#D3122B" text-anchor="middle">790</text>
+<path d="M34.00 307.26V46.00M31.00 307.26h6M31.00 46.00h6" stroke="#1f3a5f" stroke-width=".5" fill="none"/><text transform="translate(31.00 176.63) rotate(-90)" font-size="6.4" font-weight="700" fill="#1f3a5f" text-anchor="middle">2765</text>
+<g data-p="P03"><text x="46.00" y="43.00" font-size="5.6" font-weight="700" fill="#0B4F86" text-anchor="start">◀ P03</text></g>
+<g data-p="P68"><text x="120.65" y="43.00" font-size="5.6" font-weight="700" fill="#0B4F86" text-anchor="end">P68 ▶</text></g>
+<rect x="134.65" y="30.00" width="196" height="9" fill="#1f3a5f"/><text x="138.65" y="36.40" font-size="5" font-weight="700" fill="#fff">Cut list</text><text x="290.65" y="36.40" font-size="5" font-weight="700" fill="#fff" text-anchor="end">Length</text><text x="326.65" y="36.40" font-size="5" font-weight="700" fill="#fff" text-anchor="end">No.</text>
+<rect x="134.65" y="39.00" width="196" height="7.2" fill="#fff"/><text x="138.65" y="44.20" font-size="4.6" fill="#14202e">Bottom plate 90x45</text><text x="290.65" y="44.20" font-size="4.6" fill="#14202e" text-anchor="end">790</text><text x="326.65" y="44.20" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
+<rect x="134.65" y="46.20" width="196" height="7.2" fill="#F1F4F8"/><text x="138.65" y="51.40" font-size="4.6" fill="#14202e">End stud 90x45</text><text x="290.65" y="51.40" font-size="4.6" fill="#14202e" text-anchor="end">2640</text><text x="326.65" y="51.40" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">2</text>
+<rect x="134.65" y="53.40" width="196" height="7.2" fill="#fff"/><text x="138.65" y="58.60" font-size="4.6" fill="#14202e">Junction nogging 90x45</text><text x="290.65" y="58.60" font-size="4.6" fill="#14202e" text-anchor="end">328</text><text x="326.65" y="58.60" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">3</text>
+<rect x="134.65" y="60.60" width="196" height="7.2" fill="#F1F4F8"/><text x="138.65" y="65.80" font-size="4.6" fill="#14202e">Nogging 70x35</text><text x="290.65" y="65.80" font-size="4.6" fill="#14202e" text-anchor="end">328</text><text x="326.65" y="65.80" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
+<rect x="134.65" y="67.80" width="196" height="7.2" fill="#fff"/><text x="138.65" y="73.00" font-size="4.6" fill="#14202e">Ribbon plate 90x35</text><text x="290.65" y="73.00" font-size="4.6" fill="#14202e" text-anchor="end">790</text><text x="326.65" y="73.00" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
+<rect x="134.65" y="75.00" width="196" height="7.2" fill="#F1F4F8"/><text x="138.65" y="80.20" font-size="4.6" fill="#14202e">Stud 90x45</text><text x="290.65" y="80.20" font-size="4.6" fill="#14202e" text-anchor="end">2640</text><text x="326.65" y="80.20" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
+<rect x="134.65" y="82.20" width="196" height="7.2" fill="#fff"/><text x="138.65" y="87.40" font-size="4.6" fill="#14202e">Top plate 90x45</text><text x="290.65" y="87.40" font-size="4.6" fill="#14202e" text-anchor="end">790</text><text x="326.65" y="87.40" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text></g>
+<g data-b="P68" transform="translate(843.07 78.00)"><text x="2" y="14" font-size="13" font-weight="700" fill="#1f3a5f">P68</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">390 x 2730 + 35 ribbon</text>
+<text x="2" y="24" font-size="5.2" fill="#4a5562">Seen from the street side</text>
+<rect x="50.25" y="176.63" width="28.35" height="3.31" fill="#EFE0C4" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="46.00" y="303.01" width="36.85" height="4.25" fill="#C59A66" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="46.00" y="49.31" width="36.85" height="4.25" fill="#C59A66" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="46.00" y="46.00" width="36.85" height="3.31" fill="#2E9E4F" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="46.00" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="78.60" y="53.56" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
+<text x="64.43" y="306.37" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">390</text>
+<text transform="translate(48.08 218.44) rotate(-90)" y="1.19" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">2640</text>
+<text x="64.43" y="52.57" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">390</text>
+<text x="64.43" y="48.79" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">390</text>
+<text x="64.43" y="175.36" font-size="2.9" font-weight="700" text-anchor="middle" fill="#111">300</text>
+<path d="M46.00 307.26V310.26L46.00 314.26" stroke="#333" stroke-width=".25" fill="none"/>
+<text transform="translate(47.60 315.76) rotate(-90)" font-size="4.4" fill="#14202e" text-anchor="end">0</text>
+<path d="M78.60 307.26V310.26L78.60 314.26" stroke="#333" stroke-width=".25" fill="none"/>
+<text transform="translate(80.20 315.76) rotate(-90)" font-size="4.4" fill="#14202e" text-anchor="end">345</text>
+<path d="M46.00 340.26H82.85M46.00 337.26v6M82.85 337.26v6" stroke="#D3122B" stroke-width=".5" fill="none"/><text x="64.43" y="338.26" font-size="6.4" font-weight="700" fill="#D3122B" text-anchor="middle">390</text>
+<path d="M34.00 307.26V46.00M31.00 307.26h6M31.00 46.00h6" stroke="#1f3a5f" stroke-width=".5" fill="none"/><text transform="translate(31.00 176.63) rotate(-90)" font-size="6.4" font-weight="700" fill="#1f3a5f" text-anchor="middle">2765</text>
+<g data-p="P67"><text x="46.00" y="43.00" font-size="5.6" font-weight="700" fill="#0B4F86" text-anchor="start">◀ P67</text></g>
+<g data-p="P05"><text x="82.85" y="43.00" font-size="5.6" font-weight="700" fill="#0B4F86" text-anchor="end">P05 ▶</text></g>
+<rect x="96.85" y="30.00" width="196" height="9" fill="#1f3a5f"/><text x="100.85" y="36.40" font-size="5" font-weight="700" fill="#fff">Cut list</text><text x="252.85" y="36.40" font-size="5" font-weight="700" fill="#fff" text-anchor="end">Length</text><text x="288.85" y="36.40" font-size="5" font-weight="700" fill="#fff" text-anchor="end">No.</text>
+<rect x="96.85" y="39.00" width="196" height="7.2" fill="#fff"/><text x="100.85" y="44.20" font-size="4.6" fill="#14202e">Bottom plate 90x45</text><text x="252.85" y="44.20" font-size="4.6" fill="#14202e" text-anchor="end">390</text><text x="288.85" y="44.20" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
+<rect x="96.85" y="46.20" width="196" height="7.2" fill="#F1F4F8"/><text x="100.85" y="51.40" font-size="4.6" fill="#14202e">End stud 90x45</text><text x="252.85" y="51.40" font-size="4.6" fill="#14202e" text-anchor="end">2640</text><text x="288.85" y="51.40" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">2</text>
+<rect x="96.85" y="53.40" width="196" height="7.2" fill="#fff"/><text x="100.85" y="58.60" font-size="4.6" fill="#14202e">Nogging 70x35</text><text x="252.85" y="58.60" font-size="4.6" fill="#14202e" text-anchor="end">300</text><text x="288.85" y="58.60" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
+<rect x="96.85" y="60.60" width="196" height="7.2" fill="#F1F4F8"/><text x="100.85" y="65.80" font-size="4.6" fill="#14202e">Ribbon plate 90x35</text><text x="252.85" y="65.80" font-size="4.6" fill="#14202e" text-anchor="end">390</text><text x="288.85" y="65.80" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text>
+<rect x="96.85" y="67.80" width="196" height="7.2" fill="#fff"/><text x="100.85" y="73.00" font-size="4.6" fill="#14202e">Top plate 90x45</text><text x="252.85" y="73.00" font-size="4.6" fill="#14202e" text-anchor="end">390</text><text x="288.85" y="73.00" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text></g>
+<g data-b="P81" transform="translate(26.00 434.26)"><text x="2" y="14" font-size="13" font-weight="700" fill="#1f3a5f">P81</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">2700 x 2730 + 35 ribbon</text>
+<text x="2" y="24" font-size="5.2" fill="#4a5562">Seen from inside the house</text>
+<rect x="46.00" y="46.00" width="263.62" height="3.31" fill="#2E9E4F" stroke="#4a3a22" stroke-width=".22"/>
+<text x="173.56" y="171.88" font-size="6" font-weight="700" fill="#1f3a5f" text-anchor="middle">D1-G1</text>
+<text x="173.56" y="178.28" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">2700 x 2730</text>
+<text x="173.56" y="184.68" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">head 2730</text>
+<text x="177.81" y="48.79" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">2790</text>
+<path d="M46.00 340.26H301.12M46.00 337.26v6M301.12 337.26v6" stroke="#D3122B" stroke-width=".5" fill="none"/><text x="173.56" y="338.26" font-size="6.4" font-weight="700" fill="#D3122B" text-anchor="middle">2700</text>
+<path d="M34.00 307.26V46.00M31.00 307.26h6M31.00 46.00h6" stroke="#1f3a5f" stroke-width=".5" fill="none"/><text transform="translate(31.00 176.63) rotate(-90)" font-size="6.4" font-weight="700" fill="#1f3a5f" text-anchor="middle">2765</text>
+<g data-p="P06"><text x="46.00" y="43.00" font-size="5.6" font-weight="700" fill="#0B4F86" text-anchor="start">◀ P06</text></g>
+<rect x="323.62" y="30.00" width="196" height="9" fill="#1f3a5f"/><text x="327.62" y="36.40" font-size="5" font-weight="700" fill="#fff">Cut list</text><text x="479.62" y="36.40" font-size="5" font-weight="700" fill="#fff" text-anchor="end">Length</text><text x="515.62" y="36.40" font-size="5" font-weight="700" fill="#fff" text-anchor="end">No.</text>
+<rect x="323.62" y="39.00" width="196" height="7.2" fill="#fff"/><text x="327.62" y="44.20" font-size="4.6" fill="#14202e">Ribbon plate 90x35</text><text x="479.62" y="44.20" font-size="4.6" fill="#14202e" text-anchor="end">2790</text><text x="515.62" y="44.20" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text></g>
+<g data-b="P82" transform="translate(561.62 434.26)"><text x="2" y="14" font-size="13" font-weight="700" fill="#1f3a5f">P82</text><text x="38" y="14" font-size="8" font-weight="700" fill="#14202e">1350 x 2730 + 35 ribbon</text>
+<text x="2" y="24" font-size="5.2" fill="#4a5562">Seen from inside the house</text>
+<rect x="46.00" y="46.00" width="144.57" height="3.31" fill="#2E9E4F" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="54.50" y="49.31" width="4.25" height="257.95" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
+<rect x="177.81" y="49.31" width="4.25" height="257.95" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
+<text x="118.28" y="171.88" font-size="6" font-weight="700" fill="#1f3a5f" text-anchor="middle">D1-G3</text>
+<text x="118.28" y="178.28" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">1260 x 2730</text>
+<text x="118.28" y="184.68" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">head 2730</text>
+<text x="118.28" y="48.79" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">1530</text>
+<text transform="translate(56.58 218.44) rotate(-90)" y="1.19" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">2730</text>
+<path d="M54.50 307.26V310.26L54.50 314.26" stroke="#333" stroke-width=".25" fill="none"/>
+<text transform="translate(56.10 315.76) rotate(-90)" font-size="4.4" fill="#14202e" text-anchor="end">0</text>
+<path d="M177.81 307.26V310.26L177.81 314.26" stroke="#333" stroke-width=".25" fill="none"/>
+<text transform="translate(179.41 315.76) rotate(-90)" font-size="4.4" fill="#14202e" text-anchor="end">1305</text>
+<path d="M54.50 340.26H182.06M54.50 337.26v6M182.06 337.26v6" stroke="#D3122B" stroke-width=".5" fill="none"/><text x="118.28" y="338.26" font-size="6.4" font-weight="700" fill="#D3122B" text-anchor="middle">1350</text>
+<path d="M34.00 307.26V46.00M31.00 307.26h6M31.00 46.00h6" stroke="#1f3a5f" stroke-width=".5" fill="none"/><text transform="translate(31.00 176.63) rotate(-90)" font-size="6.4" font-weight="700" fill="#1f3a5f" text-anchor="middle">2765</text>
+<rect x="204.57" y="30.00" width="196" height="9" fill="#1f3a5f"/><text x="208.57" y="36.40" font-size="5" font-weight="700" fill="#fff">Cut list</text><text x="360.57" y="36.40" font-size="5" font-weight="700" fill="#fff" text-anchor="end">Length</text><text x="396.57" y="36.40" font-size="5" font-weight="700" fill="#fff" text-anchor="end">No.</text>
+<rect x="204.57" y="39.00" width="196" height="7.2" fill="#fff"/><text x="208.57" y="44.20" font-size="4.6" fill="#14202e">D1-G3 stud 90x45</text><text x="360.57" y="44.20" font-size="4.6" fill="#14202e" text-anchor="end">2730</text><text x="396.57" y="44.20" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">2</text>
+<rect x="204.57" y="46.20" width="196" height="7.2" fill="#F1F4F8"/><text x="208.57" y="51.40" font-size="4.6" fill="#14202e">Ribbon plate 90x35</text><text x="360.57" y="51.40" font-size="4.6" fill="#14202e" text-anchor="end">1530</text><text x="396.57" y="51.40" font-size="4.6" font-weight="700" fill="#14202e" text-anchor="end">1</text></g>
 </svg>

@@ -98,9 +98,9 @@
 <line x1="545.22" y1="331.07" x2="526.72" y2="331.07" stroke="#C2185B" stroke-width=".7" marker-end="url(#ar)"/>
 <text x="89.48" y="541.85" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P12 2555 high (50 step down)</text>
 <line x1="89.48" y1="544.90" x2="133.28" y2="565.64" stroke="#C2185B" stroke-width=".7" marker-end="url(#ar)"/>
-<text x="73.75" y="516.53" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P13, P14, P33, P34 2780 high + 35</text>
-<text x="73.75" y="524.09" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">ribbon (50 step down)</text>
+<text x="73.75" y="516.53" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P13, P14, P33, P34, P88, P90 2780</text>
+<text x="73.75" y="524.09" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">high + 35 ribbon (50 step down)</text>
 <line x1="134.88" y1="527.13" x2="150.28" y2="562.38" stroke="#C2185B" stroke-width=".7" marker-end="url(#ar)"/>
-<text x="172.83" y="151.43" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P36, P37, P51, P52 2780 high + 35</text>
-<text x="172.83" y="158.98" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">ribbon (50 step down)</text>
+<text x="172.83" y="151.43" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P36, P37, P51, P52, P69, P70 2780</text>
+<text x="172.83" y="158.98" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">high + 35 ribbon (50 step down)</text>
 <line x1="172.83" y1="162.03" x2="172.83" y2="197.28" stroke="#C2185B" stroke-width=".7" marker-end="url(#ar)"/></svg>

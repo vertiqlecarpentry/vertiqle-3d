@@ -2,10 +2,10 @@
 <line x1="574.20" y1="659.18" x2="574.20" y2="656.35" stroke="#D3122B" stroke-width="0.45" />
 <line x1="596.60" y1="659.18" x2="596.60" y2="656.35" stroke="#D3122B" stroke-width="0.45" />
 <text x="585.40" y="662.36" font-size="4.2" fill="#D3122B" text-anchor="middle" xml:space="preserve">790</text>
-<line x1="568.82" y1="513.20" x2="595.46" y2="513.20" stroke="#D3122B" stroke-width="0.45" />
-<line x1="568.82" y1="514.61" x2="568.82" y2="511.78" stroke="#D3122B" stroke-width="0.45" />
-<line x1="595.46" y1="514.61" x2="595.46" y2="511.78" stroke="#D3122B" stroke-width="0.45" />
-<text x="582.14" y="512.00" font-size="4.2" fill="#D3122B" text-anchor="middle" xml:space="preserve">940</text>
+<line x1="568.82" y1="529.92" x2="595.46" y2="529.92" stroke="#D3122B" stroke-width="0.45" />
+<line x1="568.82" y1="531.34" x2="568.82" y2="528.50" stroke="#D3122B" stroke-width="0.45" />
+<line x1="595.46" y1="531.34" x2="595.46" y2="528.50" stroke="#D3122B" stroke-width="0.45" />
+<text x="582.14" y="534.52" font-size="4.2" fill="#D3122B" text-anchor="middle" xml:space="preserve">940</text>
 <line x1="314.83" y1="587.18" x2="314.83" y2="558.55" stroke="#D3122B" stroke-width="0.45" />
 <line x1="313.42" y1="587.18" x2="316.25" y2="587.18" stroke="#D3122B" stroke-width="0.45" />
 <line x1="313.42" y1="558.55" x2="316.25" y2="558.55" stroke="#D3122B" stroke-width="0.45" />
@@ -22,14 +22,14 @@
 <line x1="519.50" y1="440.06" x2="522.33" y2="440.06" stroke="#D3122B" stroke-width="0.45" />
 <line x1="519.50" y1="411.72" x2="522.33" y2="411.72" stroke="#D3122B" stroke-width="0.45" />
 <text x="519.71" y="425.89" font-size="4.2" fill="#D3122B" text-anchor="middle" transform="rotate(-90 519.71 425.89)" xml:space="preserve">1000</text>
-<line x1="575.91" y1="520.28" x2="575.91" y2="494.77" stroke="#D3122B" stroke-width="0.45" />
-<line x1="574.49" y1="520.28" x2="577.32" y2="520.28" stroke="#D3122B" stroke-width="0.45" />
-<line x1="574.49" y1="494.77" x2="577.32" y2="494.77" stroke="#D3122B" stroke-width="0.45" />
-<text x="580.51" y="507.53" font-size="4.2" fill="#D3122B" text-anchor="middle" transform="rotate(-90 580.51 507.53)" xml:space="preserve">900</text>
-<line x1="575.91" y1="494.77" x2="575.91" y2="482.02" stroke="#D3122B" stroke-width="0.45" />
-<line x1="574.49" y1="494.77" x2="577.32" y2="494.77" stroke="#D3122B" stroke-width="0.45" />
-<line x1="574.49" y1="482.02" x2="577.32" y2="482.02" stroke="#D3122B" stroke-width="0.45" />
-<text x="580.51" y="488.39" font-size="4.2" fill="#D3122B" text-anchor="middle" transform="rotate(-90 580.51 488.39)" xml:space="preserve">450</text>
+<line x1="559.18" y1="520.28" x2="559.18" y2="494.77" stroke="#D3122B" stroke-width="0.45" />
+<line x1="557.76" y1="520.28" x2="560.60" y2="520.28" stroke="#D3122B" stroke-width="0.45" />
+<line x1="557.76" y1="494.77" x2="560.60" y2="494.77" stroke="#D3122B" stroke-width="0.45" />
+<text x="557.98" y="507.53" font-size="4.2" fill="#D3122B" text-anchor="middle" transform="rotate(-90 557.98 507.53)" xml:space="preserve">900</text>
+<line x1="559.18" y1="494.77" x2="559.18" y2="482.02" stroke="#D3122B" stroke-width="0.45" />
+<line x1="557.76" y1="494.77" x2="560.60" y2="494.77" stroke="#D3122B" stroke-width="0.45" />
+<line x1="557.76" y1="482.02" x2="560.60" y2="482.02" stroke="#D3122B" stroke-width="0.45" />
+<text x="557.98" y="488.39" font-size="4.2" fill="#D3122B" text-anchor="middle" transform="rotate(-90 557.98 488.39)" xml:space="preserve">450</text>
 <line x1="601.13" y1="249.29" x2="601.13" y2="227.10" stroke="#D3122B" stroke-width="0.45" />
 <line x1="599.72" y1="249.29" x2="602.55" y2="249.29" stroke="#D3122B" stroke-width="0.45" />
 <line x1="599.72" y1="227.10" x2="602.55" y2="227.10" stroke="#D3122B" stroke-width="0.45" />
