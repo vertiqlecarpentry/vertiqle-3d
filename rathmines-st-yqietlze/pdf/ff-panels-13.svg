@@ -24,6 +24,9 @@
 <rect x="159.39" y="50.25" width="4.25" height="315.59" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="181.22" y="50.25" width="4.25" height="315.59" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="203.05" y="50.25" width="4.25" height="315.59" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
+<line x1="46.00" y1="370.09" x2="207.29" y2="78.13" stroke="#1457C4" stroke-width="1.1"/>
+<text transform="translate(107.29 259.15) rotate(-61.1)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3919  on site, runs on into F01</text>
+<line x1="46.00" y1="46.00" x2="207.29" y2="337.97" stroke="#1457C4" stroke-width="1.1"/>
 <text x="126.69" y="369.20" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">1707</text>
 <text transform="translate(48.08 281.28) rotate(-90)" y="1.19" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">3340</text>
 <text x="126.69" y="49.27" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">1707</text>

@@ -49,12 +49,12 @@
 <rect x="466.00" y="50.25" width="4.25" height="315.59" fill="#D3122B" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="508.52" y="50.25" width="4.25" height="315.59" fill="#D3122B" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="551.04" y="50.25" width="4.25" height="315.59" fill="#D3122B" stroke="#4a3a22" stroke-width=".22"/>
-<line x1="46.00" y1="370.09" x2="222.50" y2="46.00" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(113.07 246.94) rotate(-61.4)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3905</text>
-<line x1="46.00" y1="46.00" x2="222.50" y2="370.09" stroke="#1457C4" stroke-width="1.1"/>
-<line x1="307.54" y1="370.09" x2="510.69" y2="46.00" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(384.74 246.94) rotate(-57.9)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 4048</text>
-<line x1="307.54" y1="46.00" x2="510.69" y2="370.09" stroke="#1457C4" stroke-width="1.1"/>
+<line x1="222.50" y1="370.09" x2="46.00" y2="46.00" stroke="#1457C4" stroke-width="1.1"/>
+<text transform="translate(155.43 246.94) rotate(-118.6)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3905</text>
+<line x1="222.50" y1="46.00" x2="46.00" y2="370.09" stroke="#1457C4" stroke-width="1.1"/>
+<line x1="510.69" y1="370.09" x2="307.54" y2="46.00" stroke="#1457C4" stroke-width="1.1"/>
+<text transform="translate(433.50 246.94) rotate(-122.1)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 4048</text>
+<line x1="510.69" y1="46.00" x2="307.54" y2="370.09" stroke="#1457C4" stroke-width="1.1"/>
 <text x="300.65" y="369.20" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">5390</text>
 <text transform="translate(48.08 281.28) rotate(-90)" y="1.19" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">3340</text>
 <text x="300.65" y="49.27" font-size="3.3" font-weight="700" text-anchor="middle" fill="#111">5390</text>

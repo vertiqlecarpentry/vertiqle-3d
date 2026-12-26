@@ -40,9 +40,12 @@
 <rect x="480.45" y="351.67" width="4.25" height="14.17" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="484.70" y="58.76" width="4.25" height="307.09" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="488.95" y="58.76" width="4.25" height="307.09" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
-<line x1="48.83" y1="370.09" x2="218.91" y2="46.00" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(113.46 246.94) rotate(-62.3)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3874</text>
-<line x1="48.83" y1="46.00" x2="218.91" y2="370.09" stroke="#1457C4" stroke-width="1.1"/>
+<line x1="46.00" y1="78.13" x2="63.76" y2="46.00" stroke="#1457C4" stroke-width="1.1"/>
+<text transform="translate(52.75 65.92) rotate(-61.1)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE  from F31</text>
+<line x1="46.00" y1="337.97" x2="63.76" y2="370.09" stroke="#1457C4" stroke-width="1.1"/>
+<line x1="59.51" y1="370.09" x2="229.59" y2="46.00" stroke="#1457C4" stroke-width="1.1"/>
+<text transform="translate(124.14 246.94) rotate(-62.3)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3874</text>
+<line x1="59.51" y1="46.00" x2="229.59" y2="370.09" stroke="#1457C4" stroke-width="1.1"/>
 <text x="357.15" y="194.56" font-size="6" font-weight="700" fill="#1f3a5f" text-anchor="middle">D1-F1</text>
 <text x="357.15" y="200.96" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">2700 x 3010</text>
 <text x="357.15" y="207.36" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">sill 285, head 3295</text>

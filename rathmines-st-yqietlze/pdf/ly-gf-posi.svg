@@ -463,6 +463,16 @@
 <rect x="166.02" y="479.46" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
 <rect x="1005.07" y="506.68" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
 <rect x="1005.07" y="699.43" width="2.55" height="2.55" fill="#0B5B9B" stroke="#063a66" stroke-width="0.25" />
+<polygon points="130.75,558.41 130.75,478.61 136.42,478.61 136.42,558.41" fill="#D6E8F7" stroke="#0B5B9B" stroke-width=".5"/>
+<line x1="133.59" y1="558.41" x2="133.59" y2="478.61" stroke="#0B5B9B" stroke-width="0.5" />
+<text x="87.59" y="514.11" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">VB4  welded T</text>
+<text x="87.59" y="519.31" font-size="4.6" fill="#0B5B9B" text-anchor="middle" font-weight="700" xml:space="preserve">200x10 + 150x10 @ 2815</text>
+<text x="87.59" y="524.51" font-size="4.2" fill="#D3122B" text-anchor="middle" font-weight="700" xml:space="preserve">u/s 2880 off garage slab CHECK</text>
+<polygon points="79.77,477.28 132.81,509.93 129.83,514.76 76.80,482.11" fill="#D6E8F7" stroke="#0B5B9B" stroke-width=".5"/>
+<line x1="78.28" y1="479.69" x2="131.32" y2="512.35" stroke="#0B5B9B" stroke-width="0.5" />
+<text x="58.80" y="491.62" font-size="4.6" fill="#0B5B9B" text-anchor="middle" xml:space="preserve">VB4  welded T</text>
+<text x="58.80" y="496.82" font-size="4.6" fill="#0B5B9B" text-anchor="middle" font-weight="700" xml:space="preserve">200x10 + 150x10 @ 2197</text>
+<text x="58.80" y="502.02" font-size="4.2" fill="#D3122B" text-anchor="middle" font-weight="700" xml:space="preserve">u/s 2880 off garage slab CHECK</text>
 <rect x="307.75" y="244.30" width="3.12" height="0.91" fill="none" stroke="#D3122B" stroke-width="0.6" />
 <line x1="309.31" y1="244.76" x2="310.65" y2="247.66" stroke="#D3122B" stroke-width=".3"/>
 <text x="325.67" y="251.06" font-size="3.4" fill="#D3122B" text-anchor="middle" xml:space="preserve">10 cleat</text>

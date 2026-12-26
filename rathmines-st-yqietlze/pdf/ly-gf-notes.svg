@@ -6,8 +6,6 @@
 <text x="956.88" y="614.67" font-size="7" fill="#E4600B" text-anchor="middle" font-weight="700" xml:space="preserve">ALFRESCO</text>
 <text x="500.08" y="592.59" font-size="4.8" fill="#1d6b3a" text-anchor="middle" font-weight="700" xml:space="preserve">NICHE 1500 x 450</text>
 <text x="500.08" y="598.25" font-size="4.8" fill="#1d6b3a" text-anchor="middle" font-weight="700" xml:space="preserve">bottom 1150</text>
-<text x="511.84" y="397.28" font-size="4.8" fill="#1d6b3a" text-anchor="middle" font-weight="700" xml:space="preserve">NICHE 700 x 450</text>
-<text x="511.84" y="402.95" font-size="4.8" fill="#1d6b3a" text-anchor="middle" font-weight="700" xml:space="preserve">bottom 1150</text>
 <text x="288.33" y="745.23" font-size="4.8" fill="#000" text-anchor="middle" xml:space="preserve">D1-G11 1010/2780</text>
 <text x="288.33" y="750.89" font-size="4.8" fill="#000" text-anchor="middle" xml:space="preserve">head 2780 off garage slab</text>
 <text x="445.65" y="724.82" font-size="4.8" fill="#000" text-anchor="middle" xml:space="preserve">D1-G9 1850/2730</text>
@@ -96,6 +94,8 @@
 <text x="371.72" y="622.94" font-size="5" fill="#E4600B" text-anchor="middle" font-weight="700" xml:space="preserve">3S</text>
 <text x="912.57" y="708.33" font-size="5" fill="#E4600B" text-anchor="middle" font-weight="700" xml:space="preserve">2S</text>
 <text x="125.00" y="363.92" font-size="5" fill="#E4600B" text-anchor="middle" font-weight="700" xml:space="preserve">2S</text>
+<text x="570.52" y="332.80" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P66 1150 high</text>
+<line x1="545.22" y1="331.07" x2="526.72" y2="331.07" stroke="#C2185B" stroke-width=".7" marker-end="url(#ar)"/>
 <text x="89.48" y="541.85" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P12 2555 high (50 step down)</text>
 <line x1="89.48" y1="544.90" x2="133.28" y2="565.64" stroke="#C2185B" stroke-width=".7" marker-end="url(#ar)"/>
 <text x="73.75" y="516.53" font-size="6.4" fill="#C2185B" text-anchor="middle" font-weight="700" xml:space="preserve">P13, P14, P33, P34 2780 high + 35</text>

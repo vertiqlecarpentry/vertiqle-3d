@@ -39,9 +39,9 @@
 <rect x="432.46" y="163.17" width="4.25" height="23.62" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="432.46" y="100.80" width="4.25" height="23.62" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
 <rect x="436.71" y="50.25" width="4.25" height="249.45" fill="#DDBE90" stroke="#4a3a22" stroke-width=".22"/>
-<line x1="72.46" y1="303.95" x2="309.43" y2="46.00" stroke="#1457C4" stroke-width="1.1"/>
-<text transform="translate(162.51 205.93) rotate(-47.4)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3707</text>
-<line x1="72.46" y1="46.00" x2="309.43" y2="303.95" stroke="#1457C4" stroke-width="1.1"/>
+<line x1="309.43" y1="303.95" x2="72.46" y2="46.00" stroke="#1457C4" stroke-width="1.1"/>
+<text transform="translate(219.38 205.93) rotate(-132.6)" y="-2" font-size="5" font-weight="700" text-anchor="middle" fill="#1457C4" stroke="#fff" stroke-width="1.4" paint-order="stroke">BRACE 3707</text>
+<line x1="309.43" y1="46.00" x2="72.46" y2="303.95" stroke="#1457C4" stroke-width="1.1"/>
 <text x="369.15" y="180.39" font-size="6" font-weight="700" fill="#1f3a5f" text-anchor="middle">Door</text>
 <text x="369.15" y="186.79" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">950 x 2480</text>
 <text x="369.15" y="193.19" font-size="5" font-weight="400" fill="#1f3a5f" text-anchor="middle">head 2480</text>
